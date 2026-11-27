@@ -602,7 +602,7 @@ function vHome() {
     </div>
   </section>
 
-  ${prs.length ? `<section class="section"><div class="section-head"><h2>Neue Bestleistungen</h2></div><div class="list">${prs.map(p => `
+  ${prs.length ? `<section class="section"><div class="section-head"><h2>Neue PR's</h2></div><div class="list">${prs.map(p => `
     <div class="li"><span class="pr-mark"></span><div class="grow"><div class="t">${esc(p.name)}</div><div class="s">${num(p.w)} kg × ${p.r} · ${agoDay(diffDays(fromKey(p.day), new Date()))}</div></div><div class="n">${num(p.v, 1)} kg<br><span class="muted">1RM geschätzt</span></div></div>`).join('')}</div></section>` : ''}
 
   ${recent.length ? `<section class="section"><div class="section-head"><h2>Zuletzt</h2><button class="link-btn" data-a="tab" data-v="history">Verlauf</button></div><div class="list">${recent.map(sessionLi).join('')}</div></section>` : ''}
@@ -626,7 +626,7 @@ function unitRow(p, u, dayK) {
   if (nr) lines.push(`<p>Nächste Ausführung: ${relDay(nr.k)}${nr.k > 1 ? ` (${DAYS[nr.d.getDay()]})` : ''}</p>`);
   else lines.push(`<p>Kein fester Tag${ld ? ` · zuletzt ${agoDay(diffDays(ld, new Date()))}` : ''}</p>`);
   lines.push(`<p>${u.exercises.length} Übungen · ${u.days.length ? WEEK.filter(d => u.days.includes(d)).map(d => DAYS[d]).join(', ') : 'flexibel'}</p>`);
-  return `<div class="unit"><div class="grow"><h4>${esc(u.name)}${scheduled ? '<span class="pill">An diesem Tag</span>' : ''}</h4>${lines.join('')}</div>
+  return `<div class="unit"><div class="grow"><h4>${esc(u.name)}${scheduled ? `<span class="pill">${isToday ? 'Heute' : DAYS_LONG[sel.getDay()]}</span>` : ''}</h4>${lines.join('')}</div>
     <button class="play ${done ? 'done' : ''}" data-a="startUnit" data-p="${p.id}" data-u="${u.id}" aria-label="${esc(u.name)} starten">${done ? I.check : I.play}</button></div>`;
 }
 function vTraining() {
@@ -712,7 +712,7 @@ function vStats() {
   </div>
   <div class="chart" id="chart"></div>
 
-  <div class="tabs"><button class="${ui.statsTab === 'day' ? 'on' : ''}" data-a="statsTab" data-v="day">Tageswerte</button><button class="${ui.statsTab === 'pr' ? 'on' : ''}" data-a="statsTab" data-v="pr">Bestleistungen</button></div>
+  <div class="tabs"><button class="${ui.statsTab === 'day' ? 'on' : ''}" data-a="statsTab" data-v="day">Tageswerte</button><button class="${ui.statsTab === 'pr' ? 'on' : ''}" data-a="statsTab" data-v="pr">PR's</button></div>
   ${ui.statsTab === 'day' ? dayMetrics() : prList()}`;
 }
 function dayMetrics() {
@@ -736,7 +736,7 @@ function dayMetrics() {
 function prList() {
   const { best } = prEvents();
   const names = Object.keys(best).sort((a, b) => best[b].v - best[a].v);
-  if (!names.length) return `<div class="empty-state" style="margin-top:16px"><b>Noch keine Bestleistungen</b>Absolviere ein Training mit Gewichten, dann erscheinen sie hier.</div>`;
+  if (!names.length) return `<div class="empty-state" style="margin-top:16px"><b>Noch keine PR's</b>Absolviere ein Training mit Gewichten, dann erscheinen sie hier.</div>`;
   return `<div class="list" style="margin-top:12px">${names.map(n => { const b = best[n]; return `
     <div class="li tap" data-a="pickExercise" data-v="${esc(n)}"><div class="grow"><div class="t">${esc(n)}</div><div class="s">${num(b.w)} kg × ${b.r} Wdh. · ${shortDate(fromKey(b.day))}${fromKey(b.day).getFullYear()}</div></div><div class="n"><b>${num(b.v, 1)} kg</b><br><span class="muted">1RM</span></div></div>`; }).join('')}</div>`;
 }
@@ -913,7 +913,7 @@ function finishWorkout() {
   render();
   openSheet(`<div class="summary-big"><div class="bar"></div><h3>Stark.</h3><div class="muted">${esc(s.name)} absolviert</div></div>
     <div class="wo-sum" style="margin-top:16px"><div><span class="label">Dauer</span><b>${fmtDur(s.duration)}</b></div><div><span class="label">Sätze</span><b>${sessionSets(s)}</b></div><div><span class="label">Volumen</span><b>${num(sessionVolume(s), 0)} kg</b></div></div>
-    ${prs.length ? `<div class="label" style="margin:16px 0 4px">Neue Bestleistungen</div><div class="list">${prs.map(p => `<div class="li"><span class="pr-mark"></span><div class="grow t">${esc(p.name)}</div><div class="n">${num(p.v, 1)} kg 1RM</div></div>`).join('')}</div>` : ''}
+    ${prs.length ? `<div class="label" style="margin:16px 0 4px">Neue PR's</div><div class="list">${prs.map(p => `<div class="li"><span class="pr-mark"></span><div class="grow t">${esc(p.name)}</div><div class="n">${num(p.v, 1)} kg 1RM</div></div>`).join('')}</div>` : ''}
     <button class="btn block" style="margin-top:18px" data-a="closeSheet">Schließen</button>`);
 }
 

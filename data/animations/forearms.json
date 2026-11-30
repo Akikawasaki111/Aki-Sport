@@ -1,0 +1,79 @@
+[
+ {
+  "id": "anim-barbell-wrist-curl",
+  "template": "curl",
+  "params": {
+   "pos": "wrist",
+   "prop": "barbell"
+  },
+  "highlight": [
+   "forearms"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-reverse-wrist-curl",
+  "template": "curl",
+  "params": {
+   "pos": "wrist_reverse",
+   "prop": "barbell"
+  },
+  "highlight": [
+   "forearms"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-farmers-walk",
+  "template": "carry",
+  "params": {
+   "pos": "farmer"
+  },
+  "highlight": [
+   "forearms",
+   "traps"
+  ],
+  "secondary": [
+   "abs",
+   "obliques",
+   "quads"
+  ]
+ },
+ {
+  "id": "anim-dead-hang",
+  "template": "vertical_pull",
+  "params": {
+   "pos": "dead_hang"
+  },
+  "highlight": [
+   "forearms"
+  ],
+  "secondary": [
+   "lats"
+  ]
+ },
+ {
+  "id": "anim-plate-pinch",
+  "template": "carry",
+  "params": {
+   "pos": "suitcase"
+  },
+  "highlight": [
+   "forearms"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-wrist-roller",
+  "template": "curl",
+  "params": {
+   "pos": "wrist_roller"
+  },
+  "highlight": [
+   "forearms"
+  ],
+  "secondary": [
+   "front_delts"
+  ]
+ }
+]

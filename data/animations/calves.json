@@ -1,0 +1,68 @@
+[
+ {
+  "id": "anim-standing-calf-raise-machine",
+  "template": "calf_raise",
+  "params": {
+   "pos": "machine"
+  },
+  "highlight": [
+   "calves"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-seated-calf-raise",
+  "template": "calf_raise",
+  "params": {
+   "pos": "seated"
+  },
+  "highlight": [
+   "calves"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-leg-press-calf-raise",
+  "template": "calf_raise",
+  "params": {
+   "pos": "leg_press"
+  },
+  "highlight": [
+   "calves"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-single-leg-dumbbell-calf-raise",
+  "template": "calf_raise",
+  "params": {
+   "pos": "single"
+  },
+  "highlight": [
+   "calves"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-smith-machine-calf-raise",
+  "template": "calf_raise",
+  "params": {
+   "pos": "smith"
+  },
+  "highlight": [
+   "calves"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-tibialis-raise",
+  "template": "calf_raise",
+  "params": {
+   "pos": "tibialis"
+  },
+  "highlight": [
+   "calves"
+  ],
+  "secondary": []
+ }
+]

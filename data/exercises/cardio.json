@@ -1,0 +1,981 @@
+[
+ {
+  "id": "treadmill-walk",
+  "name": {
+   "de": "Laufband (Gehen)",
+   "en": "Treadmill Walk"
+  },
+  "aliases": [
+   "Gehen",
+   "Walking",
+   "Laufband gehen"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "quads",
+   "calves"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": [
+   "treadmill"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "distance_time",
+  "defaultSets": 1,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Auf das Laufband stellen, Sicherheitsclip an der Kleidung befestigen.",
+    "Mit langsamem Tempo starten (3–4 km/h).",
+    "Auf zügiges Gehtempo steigern (5–6 km/h).",
+    "Aufrecht bleiben, Blick nach vorn, Arme schwingen locker.",
+    "Zum Ende langsam herunterfahren."
+   ],
+   "en": [
+    "Step onto the treadmill and clip the safety key to your clothing.",
+    "Start at a slow pace (3–4 km/h).",
+    "Increase to a brisk walking pace (5–6 km/h).",
+    "Stay upright, look forward, swing your arms loosely.",
+    "Slow down gradually at the end."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Am Geländer festhalten.",
+    "Zu nah am vorderen Rand."
+   ],
+   "en": [
+    "Holding the handrails.",
+    "Too close to the front edge."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ideal für die Regeneration und den Einstieg."
+   ],
+   "en": [
+    "Ideal for recovery and beginners."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-treadmill-walk"
+ },
+ {
+  "id": "treadmill-run",
+  "name": {
+   "de": "Laufband (Laufen)",
+   "en": "Treadmill Run"
+  },
+  "aliases": [
+   "Laufen",
+   "Running",
+   "Joggen"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "quads",
+   "calves",
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hip_flexors"
+  ],
+  "equipment": [
+   "treadmill"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "distance_time",
+  "defaultSets": 1,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Auf das Laufband stellen, Sicherheitsclip an der Kleidung befestigen.",
+    "Einige Minuten gehen, um warm zu werden.",
+    "Auf Lauftempo erhöhen, mit kurzen Schritten unter dem Körper landen.",
+    "Aufrecht bleiben, Blick nach vorn, Arme schwingen locker.",
+    "Zum Ende langsam herunterfahren."
+   ],
+   "en": [
+    "Step onto the treadmill and clip the safety key to your clothing.",
+    "Walk for a few minutes to warm up.",
+    "Increase to running pace, landing with short steps under your body.",
+    "Stay upright, look forward, swing your arms loosely.",
+    "Slow down gradually at the end."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Am Geländer festhalten.",
+    "Zu nah am vorderen Rand."
+   ],
+   "en": [
+    "Holding the handrails.",
+    "Too close to the front edge."
+   ]
+  },
+  "tips": {
+   "de": [
+    "1 % Steigung simuliert den Luftwiderstand im Freien."
+   ],
+   "en": [
+    "A 1% incline mimics outdoor air resistance."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-treadmill-run",
+  "variationOf": "treadmill-walk"
+ },
+ {
+  "id": "incline-treadmill-walk",
+  "name": {
+   "de": "Laufband Steigung (Incline Walk)",
+   "en": "Incline Treadmill Walk"
+  },
+  "aliases": [
+   "Incline Walk",
+   "12-3-30",
+   "Bergauf gehen"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "glutes",
+   "calves"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "quads"
+  ],
+  "equipment": [
+   "treadmill"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "distance_time",
+  "defaultSets": 1,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Auf das Laufband stellen, Sicherheitsclip an der Kleidung befestigen.",
+    "Mit flachem Band und langsamem Tempo starten.",
+    "Steigung auf 8–15 % erhöhen und zügig gehen (4–6 km/h).",
+    "Aufrecht bleiben, Blick nach vorn, Arme schwingen locker.",
+    "Zum Ende langsam herunterfahren."
+   ],
+   "en": [
+    "Step onto the treadmill and clip the safety key to your clothing.",
+    "Start flat at a slow pace.",
+    "Raise the incline to 8–15% and walk briskly (4–6 km/h).",
+    "Stay upright, look forward, swing your arms loosely.",
+    "Slow down gradually at the end."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Am Geländer festhalten.",
+    "Zu nah am vorderen Rand."
+   ],
+   "en": [
+    "Holding the handrails.",
+    "Too close to the front edge."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Nicht festhalten, sonst sinkt die Belastung stark."
+   ],
+   "en": [
+    "Do not hold on, otherwise the workload drops a lot."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-incline-treadmill-walk",
+  "variationOf": "treadmill-walk"
+ },
+ {
+  "id": "stationary-bike",
+  "name": {
+   "de": "Fahrrad-Ergometer",
+   "en": "Stationary Bike"
+  },
+  "aliases": [
+   "Ergometer",
+   "Fahrrad",
+   "Spinning",
+   "Bike"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hamstrings",
+   "calves"
+  ],
+  "equipment": [
+   "bike"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "distance_time",
+  "defaultSets": 1,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Sattel so einstellen, dass das Bein unten fast gestreckt ist.",
+    "Gleichmäßig in die Pedale treten, 70–90 Umdrehungen pro Minute.",
+    "Gleichmäßiges Tempo oder Intervalle nach Plan.",
+    "Aufrechte Haltung, Rumpf leicht angespannt.",
+    "Langsam auslaufen lassen."
+   ],
+   "en": [
+    "Set the saddle so your leg is almost straight at the bottom.",
+    "Pedal smoothly at 70–90 revolutions per minute.",
+    "Steady pace or intervals as planned.",
+    "Upright posture, core lightly braced.",
+    "Cool down slowly at the end."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Sattel zu tief.",
+    "Hüfte wackelt im Sattel."
+   ],
+   "en": [
+    "Saddle too low.",
+    "Hips rocking in the saddle."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gelenkschonend und gut für lange, lockere Einheiten."
+   ],
+   "en": [
+    "Easy on the joints and good for long, easy sessions."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-stationary-bike"
+ },
+ {
+  "id": "rowing-machine",
+  "name": {
+   "de": "Rudergerät",
+   "en": "Rowing Machine"
+  },
+  "aliases": [
+   "Rudern",
+   "Rower",
+   "Concept2"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "upper_back",
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "biceps",
+   "hamstrings",
+   "abs"
+  ],
+  "equipment": [
+   "rower"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "distance_time",
+  "defaultSets": 1,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Füße fest in den Fußschlaufen, Griff mit gestreckten Armen.",
+    "Catch: Knie gebeugt, Schienbeine senkrecht, Oberkörper leicht vorgeneigt.",
+    "Zuerst mit den Beinen abdrücken, dann den Oberkörper zurücklehnen.",
+    "Zuletzt den Griff zum unteren Rippenbogen ziehen.",
+    "Rückweg umgekehrt: Arme, Oberkörper, dann Beine."
+   ],
+   "en": [
+    "Strap your feet in and hold the handle with straight arms.",
+    "Catch: knees bent, shins vertical, torso leaning slightly forward.",
+    "Push with your legs first, then lean your torso back.",
+    "Finally pull the handle to your lower ribs.",
+    "Recover in reverse: arms, torso, then legs."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit den Armen zuerst ziehen.",
+    "Runder Rücken."
+   ],
+   "en": [
+    "Pulling with the arms first.",
+    "Rounded back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Etwa 60 % Beine, 20 % Rumpf, 20 % Arme."
+   ],
+   "en": [
+    "Roughly 60% legs, 20% core, 20% arms."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-rowing-machine"
+ },
+ {
+  "id": "elliptical",
+  "name": {
+   "de": "Crosstrainer",
+   "en": "Elliptical"
+  },
+  "aliases": [
+   "Crosstrainer",
+   "Ellipsentrainer",
+   "Cross Trainer"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "calves",
+   "chest",
+   "upper_back"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "distance_time",
+  "defaultSets": 1,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Auf die Pedale steigen und die beweglichen Griffe fassen.",
+    "Flüssig treten und mit den Armen aktiv mitschieben und ziehen.",
+    "Gleichmäßiges Tempo oder Intervalle nach Plan.",
+    "Aufrechte Haltung, Rumpf leicht angespannt.",
+    "Langsam auslaufen lassen."
+   ],
+   "en": [
+    "Step onto the pedals and hold the moving handles.",
+    "Stride smoothly and actively push and pull with your arms.",
+    "Steady pace or intervals as planned.",
+    "Upright posture, core lightly braced.",
+    "Cool down slowly at the end."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Nur auf den Zehen stehen.",
+    "Nach vorn auf die Griffe lehnen."
+   ],
+   "en": [
+    "Standing only on your toes.",
+    "Leaning forward onto the handles."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Sehr gelenkschonend."
+   ],
+   "en": [
+    "Very easy on the joints."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-elliptical"
+ },
+ {
+  "id": "stair-climber",
+  "name": {
+   "de": "Stairmaster",
+   "en": "Stair Climber"
+  },
+  "aliases": [
+   "Stairmaster",
+   "Stepper",
+   "Treppensteiger"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "glutes",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "hamstrings"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 1,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Auf die Stufen steigen, Hände nur leicht am Geländer.",
+    "Ganze Fußsohle aufsetzen und Stufe für Stufe hochsteigen.",
+    "Gleichmäßiges Tempo oder Intervalle nach Plan.",
+    "Aufrechte Haltung, Rumpf leicht angespannt.",
+    "Langsam auslaufen lassen."
+   ],
+   "en": [
+    "Step onto the stairs with your hands only resting lightly on the rails.",
+    "Place your whole foot and climb step by step.",
+    "Steady pace or intervals as planned.",
+    "Upright posture, core lightly braced.",
+    "Cool down slowly at the end."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit dem Oberkörper auf dem Geländer abstützen.",
+    "Nur auf den Zehenspitzen steigen."
+   ],
+   "en": [
+    "Leaning your body weight on the rails.",
+    "Climbing only on your tiptoes."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Trainiert Gesäß und Beine intensiv."
+   ],
+   "en": [
+    "Works your glutes and legs hard."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-stair-climber"
+ },
+ {
+  "id": "jump-rope",
+  "name": {
+   "de": "Seilspringen",
+   "en": "Jump Rope"
+  },
+  "aliases": [
+   "Seilspringen",
+   "Rope Skipping",
+   "Springseil"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [
+   "quads",
+   "forearms",
+   "front_delts"
+  ],
+  "equipment": [
+   "jump_rope"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Seil auf die richtige Länge einstellen: Griffe reichen bis unter die Achseln.",
+    "Seil aus den Handgelenken drehen, Ellbogen am Körper.",
+    "Mit kleinen Sprüngen auf den Fußballen über das Seil springen.",
+    "Gleichmäßig weiter atmen und das Tempo halten."
+   ],
+   "en": [
+    "Adjust the rope: handles reach your armpits.",
+    "Turn the rope with your wrists, elbows close to your body.",
+    "Hop over it with small jumps on the balls of your feet.",
+    "Keep breathing evenly and hold the pace."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Harte Landungen auf den Fersen.",
+    "Runder Rücken."
+   ],
+   "en": [
+    "Landing hard on your heels.",
+    "Rounded back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Wenige Zentimeter Sprunghöhe reichen."
+   ],
+   "en": [
+    "A few centimeters of height is enough."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-jump-rope"
+ },
+ {
+  "id": "jumping-jacks",
+  "name": {
+   "de": "Jumping Jacks",
+   "en": "Jumping Jacks"
+  },
+  "aliases": [
+   "Hampelmann",
+   "Jumping Jack"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "calves",
+   "side_delts"
+  ],
+  "secondaryMuscles": [
+   "quads",
+   "glutes",
+   "abductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Füße zusammen, Arme an den Seiten.",
+    "Mit einem Sprung die Beine grätschen und die Arme seitlich über den Kopf führen.",
+    "Zurückspringen in die Ausgangsposition.",
+    "Gleichmäßig weiter atmen und das Tempo halten."
+   ],
+   "en": [
+    "Stand tall, feet together, arms at your sides.",
+    "Jump your feet apart and bring your arms out and overhead.",
+    "Jump back to the start.",
+    "Keep breathing evenly and hold the pace."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Harte Landungen auf den Fersen.",
+    "Runder Rücken."
+   ],
+   "en": [
+    "Landing hard on your heels.",
+    "Rounded back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gut zum Aufwärmen."
+   ],
+   "en": [
+    "Great as a warm-up."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-jumping-jacks"
+ },
+ {
+  "id": "high-knees",
+  "name": {
+   "de": "High Knees",
+   "en": "High Knees"
+  },
+  "aliases": [
+   "Kniehebelauf",
+   "Skippings"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "hip_flexors",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Arme angewinkelt.",
+    "Auf der Stelle laufen und die Knie bis auf Hüfthöhe ziehen.",
+    "Arme schwingen im Gegentakt mit.",
+    "Gleichmäßig weiter atmen und das Tempo halten."
+   ],
+   "en": [
+    "Stand tall with your arms bent.",
+    "Run in place and drive your knees up to hip height.",
+    "Swing your arms in opposition.",
+    "Keep breathing evenly and hold the pace."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Harte Landungen auf den Fersen.",
+    "Runder Rücken."
+   ],
+   "en": [
+    "Landing hard on your heels.",
+    "Rounded back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Leise auf den Fußballen landen."
+   ],
+   "en": [
+    "Land quietly on the balls of your feet."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-high-knees"
+ },
+ {
+  "id": "butt-kicks",
+  "name": {
+   "de": "Butt Kicks",
+   "en": "Butt Kicks"
+  },
+  "aliases": [
+   "Anfersen",
+   "Anfersen Lauf"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "quads"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Arme angewinkelt.",
+    "Auf der Stelle laufen und die Fersen Richtung Gesäß ziehen.",
+    "Oberkörper bleibt aufrecht.",
+    "Gleichmäßig weiter atmen und das Tempo halten."
+   ],
+   "en": [
+    "Stand tall with your arms bent.",
+    "Run in place and kick your heels toward your glutes.",
+    "Keep your torso upright.",
+    "Keep breathing evenly and hold the pace."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Harte Landungen auf den Fersen.",
+    "Runder Rücken."
+   ],
+   "en": [
+    "Landing hard on your heels.",
+    "Rounded back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gut zum Aufwärmen vor dem Laufen."
+   ],
+   "en": [
+    "A good warm-up before running."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-butt-kicks"
+ },
+ {
+  "id": "assault-bike",
+  "name": {
+   "de": "Assault Bike",
+   "en": "Assault Bike"
+  },
+  "aliases": [
+   "Air Bike",
+   "Assault Bike",
+   "Echo Bike"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "quads",
+   "front_delts"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "chest",
+   "upper_back",
+   "triceps"
+  ],
+  "equipment": [
+   "bike"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 1,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Sattel einstellen, Hände an die beweglichen Griffe.",
+    "Gleichzeitig treten und mit den Armen drücken und ziehen.",
+    "Gleichmäßiges Tempo oder Intervalle nach Plan.",
+    "Aufrechte Haltung, Rumpf leicht angespannt.",
+    "Langsam auslaufen lassen."
+   ],
+   "en": [
+    "Adjust the saddle and grab the moving handles.",
+    "Pedal while pushing and pulling with your arms.",
+    "Steady pace or intervals as planned.",
+    "Upright posture, core lightly braced.",
+    "Cool down slowly at the end."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Nur mit den Beinen arbeiten.",
+    "Zu schnell starten und einbrechen."
+   ],
+   "en": [
+    "Working with the legs only.",
+    "Starting too fast and fading."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Der Luftwiderstand steigt mit dem Tempo, ideal für Intervalle."
+   ],
+   "en": [
+    "Air resistance rises with speed, ideal for intervals."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-assault-bike"
+ },
+ {
+  "id": "skierg",
+  "name": {
+   "de": "SkiErg",
+   "en": "SkiErg"
+  },
+  "aliases": [
+   "Ski Ergometer",
+   "Skierg"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats",
+   "triceps",
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hamstrings",
+   "front_delts"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "distance_time",
+  "defaultSets": 1,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Vor das Gerät stellen und beide Griffe über dem Kopf fassen.",
+    "Griffe kraftvoll nach unten ziehen, dabei in Hüfte und Knie beugen.",
+    "Gleichmäßiges Tempo oder Intervalle nach Plan.",
+    "Aufrechte Haltung, Rumpf leicht angespannt.",
+    "Langsam auslaufen lassen."
+   ],
+   "en": [
+    "Stand in front of the machine and grab both handles overhead.",
+    "Pull the handles down powerfully while hinging at the hips and bending the knees.",
+    "Steady pace or intervals as planned.",
+    "Upright posture, core lightly braced.",
+    "Cool down slowly at the end."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Nur aus den Armen ziehen.",
+    "Runder Rücken unten."
+   ],
+   "en": [
+    "Pulling with the arms only.",
+    "Rounded back at the bottom."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Kraft kommt aus dem Rumpf, nicht nur aus den Armen."
+   ],
+   "en": [
+    "The power comes from your core, not just your arms."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-skierg"
+ },
+ {
+  "id": "shadow-boxing",
+  "name": {
+   "de": "Schattenboxen",
+   "en": "Shadow Boxing"
+  },
+  "aliases": [
+   "Shadow Boxing",
+   "Schattenboxen"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "rotation",
+  "primaryMuscles": [
+   "front_delts",
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "calves",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Boxstellung: Schrittstellung, Fäuste vor dem Kinn, Knie leicht gebeugt.",
+    "Schnelle Schläge in die Luft, nach jedem Schlag die Faust zurück zum Kinn.",
+    "Leichtfüßig auf den Ballen bleiben und die Hüfte mitdrehen.",
+    "Gleichmäßig weiter atmen und das Tempo halten."
+   ],
+   "en": [
+    "Boxing stance: staggered feet, fists at your chin, knees soft.",
+    "Throw quick punches in the air and bring each fist back to your chin.",
+    "Stay light on the balls of your feet and rotate your hips.",
+    "Keep breathing evenly and hold the pace."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Harte Landungen auf den Fersen.",
+    "Runder Rücken."
+   ],
+   "en": [
+    "Landing hard on your heels.",
+    "Rounded back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Arme nie ganz durchstrecken."
+   ],
+   "en": [
+    "Never fully lock out your arms."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-shadow-boxing"
+ }
+]

@@ -1,0 +1,1666 @@
+[
+ {
+  "id": "barbell-overhead-press",
+  "name": {
+   "de": "Schulterdrücken stehend (Langhantel, Military Press)",
+   "en": "Barbell Overhead Press"
+  },
+  "aliases": [
+   "Schulterdrücken",
+   "Military Press",
+   "Overhead Press",
+   "OHP",
+   "Schulterdrücken stehend"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper_chest",
+   "abs"
+  ],
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   5,
+   8
+  ],
+  "instructions": {
+   "de": [
+    "Hüftbreit stehen und die Stange etwas breiter als schulterbreit aus dem Rack nehmen.",
+    "Gewicht auf Schulterhöhe vor dem Kinn halten, Ellbogen leicht vor dem Gewicht.",
+    "Gesäß und Bauch anspannen.",
+    "Gewicht senkrecht über den Kopf drücken, Kopf am Ende leicht nach vorn „durch das Fenster“.",
+    "Oben Arme strecken, Gewicht über der Fußmitte.",
+    "Kontrolliert zurück auf Schulterhöhe senken."
+   ],
+   "en": [
+    "Stand hip-width and unrack the bar with a grip slightly wider than shoulder width.",
+    "Hold the weight at shoulder height in front of your chin, elbows slightly ahead of it.",
+    "Squeeze your glutes and brace your abs.",
+    "Press straight overhead and move your head slightly forward \"through the window\" at the end.",
+    "Lock out at the top with the weight over your midfoot.",
+    "Lower back to shoulder height under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Starkes Hohlkreuz.",
+    "Gewicht wird nach vorn gedrückt statt nach oben.",
+    "Schwung aus den Beinen bei der strikten Variante."
+   ],
+   "en": [
+    "Heavy arch in the lower back.",
+    "Pressing forward instead of up.",
+    "Using leg drive on the strict version."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Stell dir vor, du drückst dich vom Gewicht weg in den Boden."
+   ],
+   "en": [
+    "Imagine pushing yourself away from the weight into the floor."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-barbell-overhead-press"
+ },
+ {
+  "id": "seated-dumbbell-shoulder-press",
+  "name": {
+   "de": "Schulterdrücken sitzend (Kurzhantel)",
+   "en": "Seated Dumbbell Shoulder Press"
+  },
+  "aliases": [
+   "Kurzhantel Schulterdrücken",
+   "DB Shoulder Press",
+   "Schulterdrücken sitzend"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Auf eine Bank mit fast senkrechter Lehne setzen, Kurzhanteln auf Schulterhöhe.",
+    "Gewicht auf Schulterhöhe vor dem Kinn halten, Ellbogen leicht vor dem Gewicht.",
+    "Gesäß und Bauch anspannen.",
+    "Gewicht senkrecht über den Kopf drücken, Kopf am Ende leicht nach vorn „durch das Fenster“.",
+    "Oben Arme strecken, Gewicht über der Fußmitte.",
+    "Kontrolliert zurück auf Schulterhöhe senken."
+   ],
+   "en": [
+    "Sit on a bench with an almost upright backrest, dumbbells at shoulder height.",
+    "Hold the weight at shoulder height in front of your chin, elbows slightly ahead of it.",
+    "Squeeze your glutes and brace your abs.",
+    "Press straight overhead and move your head slightly forward \"through the window\" at the end.",
+    "Lock out at the top with the weight over your midfoot.",
+    "Lower back to shoulder height under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Starkes Hohlkreuz.",
+    "Gewicht wird nach vorn gedrückt statt nach oben.",
+    "Schwung aus den Beinen bei der strikten Variante."
+   ],
+   "en": [
+    "Heavy arch in the lower back.",
+    "Pressing forward instead of up.",
+    "Using leg drive on the strict version."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Stell dir vor, du drückst dich vom Gewicht weg in den Boden."
+   ],
+   "en": [
+    "Imagine pushing yourself away from the weight into the floor."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-seated-dumbbell-shoulder-press",
+  "variationOf": "barbell-overhead-press"
+ },
+ {
+  "id": "arnold-press",
+  "name": {
+   "de": "Arnold Press",
+   "en": "Arnold Press"
+  },
+  "aliases": [
+   "Arnold Drücken"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Sitzen, Kurzhanteln vor dem Gesicht, Handflächen zu dir. Beim Drücken die Hände nach außen drehen.",
+    "Gewicht auf Schulterhöhe vor dem Kinn halten, Ellbogen leicht vor dem Gewicht.",
+    "Gesäß und Bauch anspannen.",
+    "Gewicht senkrecht über den Kopf drücken, Kopf am Ende leicht nach vorn „durch das Fenster“.",
+    "Oben Arme strecken, Gewicht über der Fußmitte.",
+    "Kontrolliert zurück auf Schulterhöhe senken."
+   ],
+   "en": [
+    "Sit with the dumbbells in front of your face, palms facing you. Rotate your palms out as you press.",
+    "Hold the weight at shoulder height in front of your chin, elbows slightly ahead of it.",
+    "Squeeze your glutes and brace your abs.",
+    "Press straight overhead and move your head slightly forward \"through the window\" at the end.",
+    "Lock out at the top with the weight over your midfoot.",
+    "Lower back to shoulder height under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Starkes Hohlkreuz.",
+    "Gewicht wird nach vorn gedrückt statt nach oben.",
+    "Schwung aus den Beinen bei der strikten Variante."
+   ],
+   "en": [
+    "Heavy arch in the lower back.",
+    "Pressing forward instead of up.",
+    "Using leg drive on the strict version."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Stell dir vor, du drückst dich vom Gewicht weg in den Boden."
+   ],
+   "en": [
+    "Imagine pushing yourself away from the weight into the floor."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-arnold-press",
+  "variationOf": "seated-dumbbell-shoulder-press"
+ },
+ {
+  "id": "machine-shoulder-press",
+  "name": {
+   "de": "Schulterdrücken (Maschine)",
+   "en": "Machine Shoulder Press"
+  },
+  "aliases": [
+   "Schulterpresse",
+   "Shoulder Press Machine"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Sitz so einstellen, dass die Griffe auf Schulterhöhe sind, Rücken an die Lehne.",
+    "Gewicht auf Schulterhöhe vor dem Kinn halten, Ellbogen leicht vor dem Gewicht.",
+    "Gesäß und Bauch anspannen.",
+    "Gewicht senkrecht über den Kopf drücken, Kopf am Ende leicht nach vorn „durch das Fenster“.",
+    "Oben Arme strecken, Gewicht über der Fußmitte.",
+    "Kontrolliert zurück auf Schulterhöhe senken."
+   ],
+   "en": [
+    "Adjust the seat so the handles are at shoulder height, back against the pad.",
+    "Hold the weight at shoulder height in front of your chin, elbows slightly ahead of it.",
+    "Squeeze your glutes and brace your abs.",
+    "Press straight overhead and move your head slightly forward \"through the window\" at the end.",
+    "Lock out at the top with the weight over your midfoot.",
+    "Lower back to shoulder height under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Starkes Hohlkreuz.",
+    "Gewicht wird nach vorn gedrückt statt nach oben.",
+    "Schwung aus den Beinen bei der strikten Variante."
+   ],
+   "en": [
+    "Heavy arch in the lower back.",
+    "Pressing forward instead of up.",
+    "Using leg drive on the strict version."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Stell dir vor, du drückst dich vom Gewicht weg in den Boden."
+   ],
+   "en": [
+    "Imagine pushing yourself away from the weight into the floor."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-machine-shoulder-press",
+  "variationOf": "barbell-overhead-press"
+ },
+ {
+  "id": "push-press",
+  "name": {
+   "de": "Push Press",
+   "en": "Push Press"
+  },
+  "aliases": [
+   "Stoßdrücken"
+  ],
+  "category": "olympic",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "front_delts",
+   "side_delts",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "quads",
+   "glutes",
+   "abs"
+  ],
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   3,
+   6
+  ],
+  "instructions": {
+   "de": [
+    "Wie beim Military Press starten. Vor dem Drücken kurz in die Knie gehen (Dip) und explosiv aus den Beinen hochstoßen.",
+    "Gewicht auf Schulterhöhe vor dem Kinn halten, Ellbogen leicht vor dem Gewicht.",
+    "Gesäß und Bauch anspannen.",
+    "Gewicht senkrecht über den Kopf drücken, Kopf am Ende leicht nach vorn „durch das Fenster“.",
+    "Oben Arme strecken, Gewicht über der Fußmitte.",
+    "Kontrolliert zurück auf Schulterhöhe senken."
+   ],
+   "en": [
+    "Start like the military press. Dip briefly at the knees and drive up explosively with your legs before pressing.",
+    "Hold the weight at shoulder height in front of your chin, elbows slightly ahead of it.",
+    "Squeeze your glutes and brace your abs.",
+    "Press straight overhead and move your head slightly forward \"through the window\" at the end.",
+    "Lock out at the top with the weight over your midfoot.",
+    "Lower back to shoulder height under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Starkes Hohlkreuz.",
+    "Gewicht wird nach vorn gedrückt statt nach oben.",
+    "Schwung aus den Beinen bei der strikten Variante."
+   ],
+   "en": [
+    "Heavy arch in the lower back.",
+    "Pressing forward instead of up.",
+    "Using leg drive on the strict version."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Stell dir vor, du drückst dich vom Gewicht weg in den Boden."
+   ],
+   "en": [
+    "Imagine pushing yourself away from the weight into the floor."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-push-press",
+  "variationOf": "barbell-overhead-press"
+ },
+ {
+  "id": "dumbbell-lateral-raise",
+  "name": {
+   "de": "Seitheben (Kurzhantel)",
+   "en": "Dumbbell Lateral Raise"
+  },
+  "aliases": [
+   "Seitheben",
+   "Lateral Raise",
+   "Seitenheben"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "side_delts"
+  ],
+  "secondaryMuscles": [
+   "traps"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Kurzhanteln seitlich am Körper.",
+    "Oberkörper minimal vorneigen, Ellbogen leicht gebeugt.",
+    "Arme seitlich anheben, bis sie etwa waagerecht sind.",
+    "Ellbogen führen die Bewegung, die Hände bleiben nicht höher als die Ellbogen.",
+    "Langsam absenken."
+   ],
+   "en": [
+    "Stand tall with the dumbbells at your sides.",
+    "Lean forward slightly, elbows softly bent.",
+    "Raise your arms out to the sides until about horizontal.",
+    "Lead with your elbows, hands no higher than your elbows.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung aus dem Oberkörper arbeiten.",
+    "Schultern ziehen zu den Ohren.",
+    "Zu schweres Gewicht."
+   ],
+   "en": [
+    "Swinging with the torso.",
+    "Shrugging the shoulders to the ears.",
+    "Going too heavy."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Leichte Gewichte und viele saubere Wiederholungen funktionieren am besten."
+   ],
+   "en": [
+    "Light weights and many clean reps work best."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-dumbbell-lateral-raise"
+ },
+ {
+  "id": "single-arm-cable-lateral-raise",
+  "name": {
+   "de": "Seitheben Kabel einarmig",
+   "en": "Single-Arm Cable Lateral Raise"
+  },
+  "aliases": [
+   "Kabel Seitheben",
+   "Cable Lateral Raise"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "side_delts"
+  ],
+  "secondaryMuscles": [
+   "traps"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Seitlich zum unteren Kabel stehen und den Griff mit der äußeren Hand fassen.",
+    "Oberkörper minimal vorneigen, Ellbogen leicht gebeugt.",
+    "Arme seitlich anheben, bis sie etwa waagerecht sind.",
+    "Ellbogen führen die Bewegung, die Hände bleiben nicht höher als die Ellbogen.",
+    "Langsam absenken."
+   ],
+   "en": [
+    "Stand side-on to the low cable and grab the handle with your outside hand.",
+    "Lean forward slightly, elbows softly bent.",
+    "Raise your arms out to the sides until about horizontal.",
+    "Lead with your elbows, hands no higher than your elbows.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung aus dem Oberkörper arbeiten.",
+    "Schultern ziehen zu den Ohren.",
+    "Zu schweres Gewicht."
+   ],
+   "en": [
+    "Swinging with the torso.",
+    "Shrugging the shoulders to the ears.",
+    "Going too heavy."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Leichte Gewichte und viele saubere Wiederholungen funktionieren am besten."
+   ],
+   "en": [
+    "Light weights and many clean reps work best."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-single-arm-cable-lateral-raise",
+  "variationOf": "dumbbell-lateral-raise"
+ },
+ {
+  "id": "machine-lateral-raise",
+  "name": {
+   "de": "Seitheben (Maschine)",
+   "en": "Machine Lateral Raise"
+  },
+  "aliases": [
+   "Seitheben Maschine"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "side_delts"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Sitz so einstellen, dass die Schultern auf Höhe der Drehachse sind, Polster an den Oberarmen.",
+    "Oberkörper minimal vorneigen, Ellbogen leicht gebeugt.",
+    "Arme seitlich anheben, bis sie etwa waagerecht sind.",
+    "Ellbogen führen die Bewegung, die Hände bleiben nicht höher als die Ellbogen.",
+    "Langsam absenken."
+   ],
+   "en": [
+    "Adjust the seat so your shoulders line up with the pivot, pads against your upper arms.",
+    "Lean forward slightly, elbows softly bent.",
+    "Raise your arms out to the sides until about horizontal.",
+    "Lead with your elbows, hands no higher than your elbows.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung aus dem Oberkörper arbeiten.",
+    "Schultern ziehen zu den Ohren.",
+    "Zu schweres Gewicht."
+   ],
+   "en": [
+    "Swinging with the torso.",
+    "Shrugging the shoulders to the ears.",
+    "Going too heavy."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Leichte Gewichte und viele saubere Wiederholungen funktionieren am besten."
+   ],
+   "en": [
+    "Light weights and many clean reps work best."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-machine-lateral-raise",
+  "variationOf": "dumbbell-lateral-raise"
+ },
+ {
+  "id": "dumbbell-front-raise",
+  "name": {
+   "de": "Frontheben (Kurzhantel)",
+   "en": "Dumbbell Front Raise"
+  },
+  "aliases": [
+   "Frontheben",
+   "Front Raise"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "front_delts"
+  ],
+  "secondaryMuscles": [
+   "upper_chest"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Kurzhanteln vor den Oberschenkeln.",
+    "Arme vor dem Körper hängen lassen, Ellbogen leicht gebeugt.",
+    "Gewicht vor dem Körper bis auf Schulterhöhe anheben.",
+    "Kurz halten.",
+    "Langsam absenken."
+   ],
+   "en": [
+    "Stand tall with the dumbbells in front of your thighs.",
+    "Let your arms hang in front of you, elbows softly bent.",
+    "Raise the weight in front of you to shoulder height.",
+    "Hold briefly.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oberkörper lehnt sich zurück.",
+    "Über Kopfhöhe heben."
+   ],
+   "en": [
+    "Leaning back.",
+    "Lifting above head height."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die vordere Schulter arbeitet bei Drückübungen schon viel mit, oft reichen wenige Sätze."
+   ],
+   "en": [
+    "The front delts already work a lot in presses, a few sets are often enough."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-dumbbell-front-raise"
+ },
+ {
+  "id": "plate-front-raise",
+  "name": {
+   "de": "Frontheben (Scheibe)",
+   "en": "Plate Front Raise"
+  },
+  "aliases": [
+   "Scheibe Frontheben"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "front_delts"
+  ],
+  "secondaryMuscles": [
+   "upper_chest"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Eine Hantelscheibe seitlich mit beiden Händen greifen.",
+    "Arme vor dem Körper hängen lassen, Ellbogen leicht gebeugt.",
+    "Gewicht vor dem Körper bis auf Schulterhöhe anheben.",
+    "Kurz halten.",
+    "Langsam absenken."
+   ],
+   "en": [
+    "Grip a weight plate on both sides with both hands.",
+    "Let your arms hang in front of you, elbows softly bent.",
+    "Raise the weight in front of you to shoulder height.",
+    "Hold briefly.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oberkörper lehnt sich zurück.",
+    "Über Kopfhöhe heben."
+   ],
+   "en": [
+    "Leaning back.",
+    "Lifting above head height."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die vordere Schulter arbeitet bei Drückübungen schon viel mit, oft reichen wenige Sätze."
+   ],
+   "en": [
+    "The front delts already work a lot in presses, a few sets are often enough."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-plate-front-raise",
+  "variationOf": "dumbbell-front-raise"
+ },
+ {
+  "id": "cable-front-raise",
+  "name": {
+   "de": "Frontheben (Kabel)",
+   "en": "Cable Front Raise"
+  },
+  "aliases": [
+   "Kabel Frontheben"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "front_delts"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Mit dem Rücken zum unteren Kabel stehen, Griff zwischen den Beinen.",
+    "Arme vor dem Körper hängen lassen, Ellbogen leicht gebeugt.",
+    "Gewicht vor dem Körper bis auf Schulterhöhe anheben.",
+    "Kurz halten.",
+    "Langsam absenken."
+   ],
+   "en": [
+    "Stand with your back to the low cable, handle between your legs.",
+    "Let your arms hang in front of you, elbows softly bent.",
+    "Raise the weight in front of you to shoulder height.",
+    "Hold briefly.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oberkörper lehnt sich zurück.",
+    "Über Kopfhöhe heben."
+   ],
+   "en": [
+    "Leaning back.",
+    "Lifting above head height."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die vordere Schulter arbeitet bei Drückübungen schon viel mit, oft reichen wenige Sätze."
+   ],
+   "en": [
+    "The front delts already work a lot in presses, a few sets are often enough."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-cable-front-raise",
+  "variationOf": "dumbbell-front-raise"
+ },
+ {
+  "id": "reverse-pec-deck",
+  "name": {
+   "de": "Reverse Butterfly (Maschine)",
+   "en": "Reverse Pec Deck"
+  },
+  "aliases": [
+   "Reverse Butterfly",
+   "Reverse Fly Maschine"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "rear_delts"
+  ],
+  "secondaryMuscles": [
+   "upper_back"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Mit der Brust zum Polster sitzen, Griffe auf Schulterhöhe vor dir fassen.",
+    "Arme hängen leicht gebeugt nach unten.",
+    "Arme seitlich nach außen und hinten öffnen, bis sie etwa auf Schulterhöhe sind.",
+    "Schulterblätter nur leicht zusammenführen.",
+    "Langsam zurück."
+   ],
+   "en": [
+    "Sit facing the pad and grab the handles in front of you at shoulder height.",
+    "Let your arms hang down with a slight bend.",
+    "Open your arms out and back until about shoulder height.",
+    "Bring your shoulder blades together only slightly.",
+    "Return slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schweres Gewicht, dann übernimmt der obere Rücken.",
+    "Schwung aus dem Oberkörper."
+   ],
+   "en": [
+    "Too heavy, so the upper back takes over.",
+    "Swinging the torso."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Denke an „Arme weit weg“, nicht an „Schulterblätter zusammen“."
+   ],
+   "en": [
+    "Think \"reach wide\", not \"squeeze the shoulder blades\"."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-reverse-pec-deck"
+ },
+ {
+  "id": "bent-over-dumbbell-reverse-fly",
+  "name": {
+   "de": "Vorgebeugtes Seitheben (Kurzhantel)",
+   "en": "Bent-Over Dumbbell Reverse Fly"
+  },
+  "aliases": [
+   "Vorgebeugtes Seitheben",
+   "Reverse Fly",
+   "Rear Delt Fly"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "rear_delts"
+  ],
+  "secondaryMuscles": [
+   "upper_back"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Oberkörper mit geradem Rücken fast waagerecht vorneigen, Kurzhanteln unter der Brust.",
+    "Arme hängen leicht gebeugt nach unten.",
+    "Arme seitlich nach außen und hinten öffnen, bis sie etwa auf Schulterhöhe sind.",
+    "Schulterblätter nur leicht zusammenführen.",
+    "Langsam zurück."
+   ],
+   "en": [
+    "Hinge forward until your torso is nearly horizontal with a flat back, dumbbells under your chest.",
+    "Let your arms hang down with a slight bend.",
+    "Open your arms out and back until about shoulder height.",
+    "Bring your shoulder blades together only slightly.",
+    "Return slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schweres Gewicht, dann übernimmt der obere Rücken.",
+    "Schwung aus dem Oberkörper."
+   ],
+   "en": [
+    "Too heavy, so the upper back takes over.",
+    "Swinging the torso."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Denke an „Arme weit weg“, nicht an „Schulterblätter zusammen“."
+   ],
+   "en": [
+    "Think \"reach wide\", not \"squeeze the shoulder blades\"."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-bent-over-dumbbell-reverse-fly",
+  "variationOf": "reverse-pec-deck"
+ },
+ {
+  "id": "reverse-cable-fly",
+  "name": {
+   "de": "Reverse Kabel-Fliegende",
+   "en": "Reverse Cable Fly"
+  },
+  "aliases": [
+   "Kabel Reverse Fly",
+   "Cable Rear Delt Fly"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "rear_delts"
+  ],
+  "secondaryMuscles": [
+   "upper_back"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Zwischen zwei Kabeln auf Schulterhöhe stehen und die Kabel über Kreuz greifen.",
+    "Arme hängen leicht gebeugt nach unten.",
+    "Arme seitlich nach außen und hinten öffnen, bis sie etwa auf Schulterhöhe sind.",
+    "Schulterblätter nur leicht zusammenführen.",
+    "Langsam zurück."
+   ],
+   "en": [
+    "Stand between two cables at shoulder height and grab them crossed over.",
+    "Let your arms hang down with a slight bend.",
+    "Open your arms out and back until about shoulder height.",
+    "Bring your shoulder blades together only slightly.",
+    "Return slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schweres Gewicht, dann übernimmt der obere Rücken.",
+    "Schwung aus dem Oberkörper."
+   ],
+   "en": [
+    "Too heavy, so the upper back takes over.",
+    "Swinging the torso."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Denke an „Arme weit weg“, nicht an „Schulterblätter zusammen“."
+   ],
+   "en": [
+    "Think \"reach wide\", not \"squeeze the shoulder blades\"."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-reverse-cable-fly",
+  "variationOf": "reverse-pec-deck"
+ },
+ {
+  "id": "barbell-upright-row",
+  "name": {
+   "de": "Aufrechtes Rudern (Langhantel)",
+   "en": "Barbell Upright Row"
+  },
+  "aliases": [
+   "Aufrechtes Rudern",
+   "Upright Row"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "side_delts",
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "biceps"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Langhantel schulterbreit im Obergriff vor den Oberschenkeln halten.",
+    "Gewicht nah am Körper nach oben ziehen, Ellbogen führen nach außen und oben.",
+    "Bis die Ellbogen etwa auf Schulterhöhe sind.",
+    "Langsam absenken."
+   ],
+   "en": [
+    "Stand tall, hold the barbell shoulder-width overhand in front of your thighs.",
+    "Pull the weight up close to your body, elbows leading out and up.",
+    "Stop when your elbows reach about shoulder height.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu enger Griff und zu hoch ziehen, das kann die Schulter reizen.",
+    "Oberkörper schwingt mit."
+   ],
+   "en": [
+    "Too narrow a grip and pulling too high, which can irritate the shoulder.",
+    "Swinging the torso."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Schulterbreiter Griff ist schulterfreundlicher als ein enger."
+   ],
+   "en": [
+    "A shoulder-width grip is friendlier to the shoulders than a narrow one."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-barbell-upright-row"
+ },
+ {
+  "id": "cable-upright-row",
+  "name": {
+   "de": "Aufrechtes Rudern (Kabel)",
+   "en": "Cable Upright Row"
+  },
+  "aliases": [
+   "Kabel Aufrechtes Rudern"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "side_delts",
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "biceps"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Stange am unteren Kabel schulterbreit im Obergriff halten.",
+    "Gewicht nah am Körper nach oben ziehen, Ellbogen führen nach außen und oben.",
+    "Bis die Ellbogen etwa auf Schulterhöhe sind.",
+    "Langsam absenken."
+   ],
+   "en": [
+    "Stand tall, hold a bar on the low cable shoulder-width overhand.",
+    "Pull the weight up close to your body, elbows leading out and up.",
+    "Stop when your elbows reach about shoulder height.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu enger Griff und zu hoch ziehen, das kann die Schulter reizen.",
+    "Oberkörper schwingt mit."
+   ],
+   "en": [
+    "Too narrow a grip and pulling too high, which can irritate the shoulder.",
+    "Swinging the torso."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Schulterbreiter Griff ist schulterfreundlicher als ein enger."
+   ],
+   "en": [
+    "A shoulder-width grip is friendlier to the shoulders than a narrow one."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-cable-upright-row",
+  "variationOf": "barbell-upright-row"
+ },
+ {
+  "id": "single-arm-landmine-press",
+  "name": {
+   "de": "Landmine Shoulder Press einarmig",
+   "en": "Single-Arm Landmine Press"
+  },
+  "aliases": [
+   "Landmine Schulterdrücken",
+   "Einarmiges Landmine Drücken"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "front_delts"
+  ],
+  "secondaryMuscles": [
+   "upper_chest",
+   "triceps",
+   "obliques"
+  ],
+  "equipment": [
+   "barbell",
+   "landmine"
+  ],
+  "difficulty": 2,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Ende der Langhantel in der Landmine sichern und das andere Ende auf Schulterhöhe halten.",
+    "Schrittstellung, Rumpf fest, leicht nach vorn lehnen.",
+    "Stange nach vorn oben drücken, bis der Arm gestreckt ist.",
+    "Kontrolliert zurück zur Schulter führen."
+   ],
+   "en": [
+    "Secure one end of the barbell in a landmine and hold the other end at shoulder height.",
+    "Take a split stance, brace, lean slightly forward.",
+    "Press the bar up and forward until your arm is straight.",
+    "Bring it back to your shoulder under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hohlkreuz beim Drücken.",
+    "Schulter zieht hoch."
+   ],
+   "en": [
+    "Arching the lower back while pressing.",
+    "Shrugging the shoulder."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Schulterfreundliche Alternative zum Überkopfdrücken."
+   ],
+   "en": [
+    "A shoulder-friendly alternative to overhead pressing."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-single-arm-landmine-press",
+  "variationOf": "landmine-press"
+ },
+ {
+  "id": "pike-push-up",
+  "name": {
+   "de": "Pike Push-up",
+   "en": "Pike Push-up"
+  },
+  "aliases": [
+   "Pike Liegestütz",
+   "Hecht Liegestütz"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper_chest"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   6,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Liegestützposition einnehmen und die Hüfte hoch schieben, bis der Körper ein umgedrehtes V bildet.",
+    "Hände schulterbreit, Kopf zwischen den Armen.",
+    "Ellbogen beugen und den Kopf Richtung Boden vor die Hände absenken.",
+    "Zurück nach oben drücken."
+   ],
+   "en": [
+    "Get into a push-up position and push your hips up into an upside-down V.",
+    "Hands shoulder-width, head between your arms.",
+    "Bend your elbows and lower your head toward the floor in front of your hands.",
+    "Press back up."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte sinkt ab, dann wird es ein normaler Liegestütz.",
+    "Ellbogen weit nach außen."
+   ],
+   "en": [
+    "Hips dropping so it turns into a normal push-up.",
+    "Elbows flaring wide."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Füße erhöht machen die Übung schwerer."
+   ],
+   "en": [
+    "Elevating your feet makes it harder."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-pike-push-up"
+ },
+ {
+  "id": "wall-handstand-push-up",
+  "name": {
+   "de": "Handstand Push-up (an der Wand)",
+   "en": "Wall Handstand Push-up"
+  },
+  "aliases": [
+   "HSPU",
+   "Handstand Liegestütz"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "front_delts",
+   "side_delts",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "traps",
+   "upper_chest"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   3,
+   8
+  ],
+  "instructions": {
+   "de": [
+    "Hände etwa 20 cm vor der Wand aufsetzen und in den Handstand an die Wand schwingen.",
+    "Körper gestreckt, Bauch und Gesäß angespannt.",
+    "Kopf kontrolliert Richtung Boden absenken, bis er den Boden leicht berührt.",
+    "Kraftvoll zurück in den Handstand drücken."
+   ],
+   "en": [
+    "Place your hands about 20 cm from the wall and kick up into a handstand against it.",
+    "Body straight, abs and glutes tight.",
+    "Lower your head under control until it lightly touches the floor.",
+    "Press powerfully back up into the handstand."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Starkes Hohlkreuz.",
+    "Kopf schlägt auf."
+   ],
+   "en": [
+    "Heavy lower-back arch.",
+    "Head crashing into the floor."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Eine gefaltete Matte unter dem Kopf schützt beim Lernen."
+   ],
+   "en": [
+    "A folded mat under your head protects you while learning."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-wall-handstand-push-up",
+  "variationOf": "pike-push-up"
+ },
+ {
+  "id": "y-raise",
+  "name": {
+   "de": "Y-Raise",
+   "en": "Y-Raise"
+  },
+  "aliases": [
+   "Y Heben",
+   "Prone Y Raise"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "side_delts",
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "rear_delts",
+   "upper_back"
+  ],
+  "equipment": [
+   "dumbbell",
+   "incline_bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Bäuchlings auf eine Schrägbank legen, leichte Kurzhanteln hängen nach unten. Arme in Y-Form schräg nach vorn oben heben.",
+    "Oberkörper minimal vorneigen, Ellbogen leicht gebeugt.",
+    "Arme seitlich anheben, bis sie etwa waagerecht sind.",
+    "Ellbogen führen die Bewegung, die Hände bleiben nicht höher als die Ellbogen.",
+    "Langsam absenken."
+   ],
+   "en": [
+    "Lie face down on an incline bench with light dumbbells hanging. Raise your arms forward and up into a Y.",
+    "Lean forward slightly, elbows softly bent.",
+    "Raise your arms out to the sides until about horizontal.",
+    "Lead with your elbows, hands no higher than your elbows.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung aus dem Oberkörper arbeiten.",
+    "Schultern ziehen zu den Ohren.",
+    "Zu schweres Gewicht."
+   ],
+   "en": [
+    "Swinging with the torso.",
+    "Shrugging the shoulders to the ears.",
+    "Going too heavy."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Leichte Gewichte und viele saubere Wiederholungen funktionieren am besten."
+   ],
+   "en": [
+    "Light weights and many clean reps work best."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-y-raise"
+ },
+ {
+  "id": "cable-external-rotation",
+  "name": {
+   "de": "Außenrotation (Kabel)",
+   "en": "Cable External Rotation"
+  },
+  "aliases": [
+   "Außenrotation",
+   "External Rotation"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "primaryMuscles": [
+   "rear_delts"
+  ],
+  "secondaryMuscles": [
+   "upper_back"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Kabel auf Ellbogenhöhe einstellen und seitlich zum Kabel stehen.",
+    "Ellbogen 90° gebeugt eng am Körper, ein Handtuch zwischen Ellbogen und Rumpf hilft.",
+    "Unterarm vom Bauch weg nach außen drehen, der Oberarm bleibt am Körper.",
+    "Langsam zurück zur Mitte."
+   ],
+   "en": [
+    "Set the cable at elbow height and stand side-on to it.",
+    "Elbow bent 90° and tight to your side, a towel between elbow and torso helps.",
+    "Rotate your forearm away from your stomach and out while your upper arm stays at your side.",
+    "Return slowly to the middle."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen löst sich vom Körper.",
+    "Zu schweres Gewicht."
+   ],
+   "en": [
+    "Elbow drifting away from the body.",
+    "Too much weight."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Sehr leicht beginnen, die Rotatoren sind kleine Muskeln."
+   ],
+   "en": [
+    "Start very light, the rotator cuff muscles are small."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-cable-external-rotation"
+ },
+ {
+  "id": "cable-internal-rotation",
+  "name": {
+   "de": "Innenrotation (Kabel)",
+   "en": "Cable Internal Rotation"
+  },
+  "aliases": [
+   "Innenrotation",
+   "Internal Rotation"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "primaryMuscles": [
+   "front_delts"
+  ],
+  "secondaryMuscles": [
+   "chest"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Kabel auf Ellbogenhöhe einstellen und seitlich zum Kabel stehen.",
+    "Ellbogen 90° gebeugt eng am Körper, ein Handtuch zwischen Ellbogen und Rumpf hilft.",
+    "Unterarm von außen zum Bauch hin drehen, der Oberarm bleibt am Körper.",
+    "Langsam zurück zur Mitte."
+   ],
+   "en": [
+    "Set the cable at elbow height and stand side-on to it.",
+    "Elbow bent 90° and tight to your side, a towel between elbow and torso helps.",
+    "Rotate your forearm from the outside toward your stomach while your upper arm stays at your side.",
+    "Return slowly to the middle."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen löst sich vom Körper.",
+    "Zu schweres Gewicht."
+   ],
+   "en": [
+    "Elbow drifting away from the body.",
+    "Too much weight."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Sehr leicht beginnen, die Rotatoren sind kleine Muskeln."
+   ],
+   "en": [
+    "Start very light, the rotator cuff muscles are small."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-cable-internal-rotation",
+  "variationOf": "cable-external-rotation"
+ },
+ {
+  "id": "cuban-press",
+  "name": {
+   "de": "Cuban Press",
+   "en": "Cuban Press"
+  },
+  "aliases": [
+   "Kubanisches Drücken"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "rear_delts",
+   "side_delts"
+  ],
+  "secondaryMuscles": [
+   "traps",
+   "front_delts"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Leichte Kurzhanteln oder Stange vor den Oberschenkeln halten.",
+    "Ellbogen seitlich bis Schulterhöhe ziehen, Unterarme hängen nach unten.",
+    "Unterarme nach oben drehen, bis sie senkrecht stehen.",
+    "Gewicht über den Kopf drücken.",
+    "Bewegung in umgekehrter Reihenfolge zurück."
+   ],
+   "en": [
+    "Hold light dumbbells or a bar in front of your thighs.",
+    "Pull your elbows out to shoulder height, forearms hanging down.",
+    "Rotate your forearms up until they are vertical.",
+    "Press the weight overhead.",
+    "Reverse the sequence to return."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schweres Gewicht.",
+    "Hektische Ausführung."
+   ],
+   "en": [
+    "Too much weight.",
+    "Rushing the movement."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gute Aufwärmübung für die Rotatorenmanschette."
+   ],
+   "en": [
+    "A good warm-up for the rotator cuff."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-cuban-press"
+ }
+]

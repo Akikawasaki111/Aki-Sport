@@ -1,0 +1,1353 @@
+[
+ {
+  "id": "couch-stretch",
+  "name": {
+   "de": "Hüftbeuger-Dehnung (Couch Stretch)",
+   "en": "Couch Stretch"
+  },
+  "aliases": [
+   "Couch Stretch",
+   "Hüftbeuger Dehnung"
+  ],
+  "category": "stretching",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "hip_flexors",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "time",
+  "defaultSets": 2,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Mit dem Rücken zu einer Wand oder Couch knien.",
+    "Ein Knie nah an die Wand, den Fußrücken an die Wand legen.",
+    "Den anderen Fuß vorn aufstellen, Oberkörper aufrichten.",
+    "Gesäß anspannen und das Becken leicht nach vorn schieben."
+   ],
+   "en": [
+    "Kneel with your back to a wall or couch.",
+    "Put one knee close to the wall with the top of the foot against it.",
+    "Place the other foot in front and lift your torso upright.",
+    "Squeeze your glutes and tuck your pelvis slightly forward."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen oder ruckartig dehnen.",
+    "In stechenden Schmerz hinein dehnen."
+   ],
+   "en": [
+    "Bouncing or jerking into the stretch.",
+    "Stretching into sharp pain."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ideal nach langem Sitzen."
+   ],
+   "en": [
+    "Ideal after long periods of sitting."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-couch-stretch"
+ },
+ {
+  "id": "90-90-hip-switch",
+  "name": {
+   "de": "90/90 Hip Switch",
+   "en": "90/90 Hip Switch"
+  },
+  "aliases": [
+   "90 90",
+   "Hip Switch",
+   "90/90"
+  ],
+  "category": "mobility",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "primaryMuscles": [
+   "glutes",
+   "hip_flexors"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "abductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 2,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Boden setzen, beide Knie 90° gebeugt.",
+    "Ein Bein liegt vor dir, das andere seitlich hinter dir.",
+    "Beide Knie gleichzeitig zur anderen Seite drehen.",
+    "Oberkörper bleibt aufrecht, Hände bei Bedarf hinten abstützen."
+   ],
+   "en": [
+    "Sit on the floor with both knees bent 90°.",
+    "One leg lies in front of you, the other to the side behind you.",
+    "Rotate both knees over to the other side at the same time.",
+    "Keep your torso upright, support yourself with your hands behind if needed."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schnell durch die Positionen.",
+    "Luft anhalten."
+   ],
+   "en": [
+    "Rushing through the positions.",
+    "Holding your breath."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsam wechseln, die Hüfte wird mit jeder Wiederholung lockerer."
+   ],
+   "en": [
+    "Switch slowly, your hips loosen with each rep."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-90-90-hip-switch"
+ },
+ {
+  "id": "worlds-greatest-stretch",
+  "name": {
+   "de": "World's Greatest Stretch",
+   "en": "World's Greatest Stretch"
+  },
+  "aliases": [
+   "Worlds Greatest Stretch",
+   "Spiderman mit Rotation"
+  ],
+  "category": "mobility",
+  "mechanics": "compound",
+  "force": "rotation",
+  "primaryMuscles": [
+   "hip_flexors",
+   "upper_back"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "glutes",
+   "adductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "reps",
+  "defaultSets": 2,
+  "defaultRepRange": [
+   5,
+   8
+  ],
+  "instructions": {
+   "de": [
+    "Aus dem Stand einen großen Ausfallschritt nach vorn machen.",
+    "Hand auf der Seite des vorderen Beins innen neben den Fuß setzen.",
+    "Ellbogen Richtung Fußknöchel senken, dann den Arm zur Decke drehen.",
+    "Hand zurück zum Boden und Seite wechseln."
+   ],
+   "en": [
+    "Take a big lunge forward from standing.",
+    "Place the hand on the front-leg side inside your foot.",
+    "Drop your elbow toward your ankle, then rotate that arm to the ceiling.",
+    "Bring the hand back down and switch sides."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schnell durch die Positionen.",
+    "Luft anhalten."
+   ],
+   "en": [
+    "Rushing through the positions.",
+    "Holding your breath."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Perfekt als Aufwärmübung vor jedem Training."
+   ],
+   "en": [
+    "A perfect warm-up before any workout."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-worlds-greatest-stretch"
+ },
+ {
+  "id": "cat-cow",
+  "name": {
+   "de": "Cat-Cow",
+   "en": "Cat-Cow"
+  },
+  "aliases": [
+   "Katze-Kuh",
+   "Cat Camel",
+   "Katzenbuckel"
+  ],
+  "category": "mobility",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "lower_back",
+   "upper_back"
+  ],
+  "secondaryMuscles": [
+   "abs",
+   "neck"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 2,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Vierfüßlerstand: Hände unter den Schultern, Knie unter der Hüfte.",
+    "Beim Ausatmen den Rücken rund machen und das Kinn zur Brust ziehen.",
+    "Beim Einatmen den Rücken senken, Brust nach vorn, Blick nach vorn.",
+    "Langsam im Atemrhythmus wechseln."
+   ],
+   "en": [
+    "Get on all fours: hands under shoulders, knees under hips.",
+    "Exhaling, round your back and tuck your chin.",
+    "Inhaling, drop your back, chest forward, look ahead.",
+    "Switch slowly with your breath."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schnell durch die Positionen.",
+    "Luft anhalten."
+   ],
+   "en": [
+    "Rushing through the positions.",
+    "Holding your breath."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Jeden Wirbel einzeln bewegen."
+   ],
+   "en": [
+    "Move each vertebra individually."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-cat-cow"
+ },
+ {
+  "id": "open-book",
+  "name": {
+   "de": "Thoracic Rotation (offenes Buch)",
+   "en": "Open Book Thoracic Rotation"
+  },
+  "aliases": [
+   "Open Book",
+   "Offenes Buch",
+   "Brustwirbelsäulen Rotation"
+  ],
+  "category": "mobility",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "primaryMuscles": [
+   "upper_back"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "reps",
+  "defaultSets": 2,
+  "defaultRepRange": [
+   8,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Auf die Seite legen, Hüfte und Knie 90° gebeugt, Arme gestreckt vor der Brust.",
+    "Knie bleiben übereinander am Boden.",
+    "Oberen Arm in einem Bogen über die Decke zur anderen Seite öffnen und mit dem Blick folgen.",
+    "Kurz halten und zurück."
+   ],
+   "en": [
+    "Lie on your side with hips and knees bent 90°, arms straight in front of your chest.",
+    "Keep your knees stacked on the floor.",
+    "Open the top arm in an arc over to the other side and follow it with your eyes.",
+    "Hold briefly and return."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schnell durch die Positionen.",
+    "Luft anhalten."
+   ],
+   "en": [
+    "Rushing through the positions.",
+    "Holding your breath."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ein Kissen unter dem Kopf macht es angenehmer."
+   ],
+   "en": [
+    "A pillow under your head makes it more comfortable."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-open-book"
+ },
+ {
+  "id": "doorway-chest-stretch",
+  "name": {
+   "de": "Brustdehnung am Türrahmen",
+   "en": "Doorway Chest Stretch"
+  },
+  "aliases": [
+   "Türrahmen Dehnung",
+   "Brustdehnung"
+  ],
+  "category": "stretching",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "time",
+  "defaultSets": 2,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "In einen Türrahmen stellen.",
+    "Unterarm mit 90° gebeugtem Ellbogen an den Rahmen legen, Ellbogen auf Schulterhöhe.",
+    "Mit einem Schritt nach vorn gehen, bis du die Dehnung in der Brust spürst.",
+    "Halten, dann Seite wechseln."
+   ],
+   "en": [
+    "Stand in a doorway.",
+    "Place your forearm on the frame with the elbow bent 90° at shoulder height.",
+    "Step forward until you feel the stretch in your chest.",
+    "Hold, then switch sides."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen oder ruckartig dehnen.",
+    "In stechenden Schmerz hinein dehnen."
+   ],
+   "en": [
+    "Bouncing or jerking into the stretch.",
+    "Stretching into sharp pain."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Höhere Ellbogenposition dehnt mehr den unteren Brustanteil."
+   ],
+   "en": [
+    "A higher elbow stretches more of the lower chest."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-doorway-chest-stretch"
+ },
+ {
+  "id": "lat-stretch",
+  "name": {
+   "de": "Lat-Dehnung",
+   "en": "Lat Stretch"
+  },
+  "aliases": [
+   "Lat Dehnung",
+   "Latissimus Dehnung"
+  ],
+  "category": "stretching",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "equipment": [
+   "rack"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 2,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Mit beiden Händen eine Stange oder einen Rahmen auf Hüfthöhe fassen.",
+    "Zurückgehen und die Hüfte nach hinten schieben, Arme gestreckt.",
+    "Oberkörper sinkt zwischen die Arme.",
+    "Gewicht etwas zur Seite verlagern, um eine Seite stärker zu dehnen."
+   ],
+   "en": [
+    "Grab a bar or rack at hip height with both hands.",
+    "Step back and push your hips back with straight arms.",
+    "Let your chest sink between your arms.",
+    "Shift your weight to one side to stretch it more."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen oder ruckartig dehnen.",
+    "In stechenden Schmerz hinein dehnen."
+   ],
+   "en": [
+    "Bouncing or jerking into the stretch.",
+    "Stretching into sharp pain."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gut vor Überkopfübungen und Klimmzügen."
+   ],
+   "en": [
+    "Good before overhead lifts and pull-ups."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-lat-stretch"
+ },
+ {
+  "id": "hamstring-stretch",
+  "name": {
+   "de": "Hamstring-Dehnung",
+   "en": "Hamstring Stretch"
+  },
+  "aliases": [
+   "Beinbeuger Dehnung",
+   "Hamstring Dehnung"
+  ],
+  "category": "stretching",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "lower_back"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 2,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Beine gestreckt, Knie nicht durchgedrückt.",
+    "Hüfte nach hinten schieben und mit geradem Rücken nach vorn beugen.",
+    "Hände Richtung Boden sinken lassen.",
+    "Halten und bei jedem Ausatmen etwas tiefer gehen."
+   ],
+   "en": [
+    "Stand tall with straight legs, knees not locked.",
+    "Push your hips back and bend forward with a flat back.",
+    "Let your hands sink toward the floor.",
+    "Hold and go a little deeper with each exhale."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen oder ruckartig dehnen.",
+    "In stechenden Schmerz hinein dehnen."
+   ],
+   "en": [
+    "Bouncing or jerking into the stretch.",
+    "Stretching into sharp pain."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gerader Rücken ist wichtiger als die Tiefe."
+   ],
+   "en": [
+    "A flat back matters more than depth."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-hamstring-stretch"
+ },
+ {
+  "id": "standing-quad-stretch",
+  "name": {
+   "de": "Quadrizeps-Dehnung stehend",
+   "en": "Standing Quad Stretch"
+  },
+  "aliases": [
+   "Oberschenkel Dehnung",
+   "Quad Stretch"
+  ],
+  "category": "stretching",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "time",
+  "defaultSets": 2,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Auf einem Bein stehen, bei Bedarf an der Wand festhalten.",
+    "Anderen Fuß hinter dir mit der Hand fassen.",
+    "Ferse zum Gesäß ziehen, Knie zeigen nach unten und bleiben nebeneinander.",
+    "Becken leicht nach vorn schieben, halten und Seite wechseln."
+   ],
+   "en": [
+    "Stand on one leg, hold a wall if needed.",
+    "Grab your other foot behind you with your hand.",
+    "Pull your heel toward your glutes, knees pointing down and side by side.",
+    "Tuck your pelvis slightly forward, hold and switch sides."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen oder ruckartig dehnen.",
+    "In stechenden Schmerz hinein dehnen."
+   ],
+   "en": [
+    "Bouncing or jerking into the stretch.",
+    "Stretching into sharp pain."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gesäß anspannen verstärkt die Dehnung."
+   ],
+   "en": [
+    "Squeezing your glutes deepens the stretch."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-standing-quad-stretch"
+ },
+ {
+  "id": "wall-calf-stretch",
+  "name": {
+   "de": "Wadendehnung an der Wand",
+   "en": "Wall Calf Stretch"
+  },
+  "aliases": [
+   "Wadendehnung",
+   "Calf Stretch"
+  ],
+  "category": "stretching",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "time",
+  "defaultSets": 2,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Mit den Händen an eine Wand stützen.",
+    "Ein Bein weit nach hinten stellen, Ferse am Boden, Bein gestreckt.",
+    "Vorderes Knie beugen und die Hüfte Richtung Wand schieben.",
+    "Halten und Seite wechseln."
+   ],
+   "en": [
+    "Brace your hands against a wall.",
+    "Step one leg far back with the heel down and the leg straight.",
+    "Bend your front knee and push your hips toward the wall.",
+    "Hold and switch sides."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen oder ruckartig dehnen.",
+    "In stechenden Schmerz hinein dehnen."
+   ],
+   "en": [
+    "Bouncing or jerking into the stretch.",
+    "Stretching into sharp pain."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Mit gebeugtem hinteren Knie dehnst du den tiefen Wadenmuskel."
+   ],
+   "en": [
+    "With the back knee bent you stretch the deeper calf muscle."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-wall-calf-stretch"
+ },
+ {
+  "id": "pigeon-pose",
+  "name": {
+   "de": "Pigeon Pose",
+   "en": "Pigeon Pose"
+  },
+  "aliases": [
+   "Taube",
+   "Pigeon Stretch",
+   "Tauben Pose"
+  ],
+  "category": "stretching",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hip_flexors",
+   "abductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "time",
+  "defaultSets": 2,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Aus dem Vierfüßlerstand ein Knie nach vorn hinter die Hand bringen.",
+    "Unterschenkel schräg vor dem Körper ablegen.",
+    "Anderes Bein gestreckt nach hinten schieben, Hüfte gerade.",
+    "Oberkörper aufrichten oder nach vorn ablegen, halten."
+   ],
+   "en": [
+    "From all fours, bring one knee forward behind your hand.",
+    "Lay your shin across in front of your body.",
+    "Slide the other leg straight back, hips square.",
+    "Stay upright or fold forward and hold."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen oder ruckartig dehnen.",
+    "In stechenden Schmerz hinein dehnen."
+   ],
+   "en": [
+    "Bouncing or jerking into the stretch.",
+    "Stretching into sharp pain."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ein Kissen unter der Hüfte hilft bei steifer Hüfte."
+   ],
+   "en": [
+    "A cushion under your hip helps if you are stiff."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-pigeon-pose"
+ },
+ {
+  "id": "childs-pose",
+  "name": {
+   "de": "Child's Pose",
+   "en": "Child's Pose"
+  },
+  "aliases": [
+   "Kindhaltung",
+   "Childs Pose",
+   "Balasana"
+  ],
+  "category": "stretching",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "lower_back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 2,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Auf die Knie setzen, große Zehen berühren sich.",
+    "Gesäß Richtung Fersen sinken lassen.",
+    "Oberkörper nach vorn ablegen, Arme lang nach vorn.",
+    "Stirn auf den Boden, entspannt atmen."
+   ],
+   "en": [
+    "Kneel down with your big toes touching.",
+    "Sit your hips back toward your heels.",
+    "Fold your torso forward with your arms reaching long.",
+    "Rest your forehead on the floor and breathe easily."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen oder ruckartig dehnen.",
+    "In stechenden Schmerz hinein dehnen."
+   ],
+   "en": [
+    "Bouncing or jerking into the stretch.",
+    "Stretching into sharp pain."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Knie weiter auseinander macht es angenehmer für die Hüfte."
+   ],
+   "en": [
+    "Wider knees are more comfortable for the hips."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-childs-pose"
+ },
+ {
+  "id": "deep-squat-hold",
+  "name": {
+   "de": "Deep Squat Hold",
+   "en": "Deep Squat Hold"
+  },
+  "aliases": [
+   "Tiefe Hocke",
+   "Asian Squat",
+   "Squat Hold"
+  ],
+  "category": "mobility",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "adductors",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "lower_back"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 2,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Etwas breiter als schulterbreit stehen, Zehen leicht nach außen.",
+    "So tief wie möglich in die Hocke sinken, Fersen am Boden.",
+    "Ellbogen innen an die Knie und die Knie sanft nach außen drücken.",
+    "Brust aufrichten und halten."
+   ],
+   "en": [
+    "Stand slightly wider than shoulder-width, toes turned out.",
+    "Sink as deep as possible into a squat, heels down.",
+    "Place your elbows inside your knees and gently push them out.",
+    "Lift your chest and hold."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen oder ruckartig dehnen.",
+    "In stechenden Schmerz hinein dehnen."
+   ],
+   "en": [
+    "Bouncing or jerking into the stretch.",
+    "Stretching into sharp pain."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Bei Bedarf an einer Stange festhalten oder Fersen erhöhen."
+   ],
+   "en": [
+    "Hold onto a post or raise your heels if needed."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-deep-squat-hold"
+ },
+ {
+  "id": "band-pull-apart",
+  "name": {
+   "de": "Band Pull-Apart",
+   "en": "Band Pull-Apart"
+  },
+  "aliases": [
+   "Band Pull Apart",
+   "Band auseinanderziehen"
+  ],
+  "category": "mobility",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "rear_delts",
+   "upper_back"
+  ],
+  "secondaryMuscles": [
+   "traps"
+  ],
+  "equipment": [
+   "resistance_band"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   15,
+   25
+  ],
+  "instructions": {
+   "de": [
+    "Ein leichtes Band schulterbreit vor dem Körper auf Schulterhöhe halten.",
+    "Arme fast gestreckt.",
+    "Band auseinanderziehen, bis es die Brust berührt.",
+    "Kontrolliert zurück."
+   ],
+   "en": [
+    "Hold a light band shoulder-width in front of you at shoulder height.",
+    "Arms almost straight.",
+    "Pull the band apart until it touches your chest.",
+    "Return under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schnell durch die Positionen.",
+    "Luft anhalten."
+   ],
+   "en": [
+    "Rushing through the positions.",
+    "Holding your breath."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ideal zwischen Drücksätzen oder am Schreibtisch."
+   ],
+   "en": [
+    "Ideal between pressing sets or at your desk."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-band-pull-apart"
+ },
+ {
+  "id": "shoulder-dislocates",
+  "name": {
+   "de": "Shoulder Dislocates (Band/Stab)",
+   "en": "Shoulder Dislocates"
+  },
+  "aliases": [
+   "Schulterkreisen mit Stab",
+   "Dislocates",
+   "Pass Throughs"
+  ],
+  "category": "mobility",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "primaryMuscles": [
+   "front_delts",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "rear_delts",
+   "upper_back"
+  ],
+  "equipment": [
+   "resistance_band"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 2,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Band oder Stab mit sehr breitem Griff vor den Oberschenkeln halten.",
+    "Arme gestreckt in einem Bogen über den Kopf führen.",
+    "Weiter hinter den Körper bis zum Gesäß.",
+    "Denselben Weg zurück."
+   ],
+   "en": [
+    "Hold a band or stick with a very wide grip in front of your thighs.",
+    "Bring your straight arms in an arc overhead.",
+    "Continue behind your body down to your glutes.",
+    "Return the same way."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schnell durch die Positionen.",
+    "Luft anhalten."
+   ],
+   "en": [
+    "Rushing through the positions.",
+    "Holding your breath."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Griff schrittweise enger machen, nie mit gebeugten Armen erzwingen."
+   ],
+   "en": [
+    "Narrow your grip gradually, never force it with bent arms."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-shoulder-dislocates"
+ },
+ {
+  "id": "foam-roll-thighs",
+  "name": {
+   "de": "Faszienrolle Oberschenkel",
+   "en": "Foam Roll Thighs"
+  },
+  "aliases": [
+   "Foam Roller Oberschenkel",
+   "Faszienrolle Beine"
+  ],
+  "category": "mobility",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "abductors"
+  ],
+  "equipment": [
+   "foam_roller"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 1,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Bäuchlings mit den Oberschenkeln auf die Rolle legen, Unterarme am Boden.",
+    "Körper gerade halten, Gewicht über die Arme steuern.",
+    "Langsam vor und zurück rollen, etwa 2–3 cm pro Sekunde.",
+    "Auf empfindlichen Punkten kurz verweilen und ruhig atmen."
+   ],
+   "en": [
+    "Lie face down with your thighs on the roller, forearms on the floor.",
+    "Keep your body straight and control the pressure with your arms.",
+    "Roll slowly back and forth, about 2–3 cm per second.",
+    "Pause briefly on tender spots and breathe calmly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schnell rollen.",
+    "Direkt über Gelenke oder den unteren Rücken rollen."
+   ],
+   "en": [
+    "Rolling too fast.",
+    "Rolling directly over joints or the lower back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "30–60 Sekunden pro Bereich reichen."
+   ],
+   "en": [
+    "30–60 seconds per area is enough."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-foam-roll-thighs"
+ },
+ {
+  "id": "foam-roll-upper-back",
+  "name": {
+   "de": "Faszienrolle oberer Rücken",
+   "en": "Foam Roll Upper Back"
+  },
+  "aliases": [
+   "Foam Roller Rücken",
+   "Faszienrolle BWS"
+  ],
+  "category": "mobility",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "upper_back"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "traps"
+  ],
+  "equipment": [
+   "foam_roller"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 1,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Rolle quer unter den oberen Rücken legen, Füße aufgestellt.",
+    "Hände hinter dem Kopf, Hüfte leicht anheben.",
+    "Langsam vor und zurück rollen, etwa 2–3 cm pro Sekunde.",
+    "Auf empfindlichen Punkten kurz verweilen und ruhig atmen."
+   ],
+   "en": [
+    "Place the roller across your upper back with your feet planted.",
+    "Hands behind your head, lift your hips slightly.",
+    "Roll slowly back and forth, about 2–3 cm per second.",
+    "Pause briefly on tender spots and breathe calmly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schnell rollen.",
+    "Direkt über Gelenke oder den unteren Rücken rollen."
+   ],
+   "en": [
+    "Rolling too fast.",
+    "Rolling directly over joints or the lower back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "30–60 Sekunden pro Bereich reichen."
+   ],
+   "en": [
+    "30–60 seconds per area is enough."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-foam-roll-upper-back"
+ },
+ {
+  "id": "knee-to-wall-ankle-mobility",
+  "name": {
+   "de": "Ankle Mobility (Knie zur Wand)",
+   "en": "Knee-to-Wall Ankle Mobility"
+  },
+  "aliases": [
+   "Knee to Wall",
+   "Sprunggelenk Mobilität",
+   "Ankle Mobility"
+  ],
+  "category": "mobility",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "reps",
+  "defaultSets": 2,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Vor eine Wand knien, ein Fuß etwa eine Handbreit vor der Wand.",
+    "Ferse bleibt am Boden.",
+    "Knie nach vorn über die Zehen Richtung Wand schieben.",
+    "Zurück und wiederholen, Fuß schrittweise weiter wegstellen."
+   ],
+   "en": [
+    "Kneel facing a wall with one foot about a hand-width from it.",
+    "Keep your heel on the floor.",
+    "Push your knee forward over your toes toward the wall.",
+    "Return and repeat, moving your foot further away step by step."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schnell durch die Positionen.",
+    "Luft anhalten."
+   ],
+   "en": [
+    "Rushing through the positions.",
+    "Holding your breath."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Hilft bei der Tiefe in der Kniebeuge."
+   ],
+   "en": [
+    "Helps your squat depth."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-knee-to-wall-ankle-mobility"
+ },
+ {
+  "id": "scorpion-stretch",
+  "name": {
+   "de": "Scorpion Stretch",
+   "en": "Scorpion Stretch"
+  },
+  "aliases": [
+   "Skorpion Dehnung",
+   "Scorpion"
+  ],
+  "category": "mobility",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "primaryMuscles": [
+   "hip_flexors",
+   "lower_back"
+  ],
+  "secondaryMuscles": [
+   "obliques",
+   "chest"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 2,
+  "defaultRepRange": [
+   6,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Bäuchlings auf den Boden legen, Arme seitlich ausgestreckt.",
+    "Ein Bein beugen und über den Körper zur gegenüberliegenden Hand führen.",
+    "Schultern bleiben möglichst am Boden.",
+    "Zurück und Seite wechseln."
+   ],
+   "en": [
+    "Lie face down with your arms stretched out to the sides.",
+    "Bend one leg and bring it across your body toward the opposite hand.",
+    "Keep your shoulders on the floor as much as possible.",
+    "Return and switch sides."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schnell durch die Positionen.",
+    "Luft anhalten."
+   ],
+   "en": [
+    "Rushing through the positions.",
+    "Holding your breath."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsam und kontrolliert, nicht schwingen."
+   ],
+   "en": [
+    "Slow and controlled, do not swing."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-scorpion-stretch"
+ },
+ {
+  "id": "downward-dog",
+  "name": {
+   "de": "Downward Dog",
+   "en": "Downward Dog"
+  },
+  "aliases": [
+   "Herabschauender Hund",
+   "Down Dog"
+  ],
+  "category": "stretching",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "hamstrings",
+   "calves"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "front_delts"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 2,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Aus dem Vierfüßlerstand die Hüfte nach oben hinten schieben.",
+    "Arme gestreckt, Kopf zwischen den Armen.",
+    "Fersen Richtung Boden sinken lassen.",
+    "Rücken lang, Knie bei Bedarf leicht beugen."
+   ],
+   "en": [
+    "From all fours, push your hips up and back.",
+    "Arms straight, head between your arms.",
+    "Let your heels sink toward the floor.",
+    "Back long, bend your knees slightly if needed."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen oder ruckartig dehnen.",
+    "In stechenden Schmerz hinein dehnen."
+   ],
+   "en": [
+    "Bouncing or jerking into the stretch.",
+    "Stretching into sharp pain."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Abwechselnd die Fersen senken lockert die Waden."
+   ],
+   "en": [
+    "Pedaling your heels loosens the calves."
+   ]
+  },
+  "breathing": {
+   "de": "Langsam und tief atmen. Mit jedem Ausatmen etwas tiefer in die Position sinken.",
+   "en": "Breathe slowly and deeply. Sink a little deeper into the position with every exhale."
+  },
+  "animationId": "anim-downward-dog"
+ }
+]

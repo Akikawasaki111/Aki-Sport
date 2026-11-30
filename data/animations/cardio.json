@@ -1,0 +1,223 @@
+[
+ {
+  "id": "anim-treadmill-walk",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "walk"
+  },
+  "highlight": [
+   "quads",
+   "calves"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-treadmill-run",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "run"
+  },
+  "highlight": [
+   "quads",
+   "calves",
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "hip_flexors"
+  ]
+ },
+ {
+  "id": "anim-incline-treadmill-walk",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "incline_walk"
+  },
+  "highlight": [
+   "glutes",
+   "calves"
+  ],
+  "secondary": [
+   "hamstrings",
+   "quads"
+  ]
+ },
+ {
+  "id": "anim-stationary-bike",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "bike"
+  },
+  "highlight": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "calves"
+  ]
+ },
+ {
+  "id": "anim-rowing-machine",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "rower"
+  },
+  "highlight": [
+   "upper_back",
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "hamstrings",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-elliptical",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "elliptical"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves",
+   "chest",
+   "upper_back"
+  ]
+ },
+ {
+  "id": "anim-stair-climber",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "stairs"
+  },
+  "highlight": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "calves",
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-jump-rope",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "jump_rope"
+  },
+  "highlight": [
+   "calves"
+  ],
+  "secondary": [
+   "quads",
+   "forearms",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-jumping-jacks",
+  "template": "jump",
+  "params": {
+   "pos": "jacks"
+  },
+  "highlight": [
+   "calves",
+   "side_delts"
+  ],
+  "secondary": [
+   "quads",
+   "glutes",
+   "abductors"
+  ]
+ },
+ {
+  "id": "anim-high-knees",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "high_knees"
+  },
+  "highlight": [
+   "hip_flexors",
+   "quads"
+  ],
+  "secondary": [
+   "calves",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-butt-kicks",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "butt_kicks"
+  },
+  "highlight": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves",
+   "quads"
+  ]
+ },
+ {
+  "id": "anim-assault-bike",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "assault"
+  },
+  "highlight": [
+   "quads",
+   "front_delts"
+  ],
+  "secondary": [
+   "glutes",
+   "chest",
+   "upper_back",
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-skierg",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "skierg"
+  },
+  "highlight": [
+   "lats",
+   "triceps",
+   "abs"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-shadow-boxing",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "shadow_boxing"
+  },
+  "highlight": [
+   "front_delts",
+   "obliques"
+  ],
+  "secondary": [
+   "triceps",
+   "calves",
+   "abs"
+  ]
+ }
+]

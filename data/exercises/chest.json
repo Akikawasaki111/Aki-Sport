@@ -1,0 +1,1989 @@
+[
+ {
+  "id": "barbell-bench-press",
+  "name": {
+   "de": "Bankdrücken (Langhantel)",
+   "en": "Barbell Bench Press"
+  },
+  "aliases": [
+   "Bankdrücken",
+   "Bench Press",
+   "Flachbankdrücken",
+   "LH Bankdrücken"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "equipment": [
+   "barbell",
+   "bench",
+   "rack"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   5,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Lege dich auf die Bank, Augen unter der Stange, Füße fest am Boden.",
+    "Schulterblätter zusammen und nach unten ziehen, leichtes Hohlkreuz.",
+    "Stange etwas breiter als schulterbreit greifen und aus der Ablage heben.",
+    "Gewicht kontrolliert zur unteren Brust absenken, Ellbogen etwa 45° vom Körper.",
+    "Kurz auf der Brust ankommen, nicht abfedern lassen.",
+    "Gewicht kraftvoll nach oben drücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Lie on the bench with your eyes under the bar and feet planted.",
+    "Pull your shoulder blades back and down, keep a slight arch.",
+    "Grip the bar slightly wider than shoulder width and unrack it.",
+    "Lower the weight under control to your lower chest, elbows about 45° from your torso.",
+    "Touch the chest briefly without bouncing.",
+    "Press the weight up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen 90° seitlich abgespreizt.",
+    "Gesäß hebt von der Bank ab.",
+    "Gewicht prallt von der Brust ab."
+   ],
+   "en": [
+    "Elbows flared out to 90°.",
+    "Hips lift off the bench.",
+    "Bouncing the weight off the chest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Drücke die Füße in den Boden, als wolltest du dich nach hinten schieben.",
+    "Bei schweren Sätzen einen Spotter nutzen."
+   ],
+   "en": [
+    "Drive your feet into the floor as if pushing yourself back.",
+    "Use a spotter for heavy sets."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-barbell-bench-press"
+ },
+ {
+  "id": "dumbbell-bench-press",
+  "name": {
+   "de": "Bankdrücken (Kurzhantel)",
+   "en": "Dumbbell Bench Press"
+  },
+  "aliases": [
+   "KH Bankdrücken",
+   "DB Bench Press",
+   "Kurzhantel Bankdrücken"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Lege dich auf die Bank, Augen unter der Stange, Füße fest am Boden.",
+    "Schulterblätter zusammen und nach unten ziehen, leichtes Hohlkreuz.",
+    "Kurzhanteln über der Brust halten, Handflächen Richtung Füße.",
+    "Gewicht kontrolliert zur unteren Brust absenken, Ellbogen etwa 45° vom Körper.",
+    "Kurz auf der Brust ankommen, nicht abfedern lassen.",
+    "Gewicht kraftvoll nach oben drücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Lie on the bench with your eyes under the bar and feet planted.",
+    "Pull your shoulder blades back and down, keep a slight arch.",
+    "Hold the dumbbells over your chest, palms facing your feet.",
+    "Lower the weight under control to your lower chest, elbows about 45° from your torso.",
+    "Touch the chest briefly without bouncing.",
+    "Press the weight up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen 90° seitlich abgespreizt.",
+    "Gesäß hebt von der Bank ab.",
+    "Gewicht prallt von der Brust ab."
+   ],
+   "en": [
+    "Elbows flared out to 90°.",
+    "Hips lift off the bench.",
+    "Bouncing the weight off the chest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Drücke die Füße in den Boden, als wolltest du dich nach hinten schieben.",
+    "Bei schweren Sätzen einen Spotter nutzen."
+   ],
+   "en": [
+    "Drive your feet into the floor as if pushing yourself back.",
+    "Use a spotter for heavy sets."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-dumbbell-bench-press",
+  "variationOf": "barbell-bench-press"
+ },
+ {
+  "id": "barbell-incline-bench-press",
+  "name": {
+   "de": "Schrägbankdrücken (Langhantel)",
+   "en": "Incline Barbell Bench Press"
+  },
+  "aliases": [
+   "Schrägbankdrücken",
+   "Incline Bench Press",
+   "LH Schrägbank"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "upper_chest",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "triceps"
+  ],
+  "equipment": [
+   "barbell",
+   "incline_bench",
+   "rack"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   6,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Bank auf 30–45° einstellen und Füße fest aufsetzen.",
+    "Schulterblätter zurück und nach unten ziehen, Brust raus.",
+    "Stange etwas breiter als schulterbreit greifen und aus der Ablage heben.",
+    "Gewicht zur oberen Brust knapp unter dem Schlüsselbein absenken.",
+    "Senkrecht nach oben drücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Set the bench to 30–45° and plant your feet.",
+    "Pull your shoulder blades back and down, chest up.",
+    "Grip the bar slightly wider than shoulder width and unrack it.",
+    "Lower the weight to your upper chest just below the collarbone.",
+    "Press straight up until your arms are extended."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Bank zu steil, dann arbeiten fast nur die Schultern.",
+    "Schultern rollen nach vorn.",
+    "Gewicht wird zum Hals abgesenkt."
+   ],
+   "en": [
+    "Bench too steep, so the shoulders take over.",
+    "Shoulders roll forward.",
+    "Lowering the weight toward the neck."
+   ]
+  },
+  "tips": {
+   "de": [
+    "30° reicht meist für den oberen Brustanteil."
+   ],
+   "en": [
+    "30° is usually enough to target the upper chest."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-barbell-incline-bench-press",
+  "variationOf": "barbell-bench-press"
+ },
+ {
+  "id": "dumbbell-incline-bench-press",
+  "name": {
+   "de": "Schrägbankdrücken (Kurzhantel)",
+   "en": "Incline Dumbbell Bench Press"
+  },
+  "aliases": [
+   "Schrägbankdrücken (KH)",
+   "Incline DB Press",
+   "KH Schrägbankdrücken"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "upper_chest",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "triceps"
+  ],
+  "equipment": [
+   "dumbbell",
+   "incline_bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Bank auf 30–45° einstellen und Füße fest aufsetzen.",
+    "Schulterblätter zurück und nach unten ziehen, Brust raus.",
+    "Kurzhanteln über der Brust halten, Handflächen Richtung Füße.",
+    "Gewicht zur oberen Brust knapp unter dem Schlüsselbein absenken.",
+    "Senkrecht nach oben drücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Set the bench to 30–45° and plant your feet.",
+    "Pull your shoulder blades back and down, chest up.",
+    "Hold the dumbbells over your chest, palms facing your feet.",
+    "Lower the weight to your upper chest just below the collarbone.",
+    "Press straight up until your arms are extended."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Bank zu steil, dann arbeiten fast nur die Schultern.",
+    "Schultern rollen nach vorn.",
+    "Gewicht wird zum Hals abgesenkt."
+   ],
+   "en": [
+    "Bench too steep, so the shoulders take over.",
+    "Shoulders roll forward.",
+    "Lowering the weight toward the neck."
+   ]
+  },
+  "tips": {
+   "de": [
+    "30° reicht meist für den oberen Brustanteil."
+   ],
+   "en": [
+    "30° is usually enough to target the upper chest."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-dumbbell-incline-bench-press",
+  "variationOf": "barbell-incline-bench-press"
+ },
+ {
+  "id": "barbell-decline-bench-press",
+  "name": {
+   "de": "Negativbankdrücken (Langhantel)",
+   "en": "Decline Barbell Bench Press"
+  },
+  "aliases": [
+   "Negativbankdrücken",
+   "Decline Bench Press"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "equipment": [
+   "barbell",
+   "bench",
+   "rack"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   6,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Beine in der Negativbank fixieren und langsam zurücklegen.",
+    "Schulterblätter zusammenziehen, Rumpf fest.",
+    "Stange etwas breiter als schulterbreit greifen und aus der Ablage heben.",
+    "Gewicht kontrolliert zur unteren Brust absenken.",
+    "Nach oben drücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Secure your legs in the decline bench and lie back slowly.",
+    "Squeeze your shoulder blades together, brace your core.",
+    "Grip the bar slightly wider than shoulder width and unrack it.",
+    "Lower the weight under control to your lower chest.",
+    "Press up until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu großer Bewegungsweg mit abspreizenden Ellbogen.",
+    "Schnelles Aufrichten nach dem Satz, dabei wird dir schwindelig."
+   ],
+   "en": [
+    "Too long a range with flared elbows.",
+    "Sitting up quickly after the set, which can make you dizzy."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Nach dem Satz erst kurz liegen bleiben, dann aufsetzen."
+   ],
+   "en": [
+    "Stay lying for a moment after the set before sitting up."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-barbell-decline-bench-press",
+  "variationOf": "barbell-bench-press"
+ },
+ {
+  "id": "dumbbell-decline-bench-press",
+  "name": {
+   "de": "Negativbankdrücken (Kurzhantel)",
+   "en": "Decline Dumbbell Bench Press"
+  },
+  "aliases": [
+   "Decline DB Press",
+   "KH Negativbankdrücken"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Beine in der Negativbank fixieren und langsam zurücklegen.",
+    "Schulterblätter zusammenziehen, Rumpf fest.",
+    "Kurzhanteln über der Brust halten, Handflächen Richtung Füße.",
+    "Gewicht kontrolliert zur unteren Brust absenken.",
+    "Nach oben drücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Secure your legs in the decline bench and lie back slowly.",
+    "Squeeze your shoulder blades together, brace your core.",
+    "Hold the dumbbells over your chest, palms facing your feet.",
+    "Lower the weight under control to your lower chest.",
+    "Press up until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu großer Bewegungsweg mit abspreizenden Ellbogen.",
+    "Schnelles Aufrichten nach dem Satz, dabei wird dir schwindelig."
+   ],
+   "en": [
+    "Too long a range with flared elbows.",
+    "Sitting up quickly after the set, which can make you dizzy."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Nach dem Satz erst kurz liegen bleiben, dann aufsetzen."
+   ],
+   "en": [
+    "Stay lying for a moment after the set before sitting up."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-dumbbell-decline-bench-press",
+  "variationOf": "barbell-decline-bench-press"
+ },
+ {
+  "id": "dumbbell-fly",
+  "name": {
+   "de": "Fliegende (Kurzhantel, flach)",
+   "en": "Dumbbell Fly"
+  },
+  "aliases": [
+   "Fliegende",
+   "Flys",
+   "Chest Fly",
+   "Kurzhantel Fliegende"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Mit Kurzhanteln auf die Bank legen, Arme über der Brust, Handflächen zueinander.",
+    "Ellbogen leicht gebeugt fixieren.",
+    "Arme in einem weiten Bogen seitlich absenken, bis du eine Dehnung in der Brust spürst.",
+    "Die Hanteln im gleichen Bogen wieder über der Brust zusammenführen."
+   ],
+   "en": [
+    "Lie on the bench with dumbbells over your chest, palms facing each other.",
+    "Lock a slight bend in your elbows.",
+    "Lower your arms in a wide arc until you feel a stretch in your chest.",
+    "Bring the dumbbells back together over your chest in the same arc."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen werden gebeugt, aus dem Fliegenden wird Drücken.",
+    "Zu tief absenken, das belastet die Schultern."
+   ],
+   "en": [
+    "Bending the elbows so it turns into a press.",
+    "Lowering too far, which strains the shoulders."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Stell dir vor, du umarmst einen großen Baum."
+   ],
+   "en": [
+    "Imagine hugging a large tree."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-dumbbell-fly"
+ },
+ {
+  "id": "incline-dumbbell-fly",
+  "name": {
+   "de": "Fliegende (Kurzhantel, schräg)",
+   "en": "Incline Dumbbell Fly"
+  },
+  "aliases": [
+   "Schrägbank Fliegende",
+   "Incline Fly"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "upper_chest",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts"
+  ],
+  "equipment": [
+   "dumbbell",
+   "incline_bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Mit Kurzhanteln auf die Bank legen, Arme über der Brust, Handflächen zueinander.",
+    "Ellbogen leicht gebeugt fixieren.",
+    "Arme in einem weiten Bogen seitlich absenken, bis du eine Dehnung in der Brust spürst.",
+    "Die Hanteln im gleichen Bogen wieder über der Brust zusammenführen."
+   ],
+   "en": [
+    "Lie on the bench with dumbbells over your chest, palms facing each other.",
+    "Lock a slight bend in your elbows.",
+    "Lower your arms in a wide arc until you feel a stretch in your chest.",
+    "Bring the dumbbells back together over your chest in the same arc."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen werden gebeugt, aus dem Fliegenden wird Drücken.",
+    "Zu tief absenken, das belastet die Schultern."
+   ],
+   "en": [
+    "Bending the elbows so it turns into a press.",
+    "Lowering too far, which strains the shoulders."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Stell dir vor, du umarmst einen großen Baum."
+   ],
+   "en": [
+    "Imagine hugging a large tree."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-incline-dumbbell-fly",
+  "variationOf": "dumbbell-fly"
+ },
+ {
+  "id": "cable-crossover-high-to-low",
+  "name": {
+   "de": "Kabel-Crossover (hoch → tief)",
+   "en": "Cable Crossover (High to Low)"
+  },
+  "aliases": [
+   "Kabelzug Crossover",
+   "Cable Crossover",
+   "Kabelziehen"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Griffe an den Kabeln oben einstellen und je einen Griff nehmen.",
+    "Einen Schritt nach vorn, leichte Schrittstellung, Oberkörper leicht nach vorn.",
+    "Ellbogen leicht gebeugt fixieren, Brust raus.",
+    "Hände in einem Bogen nach unten vor die Hüfte zusammenführen.",
+    "Kurz die Brust anspannen und langsam zurück in die Dehnung."
+   ],
+   "en": [
+    "Set the cable handles high and grab one in each hand.",
+    "Step forward into a slight split stance, lean forward a little.",
+    "Lock a slight elbow bend, chest up.",
+    "Bring your hands together in an arc down in front of your hips.",
+    "Squeeze your chest briefly and return slowly into the stretch."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arme ziehen statt im Bogen zu führen.",
+    "Schultern rollen nach vorn."
+   ],
+   "en": [
+    "Pulling with the arms instead of moving in an arc.",
+    "Shoulders rolling forward."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsame Rückbewegung bringt mehr als schweres Gewicht."
+   ],
+   "en": [
+    "A slow return beats heavy weight."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-cable-crossover-high-to-low"
+ },
+ {
+  "id": "cable-crossover-low-to-high",
+  "name": {
+   "de": "Kabel-Crossover (tief → hoch)",
+   "en": "Cable Crossover (Low to High)"
+  },
+  "aliases": [
+   "Low to High Fly",
+   "Kabel Fliegende von unten"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "upper_chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Griffe an den Kabeln unten einstellen und je einen Griff nehmen.",
+    "Einen Schritt nach vorn, leichte Schrittstellung, Oberkörper leicht nach vorn.",
+    "Ellbogen leicht gebeugt fixieren, Brust raus.",
+    "Hände in einem Bogen nach oben auf Kinnhöhe zusammenführen.",
+    "Kurz die Brust anspannen und langsam zurück in die Dehnung."
+   ],
+   "en": [
+    "Set the cable handles low and grab one in each hand.",
+    "Step forward into a slight split stance, lean forward a little.",
+    "Lock a slight elbow bend, chest up.",
+    "Bring your hands together in an arc up to chin height.",
+    "Squeeze your chest briefly and return slowly into the stretch."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arme ziehen statt im Bogen zu führen.",
+    "Schultern rollen nach vorn."
+   ],
+   "en": [
+    "Pulling with the arms instead of moving in an arc.",
+    "Shoulders rolling forward."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsame Rückbewegung bringt mehr als schweres Gewicht."
+   ],
+   "en": [
+    "A slow return beats heavy weight."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-cable-crossover-low-to-high",
+  "variationOf": "cable-crossover-high-to-low"
+ },
+ {
+  "id": "cable-fly-mid",
+  "name": {
+   "de": "Kabel-Fliegende (mittig)",
+   "en": "Mid Cable Fly"
+  },
+  "aliases": [
+   "Cable Fly",
+   "Kabel Fliegende"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Griffe an den Kabeln auf Brusthöhe einstellen und je einen Griff nehmen.",
+    "Einen Schritt nach vorn, leichte Schrittstellung, Oberkörper leicht nach vorn.",
+    "Ellbogen leicht gebeugt fixieren, Brust raus.",
+    "Hände in einem Bogen waagerecht vor der Brust zusammenführen.",
+    "Kurz die Brust anspannen und langsam zurück in die Dehnung."
+   ],
+   "en": [
+    "Set the cable handles at chest height and grab one in each hand.",
+    "Step forward into a slight split stance, lean forward a little.",
+    "Lock a slight elbow bend, chest up.",
+    "Bring your hands together in an arc horizontally in front of your chest.",
+    "Squeeze your chest briefly and return slowly into the stretch."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arme ziehen statt im Bogen zu führen.",
+    "Schultern rollen nach vorn."
+   ],
+   "en": [
+    "Pulling with the arms instead of moving in an arc.",
+    "Shoulders rolling forward."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsame Rückbewegung bringt mehr als schweres Gewicht."
+   ],
+   "en": [
+    "A slow return beats heavy weight."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-cable-fly-mid",
+  "variationOf": "cable-crossover-high-to-low"
+ },
+ {
+  "id": "pec-deck",
+  "name": {
+   "de": "Butterfly-Maschine",
+   "en": "Pec Deck Machine"
+  },
+  "aliases": [
+   "Butterfly",
+   "Pec Deck",
+   "Butterfly Maschine"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Sitz so einstellen, dass die Griffe auf Brusthöhe sind.",
+    "Rücken an die Lehne, Griffe mit leicht gebeugten Armen fassen.",
+    "Arme vor der Brust zusammenführen.",
+    "Kurz halten und die Brust anspannen.",
+    "Langsam zurück, bis du eine Dehnung spürst."
+   ],
+   "en": [
+    "Adjust the seat so the handles are at chest height.",
+    "Back against the pad, grab the handles with slightly bent arms.",
+    "Bring your arms together in front of your chest.",
+    "Hold briefly and squeeze your chest.",
+    "Return slowly until you feel a stretch."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Gewicht schlägt am Ende der Bewegung an.",
+    "Kopf und Schultern lösen sich von der Lehne."
+   ],
+   "en": [
+    "Letting the weight stack slam at the end.",
+    "Head and shoulders leave the backrest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ideal, um die Brust ohne Trizeps zu ermüden."
+   ],
+   "en": [
+    "Great for fatiguing the chest without the triceps."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-pec-deck"
+ },
+ {
+  "id": "machine-chest-press",
+  "name": {
+   "de": "Brustpresse (Maschine)",
+   "en": "Machine Chest Press"
+  },
+  "aliases": [
+   "Brustpresse",
+   "Chest Press"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Sitz so einstellen, dass die Griffe auf Brusthöhe sind.",
+    "Rücken an die Lehne, Schulterblätter zurück.",
+    "Griffe nach vorn drücken, bis die Arme fast gestreckt sind.",
+    "Kontrolliert zurückführen, bis du eine Dehnung in der Brust spürst."
+   ],
+   "en": [
+    "Adjust the seat so the handles are at chest height.",
+    "Back against the pad, shoulder blades pulled back.",
+    "Press the handles forward until your arms are almost straight.",
+    "Return under control until you feel a stretch in your chest."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schultern kommen nach vorn.",
+    "Ellbogen am Ende durchgedrückt."
+   ],
+   "en": [
+    "Shoulders coming forward.",
+    "Locking out the elbows hard at the end."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gut für saubere Wiederholungen bis kurz vor dem Muskelversagen."
+   ],
+   "en": [
+    "Good for clean reps close to failure."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-machine-chest-press"
+ },
+ {
+  "id": "machine-incline-chest-press",
+  "name": {
+   "de": "Schrägbank-Brustpresse (Maschine)",
+   "en": "Incline Machine Chest Press"
+  },
+  "aliases": [
+   "Incline Chest Press",
+   "Schräge Brustpresse"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "upper_chest",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "triceps"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Sitz so einstellen, dass die Griffe auf Höhe der oberen Brust sind.",
+    "Rücken an die Lehne, Schulterblätter zurück.",
+    "Griffe nach vorn drücken, bis die Arme fast gestreckt sind.",
+    "Kontrolliert zurückführen, bis du eine Dehnung in der Brust spürst."
+   ],
+   "en": [
+    "Adjust the seat so the handles are at upper chest height.",
+    "Back against the pad, shoulder blades pulled back.",
+    "Press the handles forward until your arms are almost straight.",
+    "Return under control until you feel a stretch in your chest."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schultern kommen nach vorn.",
+    "Ellbogen am Ende durchgedrückt."
+   ],
+   "en": [
+    "Shoulders coming forward.",
+    "Locking out the elbows hard at the end."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gut für saubere Wiederholungen bis kurz vor dem Muskelversagen."
+   ],
+   "en": [
+    "Good for clean reps close to failure."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-machine-incline-chest-press",
+  "variationOf": "machine-chest-press"
+ },
+ {
+  "id": "smith-machine-bench-press",
+  "name": {
+   "de": "Bankdrücken (Multipresse)",
+   "en": "Smith Machine Bench Press"
+  },
+  "aliases": [
+   "Smith Bankdrücken",
+   "Multipresse Bankdrücken"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "equipment": [
+   "smith_machine",
+   "bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Lege dich auf die Bank, Augen unter der Stange, Füße fest am Boden.",
+    "Schulterblätter zusammen und nach unten ziehen, leichtes Hohlkreuz.",
+    "Stange der Multipresse etwas breiter als schulterbreit greifen und ausklinken.",
+    "Gewicht kontrolliert zur unteren Brust absenken, Ellbogen etwa 45° vom Körper.",
+    "Kurz auf der Brust ankommen, nicht abfedern lassen.",
+    "Gewicht kraftvoll nach oben drücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Lie on the bench with your eyes under the bar and feet planted.",
+    "Pull your shoulder blades back and down, keep a slight arch.",
+    "Grip the Smith bar slightly wider than shoulder width and unhook it.",
+    "Lower the weight under control to your lower chest, elbows about 45° from your torso.",
+    "Touch the chest briefly without bouncing.",
+    "Press the weight up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen 90° seitlich abgespreizt.",
+    "Gesäß hebt von der Bank ab.",
+    "Gewicht prallt von der Brust ab."
+   ],
+   "en": [
+    "Elbows flared out to 90°.",
+    "Hips lift off the bench.",
+    "Bouncing the weight off the chest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Drücke die Füße in den Boden, als wolltest du dich nach hinten schieben.",
+    "Bei schweren Sätzen einen Spotter nutzen."
+   ],
+   "en": [
+    "Drive your feet into the floor as if pushing yourself back.",
+    "Use a spotter for heavy sets."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-smith-machine-bench-press",
+  "variationOf": "barbell-bench-press"
+ },
+ {
+  "id": "smith-machine-incline-press",
+  "name": {
+   "de": "Schrägbankdrücken (Multipresse)",
+   "en": "Smith Machine Incline Press"
+  },
+  "aliases": [
+   "Smith Schrägbank",
+   "Multipresse Schrägbankdrücken"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "upper_chest",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "triceps"
+  ],
+  "equipment": [
+   "smith_machine",
+   "incline_bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Bank auf 30–45° einstellen und Füße fest aufsetzen.",
+    "Schulterblätter zurück und nach unten ziehen, Brust raus.",
+    "Stange der Multipresse etwas breiter als schulterbreit greifen und ausklinken.",
+    "Gewicht zur oberen Brust knapp unter dem Schlüsselbein absenken.",
+    "Senkrecht nach oben drücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Set the bench to 30–45° and plant your feet.",
+    "Pull your shoulder blades back and down, chest up.",
+    "Grip the Smith bar slightly wider than shoulder width and unhook it.",
+    "Lower the weight to your upper chest just below the collarbone.",
+    "Press straight up until your arms are extended."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Bank zu steil, dann arbeiten fast nur die Schultern.",
+    "Schultern rollen nach vorn.",
+    "Gewicht wird zum Hals abgesenkt."
+   ],
+   "en": [
+    "Bench too steep, so the shoulders take over.",
+    "Shoulders roll forward.",
+    "Lowering the weight toward the neck."
+   ]
+  },
+  "tips": {
+   "de": [
+    "30° reicht meist für den oberen Brustanteil."
+   ],
+   "en": [
+    "30° is usually enough to target the upper chest."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-smith-machine-incline-press",
+  "variationOf": "barbell-incline-bench-press"
+ },
+ {
+  "id": "push-up",
+  "name": {
+   "de": "Liegestütz",
+   "en": "Push-up"
+  },
+  "aliases": [
+   "Liegestütze",
+   "Pushups",
+   "Push Up"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "front_delts",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Hände etwas breiter als schulterbreit aufsetzen, Füße zusammen.",
+    "Körper von Kopf bis Ferse in eine gerade Linie bringen, Bauch und Gesäß anspannen.",
+    "Brust kontrolliert Richtung Boden absenken, Ellbogen etwa 45° vom Körper.",
+    "Kurz vor dem Boden stoppen.",
+    "Kraftvoll hochdrücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Place your hands slightly wider than shoulder width, feet together.",
+    "Form a straight line from head to heels, brace your abs and glutes.",
+    "Lower your chest toward the floor under control, elbows about 45° from your body.",
+    "Stop just above the floor.",
+    "Push back up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hängt durch.",
+    "Kopf fällt nach vorn.",
+    "Nur halbe Bewegung."
+   ],
+   "en": [
+    "Sagging hips.",
+    "Head dropping forward.",
+    "Only doing half reps."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Zu schwer? Mit Knien am Boden oder Händen erhöht beginnen."
+   ],
+   "en": [
+    "Too hard? Start on your knees or with your hands elevated."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-push-up"
+ },
+ {
+  "id": "close-grip-push-up",
+  "name": {
+   "de": "Liegestütz eng",
+   "en": "Close-Grip Push-up"
+  },
+  "aliases": [
+   "Enge Liegestütze",
+   "Narrow Push-up"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Hände schulterbreit unter den Schultern aufsetzen, Ellbogen eng am Körper.",
+    "Körper von Kopf bis Ferse in eine gerade Linie bringen, Bauch und Gesäß anspannen.",
+    "Brust kontrolliert Richtung Boden absenken, Ellbogen etwa 45° vom Körper.",
+    "Kurz vor dem Boden stoppen.",
+    "Kraftvoll hochdrücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Place your hands shoulder-width under your shoulders, elbows close to your body.",
+    "Form a straight line from head to heels, brace your abs and glutes.",
+    "Lower your chest toward the floor under control, elbows about 45° from your body.",
+    "Stop just above the floor.",
+    "Push back up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hängt durch.",
+    "Kopf fällt nach vorn.",
+    "Nur halbe Bewegung."
+   ],
+   "en": [
+    "Sagging hips.",
+    "Head dropping forward.",
+    "Only doing half reps."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Zu schwer? Mit Knien am Boden oder Händen erhöht beginnen."
+   ],
+   "en": [
+    "Too hard? Start on your knees or with your hands elevated."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-close-grip-push-up",
+  "variationOf": "push-up"
+ },
+ {
+  "id": "wide-push-up",
+  "name": {
+   "de": "Liegestütz breit",
+   "en": "Wide Push-up"
+  },
+  "aliases": [
+   "Breite Liegestütze",
+   "Wide Grip Push-up"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "triceps"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Hände deutlich breiter als schulterbreit aufsetzen, Finger leicht nach außen.",
+    "Körper von Kopf bis Ferse in eine gerade Linie bringen, Bauch und Gesäß anspannen.",
+    "Brust kontrolliert Richtung Boden absenken, Ellbogen etwa 45° vom Körper.",
+    "Kurz vor dem Boden stoppen.",
+    "Kraftvoll hochdrücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Place your hands well outside shoulder width, fingers turned slightly out.",
+    "Form a straight line from head to heels, brace your abs and glutes.",
+    "Lower your chest toward the floor under control, elbows about 45° from your body.",
+    "Stop just above the floor.",
+    "Push back up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hängt durch.",
+    "Kopf fällt nach vorn.",
+    "Nur halbe Bewegung."
+   ],
+   "en": [
+    "Sagging hips.",
+    "Head dropping forward.",
+    "Only doing half reps."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Zu schwer? Mit Knien am Boden oder Händen erhöht beginnen."
+   ],
+   "en": [
+    "Too hard? Start on your knees or with your hands elevated."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-wide-push-up",
+  "variationOf": "push-up"
+ },
+ {
+  "id": "incline-push-up",
+  "name": {
+   "de": "Schräger Liegestütz (Hände erhöht)",
+   "en": "Incline Push-up"
+  },
+  "aliases": [
+   "Erhöhte Liegestütze",
+   "Incline Pushup"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "equipment": [
+   "box"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Hände schulterbreit auf eine Bank oder Box setzen, Füße nach hinten.",
+    "Körper von Kopf bis Ferse in eine gerade Linie bringen, Bauch und Gesäß anspannen.",
+    "Brust kontrolliert Richtung Boden absenken, Ellbogen etwa 45° vom Körper.",
+    "Kurz vor dem Boden stoppen.",
+    "Kraftvoll hochdrücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Place your hands shoulder-width on a bench or box and walk your feet back.",
+    "Form a straight line from head to heels, brace your abs and glutes.",
+    "Lower your chest toward the floor under control, elbows about 45° from your body.",
+    "Stop just above the floor.",
+    "Push back up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hängt durch.",
+    "Kopf fällt nach vorn.",
+    "Nur halbe Bewegung."
+   ],
+   "en": [
+    "Sagging hips.",
+    "Head dropping forward.",
+    "Only doing half reps."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Je höher die Hände, desto leichter die Übung."
+   ],
+   "en": [
+    "The higher your hands, the easier it gets."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-incline-push-up",
+  "variationOf": "push-up"
+ },
+ {
+  "id": "decline-push-up",
+  "name": {
+   "de": "Negativ-Liegestütz (Füße erhöht)",
+   "en": "Decline Push-up"
+  },
+  "aliases": [
+   "Füße erhöht Liegestütz",
+   "Decline Pushup"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "upper_chest",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "triceps"
+  ],
+  "equipment": [
+   "box"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Füße auf eine Bank oder Box legen, Hände schulterbreit am Boden.",
+    "Körper von Kopf bis Ferse in eine gerade Linie bringen, Bauch und Gesäß anspannen.",
+    "Brust kontrolliert Richtung Boden absenken, Ellbogen etwa 45° vom Körper.",
+    "Kurz vor dem Boden stoppen.",
+    "Kraftvoll hochdrücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Put your feet on a bench or box, hands shoulder-width on the floor.",
+    "Form a straight line from head to heels, brace your abs and glutes.",
+    "Lower your chest toward the floor under control, elbows about 45° from your body.",
+    "Stop just above the floor.",
+    "Push back up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hängt durch.",
+    "Kopf fällt nach vorn.",
+    "Nur halbe Bewegung."
+   ],
+   "en": [
+    "Sagging hips.",
+    "Head dropping forward.",
+    "Only doing half reps."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Höhere Füße verlagern die Last stärker auf Schultern und obere Brust."
+   ],
+   "en": [
+    "Higher feet shift more load to the shoulders and upper chest."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-decline-push-up",
+  "variationOf": "push-up"
+ },
+ {
+  "id": "diamond-push-up",
+  "name": {
+   "de": "Diamant-Liegestütz",
+   "en": "Diamond Push-up"
+  },
+  "aliases": [
+   "Diamond Pushup",
+   "Diamant Liegestütze"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front_delts"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   6,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Daumen und Zeigefinger unter der Brust zu einer Raute zusammenlegen.",
+    "Körper von Kopf bis Ferse in eine gerade Linie bringen, Bauch und Gesäß anspannen.",
+    "Brust kontrolliert Richtung Boden absenken, Ellbogen etwa 45° vom Körper.",
+    "Kurz vor dem Boden stoppen.",
+    "Kraftvoll hochdrücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Form a diamond with your thumbs and index fingers under your chest.",
+    "Form a straight line from head to heels, brace your abs and glutes.",
+    "Lower your chest toward the floor under control, elbows about 45° from your body.",
+    "Stop just above the floor.",
+    "Push back up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hängt durch.",
+    "Kopf fällt nach vorn.",
+    "Nur halbe Bewegung."
+   ],
+   "en": [
+    "Sagging hips.",
+    "Head dropping forward.",
+    "Only doing half reps."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Zu schwer? Mit Knien am Boden oder Händen erhöht beginnen."
+   ],
+   "en": [
+    "Too hard? Start on your knees or with your hands elevated."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-diamond-push-up",
+  "variationOf": "push-up"
+ },
+ {
+  "id": "chest-dip",
+  "name": {
+   "de": "Dips (Brustfokus)",
+   "en": "Chest Dip"
+  },
+  "aliases": [
+   "Dips",
+   "Brust Dips",
+   "Barrenstütz"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "front_delts"
+  ],
+  "equipment": [
+   "dip_bars"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   6,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Barren stützen, Arme gestreckt, Schultern tief.",
+    "Oberkörper deutlich nach vorn neigen, Knie leicht gebeugt.",
+    "Ellbogen beugen und den Körper absenken, bis die Oberarme etwa parallel zum Boden sind.",
+    "Kraftvoll hochdrücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Support yourself on the bars, arms straight, shoulders down.",
+    "Lean your torso clearly forward, knees slightly bent.",
+    "Bend your elbows and lower until your upper arms are about parallel to the floor.",
+    "Press back up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schultern ziehen hoch zu den Ohren.",
+    "Zu tief absenken bei Schulterbeschwerden.",
+    "Schwung aus den Beinen."
+   ],
+   "en": [
+    "Shoulders shrugging up to the ears.",
+    "Going too deep with shoulder issues.",
+    "Swinging with the legs."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Wenn es zu schwer ist: mit Band oder Maschine unterstützen."
+   ],
+   "en": [
+    "If it is too hard, use a band or the assisted machine."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-chest-dip"
+ },
+ {
+  "id": "svend-press",
+  "name": {
+   "de": "Svend Press",
+   "en": "Svend Press"
+  },
+  "aliases": [
+   "Plate Press",
+   "Scheibendrücken"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Zwei Hantelscheiben flach zwischen den Handflächen vor der Brust zusammendrücken.",
+    "Aufrecht stehen, Rumpf fest.",
+    "Scheiben langsam nach vorn wegdrücken, dabei weiter fest zusammenpressen.",
+    "Kurz halten und zurück zur Brust führen."
+   ],
+   "en": [
+    "Squeeze two weight plates flat between your palms in front of your chest.",
+    "Stand tall and brace your core.",
+    "Press the plates slowly forward while squeezing them together hard.",
+    "Hold briefly and bring them back to your chest."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Druck zwischen den Händen lässt nach.",
+    "Hohlkreuz."
+   ],
+   "en": [
+    "Letting go of the squeeze between your hands.",
+    "Arching the lower back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Leichtes Gewicht reicht, der Druck macht die Übung."
+   ],
+   "en": [
+    "Light weight is enough, the squeeze does the work."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-svend-press"
+ },
+ {
+  "id": "landmine-press",
+  "name": {
+   "de": "Landmine Press",
+   "en": "Landmine Press"
+  },
+  "aliases": [
+   "Landmine Drücken"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "upper_chest",
+   "front_delts"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "equipment": [
+   "barbell",
+   "landmine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Ende der Langhantel in der Landmine sichern und das andere Ende auf Schulterhöhe halten.",
+    "Schrittstellung, Rumpf fest, leicht nach vorn lehnen.",
+    "Stange nach vorn oben drücken, bis der Arm gestreckt ist.",
+    "Kontrolliert zurück zur Schulter führen."
+   ],
+   "en": [
+    "Secure one end of the barbell in a landmine and hold the other end at shoulder height.",
+    "Take a split stance, brace, lean slightly forward.",
+    "Press the bar up and forward until your arm is straight.",
+    "Bring it back to your shoulder under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hohlkreuz beim Drücken.",
+    "Schulter zieht hoch."
+   ],
+   "en": [
+    "Arching the lower back while pressing.",
+    "Shrugging the shoulder."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Schulterfreundliche Alternative zum Überkopfdrücken."
+   ],
+   "en": [
+    "A shoulder-friendly alternative to overhead pressing."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-landmine-press"
+ },
+ {
+  "id": "barbell-floor-press",
+  "name": {
+   "de": "Floor Press",
+   "en": "Barbell Floor Press"
+  },
+  "aliases": [
+   "Bodendrücken",
+   "Floor Press"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "front_delts"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   5,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Lege dich auf die Bank, Augen unter der Stange, Füße fest am Boden.",
+    "Schulterblätter zusammen und nach unten ziehen, leichtes Hohlkreuz.",
+    "Am Boden liegen, Knie gebeugt, Stange etwas breiter als schulterbreit greifen.",
+    "Gewicht kontrolliert zur unteren Brust absenken, Ellbogen etwa 45° vom Körper.",
+    "Kurz auf der Brust ankommen, nicht abfedern lassen.",
+    "Gewicht kraftvoll nach oben drücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Lie on the bench with your eyes under the bar and feet planted.",
+    "Pull your shoulder blades back and down, keep a slight arch.",
+    "Lie on the floor, knees bent, grip the bar slightly wider than shoulder width.",
+    "Lower the weight under control to your lower chest, elbows about 45° from your torso.",
+    "Touch the chest briefly without bouncing.",
+    "Press the weight up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen 90° seitlich abgespreizt.",
+    "Gesäß hebt von der Bank ab.",
+    "Gewicht prallt von der Brust ab."
+   ],
+   "en": [
+    "Elbows flared out to 90°.",
+    "Hips lift off the bench.",
+    "Bouncing the weight off the chest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Drücke die Füße in den Boden, als wolltest du dich nach hinten schieben.",
+    "Bei schweren Sätzen einen Spotter nutzen."
+   ],
+   "en": [
+    "Drive your feet into the floor as if pushing yourself back.",
+    "Use a spotter for heavy sets."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-barbell-floor-press",
+  "variationOf": "barbell-bench-press"
+ },
+ {
+  "id": "dumbbell-pullover",
+  "name": {
+   "de": "Pullover (Kurzhantel)",
+   "en": "Dumbbell Pullover"
+  },
+  "aliases": [
+   "Pullover",
+   "Überzüge"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "chest",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Quer oder längs auf die Bank legen, eine Kurzhantel mit beiden Händen über der Brust halten.",
+    "Ellbogen leicht gebeugt fixieren.",
+    "Hantel in einem Bogen hinter den Kopf absenken, bis du eine Dehnung in Brust und Lat spürst.",
+    "Im gleichen Bogen zurück über die Brust ziehen."
+   ],
+   "en": [
+    "Lie across or along the bench holding one dumbbell with both hands over your chest.",
+    "Lock a slight bend in your elbows.",
+    "Lower the dumbbell in an arc behind your head until you feel a stretch in chest and lats.",
+    "Pull it back over your chest along the same arc."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen beugen und strecken, dann wird es eine Trizepsübung.",
+    "Rippen heben ab, starkes Hohlkreuz."
+   ],
+   "en": [
+    "Bending and extending the elbows, which turns it into a triceps exercise.",
+    "Ribs flaring with a big arch."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsam in die Dehnung, nicht ruckartig."
+   ],
+   "en": [
+    "Move into the stretch slowly, not with a jerk."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-dumbbell-pullover"
+ }
+]

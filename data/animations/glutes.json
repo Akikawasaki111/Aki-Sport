@@ -1,0 +1,201 @@
+[
+ {
+  "id": "anim-barbell-hip-thrust",
+  "template": "bridge",
+  "params": {
+   "style": "hip_thrust",
+   "prop": "barbell"
+  },
+  "highlight": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "quads"
+  ]
+ },
+ {
+  "id": "anim-machine-hip-thrust",
+  "template": "bridge",
+  "params": {
+   "style": "hip_thrust"
+  },
+  "highlight": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-single-leg-hip-thrust",
+  "template": "bridge",
+  "params": {
+   "style": "hip_thrust",
+   "single": true
+  },
+  "highlight": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-glute-bridge",
+  "template": "bridge",
+  "params": {
+   "style": "bridge"
+  },
+  "highlight": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-single-leg-glute-bridge",
+  "template": "bridge",
+  "params": {
+   "style": "bridge",
+   "single": true
+  },
+  "highlight": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-cable-glute-kickback",
+  "template": "hip_machine",
+  "params": {
+   "pos": "cable_abduction"
+  },
+  "highlight": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-machine-glute-kickback",
+  "template": "hyperextension",
+  "params": {
+   "style": "reverse"
+  },
+  "highlight": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-hip-abduction-machine",
+  "template": "hip_machine",
+  "params": {
+   "pos": "abductor_machine"
+  },
+  "highlight": [
+   "abductors",
+   "glutes"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-hip-adduction-machine",
+  "template": "hip_machine",
+  "params": {
+   "pos": "adductor_machine"
+  },
+  "highlight": [
+   "adductors"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-standing-cable-hip-abduction",
+  "template": "hip_machine",
+  "params": {
+   "pos": "cable_abduction"
+  },
+  "highlight": [
+   "abductors",
+   "glutes"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-frog-pump",
+  "template": "bridge",
+  "params": {
+   "style": "frog"
+  },
+  "highlight": [
+   "glutes"
+  ],
+  "secondary": [
+   "adductors"
+  ]
+ },
+ {
+  "id": "anim-banded-clamshell",
+  "template": "hip_machine",
+  "params": {
+   "pos": "clamshell"
+  },
+  "highlight": [
+   "glutes",
+   "abductors"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-banded-monster-walk",
+  "template": "hip_machine",
+  "params": {
+   "pos": "monster_walk"
+  },
+  "highlight": [
+   "glutes",
+   "abductors"
+  ],
+  "secondary": [
+   "quads"
+  ]
+ },
+ {
+  "id": "anim-cable-pull-through",
+  "template": "hinge",
+  "params": {
+   "style": "pull_through"
+  },
+  "highlight": [
+   "glutes",
+   "hamstrings"
+  ],
+  "secondary": [
+   "lower_back"
+  ]
+ },
+ {
+  "id": "anim-deficit-reverse-lunge",
+  "template": "lunge",
+  "params": {
+   "style": "deficit",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ]
+ }
+]

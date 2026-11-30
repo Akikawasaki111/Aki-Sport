@@ -1,0 +1,222 @@
+[
+ {
+  "id": "anim-bar-muscle-up",
+  "template": "vertical_pull",
+  "params": {
+   "pos": "muscle_up"
+  },
+  "highlight": [
+   "lats",
+   "triceps",
+   "chest"
+  ],
+  "secondary": [
+   "biceps",
+   "front_delts",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-ring-muscle-up",
+  "template": "vertical_pull",
+  "params": {
+   "pos": "muscle_up_rings"
+  },
+  "highlight": [
+   "lats",
+   "triceps",
+   "chest"
+  ],
+  "secondary": [
+   "biceps",
+   "front_delts",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-ring-dip",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "ring_dip",
+   "focus": "chest"
+  },
+  "highlight": [
+   "chest",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-ring-row",
+  "template": "horizontal_pull",
+  "params": {
+   "pos": "ring_row"
+  },
+  "highlight": [
+   "upper_back",
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts"
+  ]
+ },
+ {
+  "id": "anim-archer-push-up",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "pushup",
+   "grip": "wide"
+  },
+  "highlight": [
+   "chest",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-archer-pull-up",
+  "template": "pull_front",
+  "params": {
+   "pos": "archer_pullup"
+  },
+  "highlight": [
+   "lats",
+   "biceps"
+  ],
+  "secondary": [
+   "upper_back",
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-typewriter-pull-up",
+  "template": "pull_front",
+  "params": {
+   "pos": "typewriter"
+  },
+  "highlight": [
+   "lats",
+   "biceps"
+  ],
+  "secondary": [
+   "upper_back",
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-pseudo-planche-push-up",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "pseudo_planche"
+  },
+  "highlight": [
+   "front_delts",
+   "chest",
+   "triceps"
+  ],
+  "secondary": [
+   "abs",
+   "biceps"
+  ]
+ },
+ {
+  "id": "anim-tuck-front-lever",
+  "template": "plank_hold",
+  "params": {
+   "pos": "front_lever"
+  },
+  "highlight": [
+   "lats",
+   "abs"
+  ],
+  "secondary": [
+   "rear_delts",
+   "upper_back",
+   "biceps"
+  ]
+ },
+ {
+  "id": "anim-tuck-back-lever",
+  "template": "plank_hold",
+  "params": {
+   "pos": "back_lever"
+  },
+  "highlight": [
+   "lats",
+   "chest"
+  ],
+  "secondary": [
+   "biceps",
+   "abs",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-skin-the-cat",
+  "template": "vertical_pull",
+  "params": {
+   "pos": "skin_cat"
+  },
+  "highlight": [
+   "lats",
+   "abs"
+  ],
+  "secondary": [
+   "biceps",
+   "chest",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-wall-handstand-hold",
+  "template": "plank_hold",
+  "params": {
+   "pos": "handstand"
+  },
+  "highlight": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "traps",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-tuck-human-flag",
+  "template": "plank_hold",
+  "params": {
+   "pos": "human_flag"
+  },
+  "highlight": [
+   "obliques",
+   "lats"
+  ],
+  "secondary": [
+   "front_delts",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-shrimp-squat",
+  "template": "single_leg_squat",
+  "params": {
+   "style": "shrimp"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "abs"
+  ]
+ }
+]

@@ -1,0 +1,511 @@
+[
+ {
+  "id": "anim-barbell-back-squat",
+  "view": "side",
+  "reference": true,
+  "basedOn": {
+   "template": "squat",
+   "params": {
+    "style": "back"
+   }
+  },
+  "props": [
+   {
+    "type": "barbell",
+    "at": "back"
+   }
+  ],
+  "loopMs": 3200,
+  "keyframes": [
+   {
+    "t": 0,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 3,
+     "hip": 6,
+     "knee": 3
+    },
+    "targets": {
+     "arm": [
+      -0.13,
+      -0.15
+     ]
+    }
+   },
+   {
+    "t": 0.55,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 38,
+     "hip": 130,
+     "knee": 126
+    },
+    "targets": {
+     "arm": [
+      -0.13,
+      -0.15
+     ]
+    }
+   },
+   {
+    "t": 1,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 3,
+     "hip": 6,
+     "knee": 3
+    },
+    "targets": {
+     "arm": [
+      -0.13,
+      -0.15
+     ]
+    }
+   }
+  ],
+  "constraints": {
+   "flatFeet": true,
+   "anchor": {
+    "joint": "toe_l",
+    "at": [
+     0.15,
+     0
+    ]
+   },
+   "ik": {
+    "arm": {
+     "frame": "body",
+     "bend": "-y"
+    }
+   }
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "lower_back"
+  ]
+ },
+ {
+  "id": "anim-low-bar-back-squat",
+  "template": "squat",
+  "params": {
+   "style": "low_bar"
+  },
+  "highlight": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "lower_back"
+  ]
+ },
+ {
+  "id": "anim-front-squat",
+  "template": "squat",
+  "params": {
+   "style": "front"
+  },
+  "highlight": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "upper_back",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-goblet-squat",
+  "template": "squat",
+  "params": {
+   "style": "goblet"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "abs",
+   "adductors"
+  ]
+ },
+ {
+  "id": "anim-zercher-squat",
+  "template": "squat",
+  "params": {
+   "style": "zercher"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "upper_back",
+   "abs",
+   "biceps"
+  ]
+ },
+ {
+  "id": "anim-smith-machine-squat",
+  "template": "squat",
+  "params": {
+   "style": "smith"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ]
+ },
+ {
+  "id": "anim-hack-squat",
+  "template": "squat",
+  "params": {
+   "style": "hack"
+  },
+  "highlight": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors"
+  ]
+ },
+ {
+  "id": "anim-leg-press-45",
+  "template": "leg_press",
+  "params": {
+   "pos": "45"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ]
+ },
+ {
+  "id": "anim-horizontal-leg-press",
+  "template": "leg_press",
+  "params": {
+   "pos": "horizontal"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-leg-extension",
+  "template": "extension",
+  "params": {
+   "pos": "leg_ext"
+  },
+  "highlight": [
+   "quads"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-bulgarian-split-squat",
+  "template": "lunge",
+  "params": {
+   "style": "bulgarian",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ]
+ },
+ {
+  "id": "anim-split-squat",
+  "template": "lunge",
+  "params": {
+   "style": "split",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-forward-lunge",
+  "view": "side",
+  "reference": true,
+  "basedOn": {
+   "template": "lunge",
+   "params": {
+    "style": "forward",
+    "prop": "dumbbell"
+   }
+  },
+  "props": [
+   {
+    "type": "dumbbell"
+   }
+  ],
+  "loopMs": 3200,
+  "keyframes": [
+   {
+    "t": 0,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 2,
+     "hip_l": 25,
+     "knee_l": 20,
+     "hip_r": -18,
+     "knee_r": 15,
+     "heel_r": 0,
+     "shoulder": 2
+    },
+    "targets": {
+     "leg_r": [
+      -0.63,
+      0.07
+     ]
+    }
+   },
+   {
+    "t": 0.5,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 6,
+     "hip_l": 95,
+     "knee_l": 100,
+     "hip_r": -5,
+     "knee_r": 90,
+     "shoulder": 6
+    },
+    "targets": {
+     "leg_r": [
+      -0.63,
+      0.07
+     ]
+    }
+   },
+   {
+    "t": 1,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 2,
+     "hip_l": 25,
+     "knee_l": 20,
+     "hip_r": -18,
+     "knee_r": 15,
+     "heel_r": 0,
+     "shoulder": 2
+    },
+    "targets": {
+     "leg_r": [
+      -0.63,
+      0.07
+     ]
+    }
+   }
+  ],
+  "constraints": {
+   "flatFeet": true,
+   "anchor": {
+    "joint": "toe_l",
+    "at": [
+     0.15,
+     0
+    ]
+   },
+   "ik": {
+    "leg_r": {
+     "frame": "world",
+     "bend": "-y"
+    }
+   }
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ]
+ },
+ {
+  "id": "anim-reverse-lunge",
+  "template": "lunge",
+  "params": {
+   "style": "reverse",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-walking-lunge",
+  "template": "lunge",
+  "params": {
+   "style": "walking",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ]
+ },
+ {
+  "id": "anim-lateral-lunge",
+  "template": "lateral_lunge",
+  "params": {},
+  "highlight": [
+   "quads",
+   "adductors",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-box-step-up",
+  "template": "step_up",
+  "params": {
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ]
+ },
+ {
+  "id": "anim-pistol-squat",
+  "template": "single_leg_squat",
+  "params": {
+   "style": "pistol"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "abs",
+   "calves"
+  ]
+ },
+ {
+  "id": "anim-sissy-squat",
+  "template": "single_leg_squat",
+  "params": {
+   "style": "sissy"
+  },
+  "highlight": [
+   "quads"
+  ],
+  "secondary": [
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-wall-sit",
+  "template": "squat",
+  "params": {
+   "style": "wall"
+  },
+  "highlight": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes"
+  ]
+ },
+ {
+  "id": "anim-box-squat",
+  "template": "squat",
+  "params": {
+   "style": "box"
+  },
+  "highlight": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back"
+  ]
+ },
+ {
+  "id": "anim-pause-squat",
+  "template": "squat",
+  "params": {
+   "style": "pause"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back"
+  ]
+ },
+ {
+  "id": "anim-heels-elevated-squat",
+  "template": "squat",
+  "params": {
+   "style": "cyclist"
+  },
+  "highlight": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes"
+  ]
+ },
+ {
+  "id": "anim-belt-squat",
+  "template": "squat",
+  "params": {
+   "style": "belt"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "adductors"
+  ]
+ }
+]

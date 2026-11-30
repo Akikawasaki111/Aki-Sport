@@ -1,0 +1,489 @@
+[
+ {
+  "id": "anim-barbell-bench-press",
+  "view": "side",
+  "reference": true,
+  "basedOn": {
+   "template": "horizontal_press",
+   "params": {
+    "pos": "bench",
+    "prop": "barbell"
+   }
+  },
+  "props": [
+   {
+    "type": "bench",
+    "x": -0.75,
+    "w": 1.15,
+    "h": 0.45
+   },
+   {
+    "type": "barbell"
+   }
+  ],
+  "loopMs": 3000,
+  "keyframes": [
+   {
+    "t": 0,
+    "easing": "easeInOut",
+    "angles": {
+     "body": -90,
+     "hip": -10,
+     "knee": 80,
+     "neck": 0
+    },
+    "targets": {
+     "arm": [
+      0.56,
+      0
+     ],
+     "leg": [
+      0.5,
+      0.07
+     ]
+    }
+   },
+   {
+    "t": 0.55,
+    "easing": "easeInOut",
+    "angles": {
+     "body": -90,
+     "hip": -10,
+     "knee": 80,
+     "neck": 0
+    },
+    "targets": {
+     "arm": [
+      0.15,
+      -0.1
+     ],
+     "leg": [
+      0.5,
+      0.07
+     ]
+    }
+   },
+   {
+    "t": 1,
+    "easing": "easeInOut",
+    "angles": {
+     "body": -90,
+     "hip": -10,
+     "knee": 80,
+     "neck": 0
+    },
+    "targets": {
+     "arm": [
+      0.56,
+      0
+     ],
+     "leg": [
+      0.5,
+      0.07
+     ]
+    }
+   }
+  ],
+  "constraints": {
+   "flatFeet": true,
+   "anchor": {
+    "joint": "hip",
+    "at": [
+     0,
+     0.48
+    ]
+   },
+   "ik": {
+    "arm": {
+     "frame": "body",
+     "bend": "-f"
+    },
+    "leg": {
+     "frame": "world",
+     "bend": "y"
+    }
+   }
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-dumbbell-bench-press",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "bench",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-barbell-incline-bench-press",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "incline",
+   "prop": "barbell"
+  },
+  "highlight": [
+   "upper_chest",
+   "chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-dumbbell-incline-bench-press",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "incline",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "upper_chest",
+   "chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-barbell-decline-bench-press",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "decline",
+   "prop": "barbell"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-dumbbell-decline-bench-press",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "decline",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-dumbbell-fly",
+  "template": "fly",
+  "params": {
+   "pos": "bench"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-incline-dumbbell-fly",
+  "template": "fly",
+  "params": {
+   "pos": "incline"
+  },
+  "highlight": [
+   "upper_chest",
+   "chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-cable-crossover-high-to-low",
+  "template": "fly",
+  "params": {
+   "pos": "cable_high"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-cable-crossover-low-to-high",
+  "template": "fly",
+  "params": {
+   "pos": "cable_low"
+  },
+  "highlight": [
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-cable-fly-mid",
+  "template": "fly",
+  "params": {
+   "pos": "cable_mid"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-pec-deck",
+  "template": "fly",
+  "params": {
+   "pos": "machine"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-machine-chest-press",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "machine"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-machine-incline-chest-press",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "machine_incline"
+  },
+  "highlight": [
+   "upper_chest",
+   "chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-smith-machine-bench-press",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "bench",
+   "prop": "smith"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-smith-machine-incline-press",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "incline",
+   "prop": "smith"
+  },
+  "highlight": [
+   "upper_chest",
+   "chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-push-up",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "pushup"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-close-grip-push-up",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "pushup",
+   "grip": "close"
+  },
+  "highlight": [
+   "triceps",
+   "chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-wide-push-up",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "pushup",
+   "grip": "wide"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-incline-push-up",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "pushup_incline"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-decline-push-up",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "pushup_decline"
+  },
+  "highlight": [
+   "upper_chest",
+   "chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-diamond-push-up",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "pushup",
+   "grip": "close"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-chest-dip",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "dip",
+   "focus": "chest"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-svend-press",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "svend"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-landmine-press",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "landmine"
+  },
+  "highlight": [
+   "upper_chest",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-barbell-floor-press",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "floor",
+   "prop": "barbell"
+  },
+  "highlight": [
+   "chest",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-dumbbell-pullover",
+  "template": "pullover",
+  "params": {},
+  "highlight": [
+   "chest",
+   "lats"
+  ],
+  "secondary": [
+   "triceps"
+  ]
+ }
+]

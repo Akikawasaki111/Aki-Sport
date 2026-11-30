@@ -1,0 +1,1081 @@
+[
+ {
+  "id": "barbell-hip-thrust",
+  "name": {
+   "de": "Hip Thrust (Langhantel)",
+   "en": "Barbell Hip Thrust"
+  },
+  "aliases": [
+   "Hip Thrust",
+   "Hüftstoß",
+   "Barbell Hip Thrust"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "quads"
+  ],
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Oberer Rücken an die Bankkante, Langhantel mit Polster über der Hüfte.",
+    "Füße hüftbreit, so weit vorn, dass die Schienbeine oben senkrecht stehen.",
+    "Kinn leicht zur Brust, Blick nach vorn.",
+    "Hüfte über die Fersen nach oben drücken, bis der Körper von Knie bis Schulter gerade ist.",
+    "Oben das Gesäß fest anspannen und kurz halten.",
+    "Hüfte kontrolliert absenken."
+   ],
+   "en": [
+    "Upper back against the bench edge, padded barbell across your hips.",
+    "Feet hip-width, far enough forward that your shins are vertical at the top.",
+    "Tuck your chin slightly, eyes forward.",
+    "Drive your hips up through your heels until your body is straight from knees to shoulders.",
+    "Squeeze your glutes hard and hold briefly at the top.",
+    "Lower your hips under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oben ins Hohlkreuz überstrecken.",
+    "Druck über die Zehen statt die Fersen.",
+    "Knie fallen nach innen."
+   ],
+   "en": [
+    "Hyperextending the lower back at the top.",
+    "Pushing through the toes instead of the heels.",
+    "Knees caving in."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ein Polster für die Stange macht die Übung angenehmer."
+   ],
+   "en": [
+    "A bar pad makes it much more comfortable."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-barbell-hip-thrust"
+ },
+ {
+  "id": "machine-hip-thrust",
+  "name": {
+   "de": "Hip Thrust (Maschine)",
+   "en": "Machine Hip Thrust"
+  },
+  "aliases": [
+   "Hip Thrust Maschine",
+   "Glute Drive"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "In die Maschine setzen, oberer Rücken an das Polster, Gurt über der Hüfte.",
+    "Füße hüftbreit, so weit vorn, dass die Schienbeine oben senkrecht stehen.",
+    "Kinn leicht zur Brust, Blick nach vorn.",
+    "Hüfte über die Fersen nach oben drücken, bis der Körper von Knie bis Schulter gerade ist.",
+    "Oben das Gesäß fest anspannen und kurz halten.",
+    "Hüfte kontrolliert absenken."
+   ],
+   "en": [
+    "Sit in the machine with your upper back on the pad and the belt across your hips.",
+    "Feet hip-width, far enough forward that your shins are vertical at the top.",
+    "Tuck your chin slightly, eyes forward.",
+    "Drive your hips up through your heels until your body is straight from knees to shoulders.",
+    "Squeeze your glutes hard and hold briefly at the top.",
+    "Lower your hips under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oben ins Hohlkreuz überstrecken.",
+    "Druck über die Zehen statt die Fersen.",
+    "Knie fallen nach innen."
+   ],
+   "en": [
+    "Hyperextending the lower back at the top.",
+    "Pushing through the toes instead of the heels.",
+    "Knees caving in."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ideal für hohe Wiederholungen ohne Aufbauzeit."
+   ],
+   "en": [
+    "Ideal for high reps without setup time."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-machine-hip-thrust",
+  "variationOf": "barbell-hip-thrust"
+ },
+ {
+  "id": "single-leg-hip-thrust",
+  "name": {
+   "de": "Hip Thrust einbeinig",
+   "en": "Single-Leg Hip Thrust"
+  },
+  "aliases": [
+   "Einbeiniger Hip Thrust"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "bench"
+  ],
+  "difficulty": 2,
+  "unilateral": true,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Oberer Rücken an die Bankkante, ein Fuß am Boden, das andere Bein angehoben.",
+    "Füße hüftbreit, so weit vorn, dass die Schienbeine oben senkrecht stehen.",
+    "Kinn leicht zur Brust, Blick nach vorn.",
+    "Hüfte über die Fersen nach oben drücken, bis der Körper von Knie bis Schulter gerade ist.",
+    "Oben das Gesäß fest anspannen und kurz halten.",
+    "Hüfte kontrolliert absenken."
+   ],
+   "en": [
+    "Upper back against the bench edge, one foot on the floor, the other leg raised.",
+    "Feet hip-width, far enough forward that your shins are vertical at the top.",
+    "Tuck your chin slightly, eyes forward.",
+    "Drive your hips up through your heels until your body is straight from knees to shoulders.",
+    "Squeeze your glutes hard and hold briefly at the top.",
+    "Lower your hips under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oben ins Hohlkreuz überstrecken.",
+    "Druck über die Zehen statt die Fersen.",
+    "Knie fallen nach innen."
+   ],
+   "en": [
+    "Hyperextending the lower back at the top.",
+    "Pushing through the toes instead of the heels.",
+    "Knees caving in."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Becken bleibt gerade und kippt nicht zur Seite."
+   ],
+   "en": [
+    "Keep your pelvis level, do not let it tip to the side."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-single-leg-hip-thrust",
+  "variationOf": "barbell-hip-thrust"
+ },
+ {
+  "id": "glute-bridge",
+  "name": {
+   "de": "Glute Bridge",
+   "en": "Glute Bridge"
+  },
+  "aliases": [
+   "Beckenheben",
+   "Glute Bridge",
+   "Brücke"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Rücken legen, Knie gebeugt, Füße flach am Boden, Arme neben dem Körper.",
+    "Füße hüftbreit, so weit vorn, dass die Schienbeine oben senkrecht stehen.",
+    "Kinn leicht zur Brust, Blick nach vorn.",
+    "Hüfte über die Fersen nach oben drücken, bis der Körper von Knie bis Schulter gerade ist.",
+    "Oben das Gesäß fest anspannen und kurz halten.",
+    "Hüfte kontrolliert absenken."
+   ],
+   "en": [
+    "Lie on your back, knees bent, feet flat, arms by your sides.",
+    "Feet hip-width, far enough forward that your shins are vertical at the top.",
+    "Tuck your chin slightly, eyes forward.",
+    "Drive your hips up through your heels until your body is straight from knees to shoulders.",
+    "Squeeze your glutes hard and hold briefly at the top.",
+    "Lower your hips under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oben ins Hohlkreuz überstrecken.",
+    "Druck über die Zehen statt die Fersen.",
+    "Knie fallen nach innen."
+   ],
+   "en": [
+    "Hyperextending the lower back at the top.",
+    "Pushing through the toes instead of the heels.",
+    "Knees caving in."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Mit einer Kurzhantel auf der Hüfte wird es schwerer."
+   ],
+   "en": [
+    "A dumbbell on your hips makes it harder."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-glute-bridge",
+  "variationOf": "barbell-hip-thrust"
+ },
+ {
+  "id": "single-leg-glute-bridge",
+  "name": {
+   "de": "Glute Bridge einbeinig",
+   "en": "Single-Leg Glute Bridge"
+  },
+  "aliases": [
+   "Einbeiniges Beckenheben"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Rücken legen, ein Fuß flach am Boden, das andere Bein gestreckt in der Luft.",
+    "Füße hüftbreit, so weit vorn, dass die Schienbeine oben senkrecht stehen.",
+    "Kinn leicht zur Brust, Blick nach vorn.",
+    "Hüfte über die Fersen nach oben drücken, bis der Körper von Knie bis Schulter gerade ist.",
+    "Oben das Gesäß fest anspannen und kurz halten.",
+    "Hüfte kontrolliert absenken."
+   ],
+   "en": [
+    "Lie on your back with one foot flat and the other leg straight in the air.",
+    "Feet hip-width, far enough forward that your shins are vertical at the top.",
+    "Tuck your chin slightly, eyes forward.",
+    "Drive your hips up through your heels until your body is straight from knees to shoulders.",
+    "Squeeze your glutes hard and hold briefly at the top.",
+    "Lower your hips under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oben ins Hohlkreuz überstrecken.",
+    "Druck über die Zehen statt die Fersen.",
+    "Knie fallen nach innen."
+   ],
+   "en": [
+    "Hyperextending the lower back at the top.",
+    "Pushing through the toes instead of the heels.",
+    "Knees caving in."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Becken bleibt waagerecht."
+   ],
+   "en": [
+    "Keep your pelvis level."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-single-leg-glute-bridge",
+  "variationOf": "glute-bridge"
+ },
+ {
+  "id": "cable-glute-kickback",
+  "name": {
+   "de": "Kabel-Kickback",
+   "en": "Cable Glute Kickback"
+  },
+  "aliases": [
+   "Kabel Kickback",
+   "Glute Kickback"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Fußmanschette am unteren Kabel befestigen, zum Kabel schauen, leicht vorneigen und festhalten.",
+    "Rumpf fest, Rücken gerade.",
+    "Bein mit angespanntem Gesäß nach hinten oben strecken.",
+    "Oben kurz halten.",
+    "Langsam zurück, ohne das Gewicht abzulegen."
+   ],
+   "en": [
+    "Attach an ankle strap to the low cable, face the machine, lean forward slightly and hold on.",
+    "Core braced, back flat.",
+    "Extend your leg back and up with your glutes tight.",
+    "Hold briefly at the top.",
+    "Return slowly without resting the weight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ins Hohlkreuz ausweichen.",
+    "Mit Schwung kicken."
+   ],
+   "en": [
+    "Arching the lower back.",
+    "Kicking with momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Bewegung kommt aus der Hüfte, nicht aus dem unteren Rücken."
+   ],
+   "en": [
+    "The movement comes from the hip, not the lower back."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-cable-glute-kickback"
+ },
+ {
+  "id": "machine-glute-kickback",
+  "name": {
+   "de": "Glute-Kickback Maschine",
+   "en": "Machine Glute Kickback"
+  },
+  "aliases": [
+   "Glute Maschine",
+   "Kickback Maschine"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Unterarme und ein Knie auf die Polster, Fuß des Arbeitsbeins an die Platte.",
+    "Rumpf fest, Rücken gerade.",
+    "Bein mit angespanntem Gesäß nach hinten oben strecken.",
+    "Oben kurz halten.",
+    "Langsam zurück, ohne das Gewicht abzulegen."
+   ],
+   "en": [
+    "Forearms and one knee on the pads, working foot against the plate.",
+    "Core braced, back flat.",
+    "Extend your leg back and up with your glutes tight.",
+    "Hold briefly at the top.",
+    "Return slowly without resting the weight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ins Hohlkreuz ausweichen.",
+    "Mit Schwung kicken."
+   ],
+   "en": [
+    "Arching the lower back.",
+    "Kicking with momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Bewegung kommt aus der Hüfte, nicht aus dem unteren Rücken."
+   ],
+   "en": [
+    "The movement comes from the hip, not the lower back."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-machine-glute-kickback",
+  "variationOf": "cable-glute-kickback"
+ },
+ {
+  "id": "hip-abduction-machine",
+  "name": {
+   "de": "Abduktoren-Maschine",
+   "en": "Hip Abduction Machine"
+  },
+  "aliases": [
+   "Abduktoren",
+   "Abduktion",
+   "Hip Abductor"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "abductors",
+   "glutes"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "In die Maschine setzen, Polster außen an den Knien.",
+    "Beine kraftvoll nach außen drücken.",
+    "Kurz halten.",
+    "Langsam zurück, ohne das Gewicht abzulegen."
+   ],
+   "en": [
+    "Sit in the machine with the pads on the outside of your knees.",
+    "Push your legs out powerfully.",
+    "Hold briefly.",
+    "Return slowly without resting the weight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung arbeiten.",
+    "Oberkörper wippt mit."
+   ],
+   "en": [
+    "Using momentum.",
+    "Rocking the torso."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Leicht nach vorn lehnen betont das Gesäß stärker."
+   ],
+   "en": [
+    "Leaning forward slightly emphasizes the glutes more."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-hip-abduction-machine"
+ },
+ {
+  "id": "hip-adduction-machine",
+  "name": {
+   "de": "Adduktoren-Maschine",
+   "en": "Hip Adduction Machine"
+  },
+  "aliases": [
+   "Adduktoren",
+   "Adduktion",
+   "Hip Adductor"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "adductors"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "In die Maschine setzen, Polster innen an den Knien, Beine geöffnet.",
+    "Beine kraftvoll zusammendrücken.",
+    "Kurz halten.",
+    "Langsam zurück, ohne das Gewicht abzulegen."
+   ],
+   "en": [
+    "Sit in the machine with the pads on the inside of your knees, legs open.",
+    "Squeeze your legs together powerfully.",
+    "Hold briefly.",
+    "Return slowly without resting the weight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung arbeiten.",
+    "Oberkörper wippt mit."
+   ],
+   "en": [
+    "Using momentum.",
+    "Rocking the torso."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Nur so weit öffnen, wie es angenehm dehnt."
+   ],
+   "en": [
+    "Only open as far as the stretch feels comfortable."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-hip-adduction-machine",
+  "variationOf": "hip-abduction-machine"
+ },
+ {
+  "id": "standing-cable-hip-abduction",
+  "name": {
+   "de": "Kabel-Abduktion stehend",
+   "en": "Standing Cable Hip Abduction"
+  },
+  "aliases": [
+   "Kabel Abduktion",
+   "Cable Abduction"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "abductors",
+   "glutes"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Fußmanschette am äußeren Bein, seitlich zum unteren Kabel stehen und festhalten.",
+    "Bein gestreckt seitlich vom Körper weg führen.",
+    "Kurz halten.",
+    "Langsam zurück, ohne das Gewicht abzulegen."
+   ],
+   "en": [
+    "Ankle strap on the outside leg, stand side-on to the low cable and hold on.",
+    "Move your straight leg out to the side.",
+    "Hold briefly.",
+    "Return slowly without resting the weight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung arbeiten.",
+    "Oberkörper wippt mit."
+   ],
+   "en": [
+    "Using momentum.",
+    "Rocking the torso."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Oberkörper bleibt aufrecht."
+   ],
+   "en": [
+    "Keep your torso upright."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-standing-cable-hip-abduction",
+  "variationOf": "hip-abduction-machine"
+ },
+ {
+  "id": "frog-pump",
+  "name": {
+   "de": "Frog Pump",
+   "en": "Frog Pump"
+  },
+  "aliases": [
+   "Frog Pumps",
+   "Froschbrücke"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   20,
+   30
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Rücken legen, Fußsohlen aneinander, Knie nach außen fallen lassen.",
+    "Füße hüftbreit, so weit vorn, dass die Schienbeine oben senkrecht stehen.",
+    "Kinn leicht zur Brust, Blick nach vorn.",
+    "Hüfte über die Fersen nach oben drücken, bis der Körper von Knie bis Schulter gerade ist.",
+    "Oben das Gesäß fest anspannen und kurz halten.",
+    "Hüfte kontrolliert absenken."
+   ],
+   "en": [
+    "Lie on your back with the soles of your feet together, knees falling out.",
+    "Feet hip-width, far enough forward that your shins are vertical at the top.",
+    "Tuck your chin slightly, eyes forward.",
+    "Drive your hips up through your heels until your body is straight from knees to shoulders.",
+    "Squeeze your glutes hard and hold briefly at the top.",
+    "Lower your hips under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oben ins Hohlkreuz überstrecken.",
+    "Druck über die Zehen statt die Fersen.",
+    "Knie fallen nach innen."
+   ],
+   "en": [
+    "Hyperextending the lower back at the top.",
+    "Pushing through the toes instead of the heels.",
+    "Knees caving in."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Hohe Wiederholungszahlen, kurze Pausen."
+   ],
+   "en": [
+    "High reps, short rest."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-frog-pump",
+  "variationOf": "glute-bridge"
+ },
+ {
+  "id": "banded-clamshell",
+  "name": {
+   "de": "Clamshells (Band)",
+   "en": "Banded Clamshell"
+  },
+  "aliases": [
+   "Clamshell",
+   "Muschel",
+   "Clam Shells"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "primaryMuscles": [
+   "glutes",
+   "abductors"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "resistance_band"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   15,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Auf die Seite legen, Band über den Knien, Hüfte und Knie etwa 45° gebeugt, Füße zusammen.",
+    "Oberes Knie öffnen, die Füße bleiben zusammen.",
+    "Spannung im Band die ganze Zeit halten.",
+    "Kontrolliert zurück."
+   ],
+   "en": [
+    "Lie on your side with a band above your knees, hips and knees bent about 45°, feet together.",
+    "Open your top knee while your feet stay together.",
+    "Keep tension on the band the whole time.",
+    "Return under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Becken kippt oder dreht sich.",
+    "Zu schnell."
+   ],
+   "en": [
+    "Pelvis tilting or rotating.",
+    "Going too fast."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gut als Aufwärmübung vor Kniebeugen."
+   ],
+   "en": [
+    "A good warm-up before squats."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-banded-clamshell"
+ },
+ {
+  "id": "banded-monster-walk",
+  "name": {
+   "de": "Monster Walk (Band)",
+   "en": "Banded Monster Walk"
+  },
+  "aliases": [
+   "Monster Walk",
+   "Band Walk",
+   "Lateral Band Walk"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "glutes",
+   "abductors"
+  ],
+  "secondaryMuscles": [
+   "quads"
+  ],
+  "equipment": [
+   "resistance_band"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Band über den Knien oder um die Fußgelenke, leichte Kniebeugeposition.",
+    "Kleine Schritte diagonal nach vorn oder seitlich gehen.",
+    "Spannung im Band die ganze Zeit halten.",
+    "Kontrolliert zurück."
+   ],
+   "en": [
+    "Band above your knees or around your ankles, slight squat position.",
+    "Take small steps diagonally forward or sideways.",
+    "Keep tension on the band the whole time.",
+    "Return under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Becken kippt oder dreht sich.",
+    "Zu schnell."
+   ],
+   "en": [
+    "Pelvis tilting or rotating.",
+    "Going too fast."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gut als Aufwärmübung vor Kniebeugen."
+   ],
+   "en": [
+    "A good warm-up before squats."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-banded-monster-walk"
+ },
+ {
+  "id": "cable-pull-through",
+  "name": {
+   "de": "Cable Pull-Through",
+   "en": "Cable Pull-Through"
+  },
+  "aliases": [
+   "Pull Through",
+   "Kabel Pull Through"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "lower_back"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Mit dem Rücken zum unteren Kabel stehen, Seil zwischen den Beinen greifen.",
+    "Ein bis zwei Schritte nach vorn gehen, Füße etwas breiter als hüftbreit.",
+    "Hüfte nach hinten schieben, das Seil zieht zwischen den Beinen nach hinten.",
+    "Hüfte kraftvoll nach vorn strecken und oben das Gesäß anspannen."
+   ],
+   "en": [
+    "Stand with your back to the low cable, holding the rope between your legs.",
+    "Walk forward one or two steps, feet slightly wider than hip-width.",
+    "Push your hips back as the rope pulls back between your legs.",
+    "Drive your hips forward powerfully and squeeze your glutes at the top."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arme ziehen mit.",
+    "Kniebeuge statt Hüftbeuge."
+   ],
+   "en": [
+    "Pulling with the arms.",
+    "Squatting instead of hinging."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gute Übung, um die Hüftbeuge zu lernen."
+   ],
+   "en": [
+    "A good drill for learning the hip hinge."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-cable-pull-through"
+ },
+ {
+  "id": "deficit-reverse-lunge",
+  "name": {
+   "de": "Reverse Lunge mit Deficit",
+   "en": "Deficit Reverse Lunge"
+  },
+  "aliases": [
+   "Deficit Lunge",
+   "Erhöhter Rückwärts Ausfallschritt"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "glutes",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "equipment": [
+   "dumbbell",
+   "box"
+  ],
+  "difficulty": 2,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Auf eine niedrige Erhöhung (5–10 cm) stellen, Kurzhanteln in den Händen.",
+    "Einen großen Schritt nach hinten von der Erhöhung herunter machen.",
+    "Beide Knie beugen, bis das hintere Knie knapp über dem Boden ist.",
+    "Vorderes Knie bleibt über dem Fuß, Oberkörper aufrecht.",
+    "Über das vordere Bein zurück auf die Erhöhung drücken."
+   ],
+   "en": [
+    "Stand on a low platform (5–10 cm) holding dumbbells.",
+    "Take a big step back off the platform.",
+    "Bend both knees until the back knee is just above the floor.",
+    "Front knee stays over the foot, torso upright.",
+    "Drive back up onto the platform through the front leg."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Vorderes Knie fällt nach innen.",
+    "Zu kurzer Schritt, die Ferse hebt ab.",
+    "Oberkörper kippt nach vorn."
+   ],
+   "en": [
+    "Front knee caving in.",
+    "Step too short so the heel lifts.",
+    "Torso tipping forward."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Halte dich zu Beginn für das Gleichgewicht irgendwo fest."
+   ],
+   "en": [
+    "Hold onto something for balance at first."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-deficit-reverse-lunge",
+  "variationOf": "reverse-lunge"
+ }
+]

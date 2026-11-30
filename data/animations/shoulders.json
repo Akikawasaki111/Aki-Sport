@@ -1,0 +1,412 @@
+[
+ {
+  "id": "anim-barbell-overhead-press",
+  "view": "side",
+  "reference": true,
+  "basedOn": {
+   "template": "vertical_press",
+   "params": {
+    "pos": "standing",
+    "prop": "barbell"
+   }
+  },
+  "props": [
+   {
+    "type": "barbell"
+   }
+  ],
+  "loopMs": 3000,
+  "keyframes": [
+   {
+    "t": 0,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 0,
+     "hip": 0,
+     "knee": 2
+    },
+    "targets": {
+     "arm": [
+      0.03,
+      0.56
+     ]
+    }
+   },
+   {
+    "t": 0.55,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 0,
+     "hip": 0,
+     "knee": 2
+    },
+    "targets": {
+     "arm": [
+      0.18,
+      -0.05
+     ]
+    }
+   },
+   {
+    "t": 1,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 0,
+     "hip": 0,
+     "knee": 2
+    },
+    "targets": {
+     "arm": [
+      0.03,
+      0.56
+     ]
+    }
+   }
+  ],
+  "constraints": {
+   "flatFeet": true,
+   "anchor": {
+    "joint": "toe_l",
+    "at": [
+     0.15,
+     0
+    ]
+   },
+   "ik": {
+    "arm": {
+     "frame": "body",
+     "bend": "f"
+    }
+   }
+  },
+  "highlight": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_chest",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-seated-dumbbell-shoulder-press",
+  "template": "vertical_press",
+  "params": {
+   "pos": "seated",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-arnold-press",
+  "template": "vertical_press",
+  "params": {
+   "pos": "arnold",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-machine-shoulder-press",
+  "template": "vertical_press",
+  "params": {
+   "pos": "machine"
+  },
+  "highlight": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-push-press",
+  "template": "vertical_press",
+  "params": {
+   "pos": "push_press",
+   "prop": "barbell"
+  },
+  "highlight": [
+   "front_delts",
+   "side_delts",
+   "triceps"
+  ],
+  "secondary": [
+   "quads",
+   "glutes",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-dumbbell-lateral-raise",
+  "template": "raise",
+  "params": {
+   "pos": "lateral",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "side_delts"
+  ],
+  "secondary": [
+   "traps"
+  ]
+ },
+ {
+  "id": "anim-single-arm-cable-lateral-raise",
+  "template": "raise",
+  "params": {
+   "pos": "lateral",
+   "prop": "cable",
+   "single": true
+  },
+  "highlight": [
+   "side_delts"
+  ],
+  "secondary": [
+   "traps"
+  ]
+ },
+ {
+  "id": "anim-machine-lateral-raise",
+  "template": "raise",
+  "params": {
+   "pos": "lateral",
+   "prop": "machine"
+  },
+  "highlight": [
+   "side_delts"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-dumbbell-front-raise",
+  "template": "raise",
+  "params": {
+   "pos": "front",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "front_delts"
+  ],
+  "secondary": [
+   "upper_chest"
+  ]
+ },
+ {
+  "id": "anim-plate-front-raise",
+  "template": "raise",
+  "params": {
+   "pos": "front",
+   "prop": "plate"
+  },
+  "highlight": [
+   "front_delts"
+  ],
+  "secondary": [
+   "upper_chest"
+  ]
+ },
+ {
+  "id": "anim-cable-front-raise",
+  "template": "raise",
+  "params": {
+   "pos": "front",
+   "prop": "cable"
+  },
+  "highlight": [
+   "front_delts"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-reverse-pec-deck",
+  "template": "fly",
+  "params": {
+   "pos": "reverse_machine"
+  },
+  "highlight": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "upper_back"
+  ]
+ },
+ {
+  "id": "anim-bent-over-dumbbell-reverse-fly",
+  "template": "raise",
+  "params": {
+   "pos": "rear",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "upper_back"
+  ]
+ },
+ {
+  "id": "anim-reverse-cable-fly",
+  "template": "fly",
+  "params": {
+   "pos": "reverse_cable"
+  },
+  "highlight": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "upper_back"
+  ]
+ },
+ {
+  "id": "anim-barbell-upright-row",
+  "template": "raise",
+  "params": {
+   "pos": "upright",
+   "prop": "barbell"
+  },
+  "highlight": [
+   "side_delts",
+   "traps"
+  ],
+  "secondary": [
+   "front_delts",
+   "biceps"
+  ]
+ },
+ {
+  "id": "anim-cable-upright-row",
+  "template": "raise",
+  "params": {
+   "pos": "upright",
+   "prop": "cable"
+  },
+  "highlight": [
+   "side_delts",
+   "traps"
+  ],
+  "secondary": [
+   "front_delts",
+   "biceps"
+  ]
+ },
+ {
+  "id": "anim-single-arm-landmine-press",
+  "template": "vertical_press",
+  "params": {
+   "pos": "landmine",
+   "single": true
+  },
+  "highlight": [
+   "front_delts"
+  ],
+  "secondary": [
+   "upper_chest",
+   "triceps",
+   "obliques"
+  ]
+ },
+ {
+  "id": "anim-pike-push-up",
+  "template": "vertical_press",
+  "params": {
+   "pos": "pike"
+  },
+  "highlight": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_chest"
+  ]
+ },
+ {
+  "id": "anim-wall-handstand-push-up",
+  "template": "vertical_press",
+  "params": {
+   "pos": "handstand"
+  },
+  "highlight": [
+   "front_delts",
+   "side_delts",
+   "triceps"
+  ],
+  "secondary": [
+   "traps",
+   "upper_chest"
+  ]
+ },
+ {
+  "id": "anim-y-raise",
+  "template": "raise",
+  "params": {
+   "pos": "y_raise",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "side_delts",
+   "traps"
+  ],
+  "secondary": [
+   "rear_delts",
+   "upper_back"
+  ]
+ },
+ {
+  "id": "anim-cable-external-rotation",
+  "template": "raise",
+  "params": {
+   "pos": "ext_rot"
+  },
+  "highlight": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "upper_back"
+  ]
+ },
+ {
+  "id": "anim-cable-internal-rotation",
+  "template": "raise",
+  "params": {
+   "pos": "int_rot"
+  },
+  "highlight": [
+   "front_delts"
+  ],
+  "secondary": [
+   "chest"
+  ]
+ },
+ {
+  "id": "anim-cuban-press",
+  "template": "raise",
+  "params": {
+   "pos": "cuban",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "rear_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "traps",
+   "front_delts"
+  ]
+ }
+]

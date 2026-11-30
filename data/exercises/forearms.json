@@ -1,0 +1,409 @@
+[
+ {
+  "id": "barbell-wrist-curl",
+  "name": {
+   "de": "Handgelenkcurl (Langhantel)",
+   "en": "Barbell Wrist Curl"
+  },
+  "aliases": [
+   "Handgelenkcurls",
+   "Wrist Curl",
+   "Unterarmcurl"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "forearms"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   15,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Auf eine Bank setzen, Unterarme auf die Oberschenkel oder die Bank legen, Handgelenke über der Kante.",
+    "Langhantel im Untergriff, Handflächen nach oben.",
+    "Handgelenk nach unten sinken lassen.",
+    "Gewicht nur aus dem Handgelenk nach oben rollen.",
+    "Langsam zurück."
+   ],
+   "en": [
+    "Sit on a bench with your forearms on your thighs or the bench, wrists over the edge.",
+    "Hold the barbell underhand, palms up.",
+    "Let your wrists drop.",
+    "Curl the weight up using only your wrists.",
+    "Return slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Unterarme heben vom Polster ab.",
+    "Zu schweres Gewicht."
+   ],
+   "en": [
+    "Forearms lifting off the pad.",
+    "Too much weight."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Hohe Wiederholungszahlen funktionieren gut."
+   ],
+   "en": [
+    "High rep ranges work well."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-barbell-wrist-curl"
+ },
+ {
+  "id": "reverse-wrist-curl",
+  "name": {
+   "de": "Reverse Handgelenkcurl",
+   "en": "Reverse Wrist Curl"
+  },
+  "aliases": [
+   "Reverse Wrist Curl",
+   "Handgelenkstrecken"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "forearms"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   15,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Auf eine Bank setzen, Unterarme auf die Oberschenkel oder die Bank legen, Handgelenke über der Kante.",
+    "Langhantel im Obergriff, Handflächen nach unten.",
+    "Handgelenk nach unten sinken lassen.",
+    "Gewicht nur aus dem Handgelenk nach oben rollen.",
+    "Langsam zurück."
+   ],
+   "en": [
+    "Sit on a bench with your forearms on your thighs or the bench, wrists over the edge.",
+    "Hold the barbell overhand, palms down.",
+    "Let your wrists drop.",
+    "Curl the weight up using only your wrists.",
+    "Return slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Unterarme heben vom Polster ab.",
+    "Zu schweres Gewicht."
+   ],
+   "en": [
+    "Forearms lifting off the pad.",
+    "Too much weight."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Hohe Wiederholungszahlen funktionieren gut."
+   ],
+   "en": [
+    "High rep ranges work well."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-reverse-wrist-curl",
+  "variationOf": "barbell-wrist-curl"
+ },
+ {
+  "id": "farmers-walk",
+  "name": {
+   "de": "Farmer's Walk",
+   "en": "Farmer's Walk"
+  },
+  "aliases": [
+   "Farmers Walk",
+   "Bauernlauf",
+   "Farmer Carry"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "carry",
+  "primaryMuscles": [
+   "forearms",
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "abs",
+   "obliques",
+   "quads"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Zwei schwere Kurzhanteln oder Farmer-Griffe neben die Füße stellen.",
+    "Mit geradem Rücken in die Knie gehen und die Gewichte greifen.",
+    "Aufrichten, Schultern zurück, Rumpf fest.",
+    "Mit kurzen, schnellen Schritten geradeaus gehen.",
+    "Am Ende kontrolliert mit geradem Rücken absetzen."
+   ],
+   "en": [
+    "Place two heavy dumbbells or farmer handles next to your feet.",
+    "Squat down with a flat back and grab the weights.",
+    "Stand up, shoulders back, core braced.",
+    "Walk forward with short, quick steps.",
+    "Set the weights down with a flat back at the end."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schultern hängen nach vorn.",
+    "Oberkörper wankt hin und her."
+   ],
+   "en": [
+    "Shoulders slumping forward.",
+    "Torso swaying side to side."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Trainiert Griff, Rumpf und Nacken gleichzeitig."
+   ],
+   "en": [
+    "Trains grip, core and traps at once."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-farmers-walk"
+ },
+ {
+  "id": "dead-hang",
+  "name": {
+   "de": "Dead Hang",
+   "en": "Dead Hang"
+  },
+  "aliases": [
+   "Hängen",
+   "Passive Hang"
+  ],
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "forearms"
+  ],
+  "secondaryMuscles": [
+   "lats"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "An eine Klimmzugstange hängen, Griff schulterbreit.",
+    "Arme gestreckt, Schultern leicht aktiv nach unten gezogen.",
+    "Beine ruhig, Rumpf leicht angespannt.",
+    "Position so lange wie möglich halten."
+   ],
+   "en": [
+    "Hang from a pull-up bar with a shoulder-width grip.",
+    "Arms straight, shoulders slightly pulled down.",
+    "Keep your legs still and your core lightly braced.",
+    "Hold as long as you can."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schultern komplett passiv bis zu den Ohren.",
+    "Pendeln."
+   ],
+   "en": [
+    "Shoulders fully passive up by the ears.",
+    "Swinging."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ein Gewichtsgürtel macht es schwerer."
+   ],
+   "en": [
+    "A weight belt makes it harder."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-dead-hang"
+ },
+ {
+  "id": "plate-pinch",
+  "name": {
+   "de": "Plate Pinch",
+   "en": "Plate Pinch"
+  },
+  "aliases": [
+   "Scheiben Kneifgriff",
+   "Pinch Grip"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "forearms"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Zwei glatte Hantelscheiben mit der glatten Seite nach außen aneinanderlegen.",
+    "Mit Daumen auf einer und Fingern auf der anderen Seite greifen.",
+    "Scheiben anheben und neben dem Körper halten.",
+    "So lange wie möglich halten, dann Seite wechseln."
+   ],
+   "en": [
+    "Put two smooth plates together with the smooth sides out.",
+    "Pinch them with your thumb on one side and fingers on the other.",
+    "Lift the plates and hold them at your side.",
+    "Hold as long as you can, then switch sides."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Scheiben am Körper abstützen.",
+    "Finger gebeugt statt gestreckt."
+   ],
+   "en": [
+    "Resting the plates against your body.",
+    "Bending the fingers instead of keeping them straight."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Stärkt besonders den Daumen."
+   ],
+   "en": [
+    "Especially strengthens the thumb."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-plate-pinch"
+ },
+ {
+  "id": "wrist-roller",
+  "name": {
+   "de": "Wrist Roller",
+   "en": "Wrist Roller"
+  },
+  "aliases": [
+   "Unterarmroller",
+   "Handgelenkroller"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "forearms"
+  ],
+  "secondaryMuscles": [
+   "front_delts"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   2,
+   3
+  ],
+  "instructions": {
+   "de": [
+    "Rollerstange mit Seil und Gewicht vor dem Körper halten, Arme waagerecht nach vorn.",
+    "Stange abwechselnd mit beiden Händen drehen, bis das Gewicht oben ist.",
+    "In die andere Richtung drehen und das Gewicht kontrolliert ablassen.",
+    "Arme bleiben die ganze Zeit vorn."
+   ],
+   "en": [
+    "Hold the roller with rope and weight in front of you, arms straight forward.",
+    "Turn the bar with alternating hands until the weight reaches the top.",
+    "Turn the other way and lower the weight under control.",
+    "Keep your arms forward the whole time."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arme sinken ab.",
+    "Gewicht fällt unkontrolliert nach unten."
+   ],
+   "en": [
+    "Arms dropping.",
+    "Letting the weight drop uncontrolled."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Einmal hoch und runter ist ein Satz."
+   ],
+   "en": [
+    "Up and down once is one set."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-wrist-roller"
+ }
+]

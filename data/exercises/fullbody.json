@@ -1,0 +1,1691 @@
+[
+ {
+  "id": "power-clean",
+  "name": {
+   "de": "Power Clean",
+   "en": "Power Clean"
+  },
+  "aliases": [
+   "Umsetzen",
+   "Power Clean"
+  ],
+  "category": "olympic",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "glutes",
+   "hamstrings",
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "quads",
+   "upper_back",
+   "front_delts",
+   "forearms"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 5,
+  "defaultRepRange": [
+   2,
+   5
+  ],
+  "instructions": {
+   "de": [
+    "Hüftbreit stehen, Stange über der Fußmitte, schulterbreit greifen.",
+    "Stange nah am Körper bis über die Knie ziehen, Rücken gerade.",
+    "Explosiv Hüfte, Knie und Fußgelenke strecken und die Schultern hochziehen.",
+    "Unter die Stange tauchen und sie mit hohen Ellbogen vorn auf den Schultern fangen.",
+    "Aus der Hocke aufstehen."
+   ],
+   "en": [
+    "Stand hip-width with the bar over your midfoot, grip shoulder-width.",
+    "Pull the bar close to your body past your knees with a flat back.",
+    "Explosively extend your hips, knees and ankles and shrug.",
+    "Drop under the bar and catch it on the front of your shoulders with high elbows.",
+    "Stand up from the squat."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu früh mit den Armen ziehen.",
+    "Stange schwingt vom Körper weg.",
+    "Ellbogen zu tief beim Fangen."
+   ],
+   "en": [
+    "Pulling with the arms too early.",
+    "Bar swinging away from the body.",
+    "Elbows too low in the catch."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Technik mit leerer Stange lernen, am besten mit Trainer."
+   ],
+   "en": [
+    "Learn the technique with an empty bar, ideally with a coach."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-power-clean"
+ },
+ {
+  "id": "hang-clean",
+  "name": {
+   "de": "Hang Clean",
+   "en": "Hang Clean"
+  },
+  "aliases": [
+   "Umsetzen aus dem Hang",
+   "Hang Power Clean"
+  ],
+  "category": "olympic",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "glutes",
+   "hamstrings",
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "quads",
+   "upper_back",
+   "front_delts"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 5,
+  "defaultRepRange": [
+   2,
+   5
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht mit der Stange vor den Oberschenkeln stehen und die Stange bis knapp über die Knie absenken.",
+    "Stange nah am Körper bis über die Knie ziehen, Rücken gerade.",
+    "Explosiv Hüfte, Knie und Fußgelenke strecken und die Schultern hochziehen.",
+    "Unter die Stange tauchen und sie mit hohen Ellbogen vorn auf den Schultern fangen.",
+    "Aus der Hocke aufstehen."
+   ],
+   "en": [
+    "Stand tall with the bar at your thighs and lower it to just above your knees.",
+    "Pull the bar close to your body past your knees with a flat back.",
+    "Explosively extend your hips, knees and ankles and shrug.",
+    "Drop under the bar and catch it on the front of your shoulders with high elbows.",
+    "Stand up from the squat."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu früh mit den Armen ziehen.",
+    "Stange schwingt vom Körper weg.",
+    "Ellbogen zu tief beim Fangen."
+   ],
+   "en": [
+    "Pulling with the arms too early.",
+    "Bar swinging away from the body.",
+    "Elbows too low in the catch."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Technik mit leerer Stange lernen, am besten mit Trainer."
+   ],
+   "en": [
+    "Learn the technique with an empty bar, ideally with a coach."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-hang-clean",
+  "variationOf": "power-clean"
+ },
+ {
+  "id": "clean-and-jerk",
+  "name": {
+   "de": "Clean & Jerk",
+   "en": "Clean and Jerk"
+  },
+  "aliases": [
+   "Stoßen",
+   "Clean and Jerk"
+  ],
+  "category": "olympic",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "glutes",
+   "quads",
+   "front_delts",
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "triceps",
+   "upper_back"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 5,
+  "defaultRepRange": [
+   1,
+   3
+  ],
+  "instructions": {
+   "de": [
+    "Stange wie beim Power Clean vom Boden auf die Schultern umsetzen.",
+    "Aufrecht stehen, kurz sammeln.",
+    "Kurz in die Knie gehen und explosiv nach oben stoßen.",
+    "Unter die Stange in den Ausfallschritt springen, Arme gestreckt.",
+    "Füße zusammenführen, Stange oben stabil halten."
+   ],
+   "en": [
+    "Clean the bar from the floor to your shoulders like a power clean.",
+    "Stand tall and reset briefly.",
+    "Dip at the knees and drive up explosively.",
+    "Split your feet under the bar with straight arms.",
+    "Bring your feet together and stabilize the bar overhead."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Stoß nach vorn statt nach oben.",
+    "Zu kurzer Ausfallschritt."
+   ],
+   "en": [
+    "Driving forward instead of up.",
+    "Split stance too short."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Beide Teile zuerst einzeln üben."
+   ],
+   "en": [
+    "Practice both parts separately first."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-clean-and-jerk",
+  "variationOf": "power-clean"
+ },
+ {
+  "id": "snatch",
+  "name": {
+   "de": "Snatch (Reißen)",
+   "en": "Snatch"
+  },
+  "aliases": [
+   "Reißen",
+   "Snatch"
+  ],
+  "category": "olympic",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "glutes",
+   "hamstrings",
+   "traps",
+   "side_delts"
+  ],
+  "secondaryMuscles": [
+   "quads",
+   "upper_back",
+   "triceps"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 5,
+  "defaultRepRange": [
+   1,
+   3
+  ],
+  "instructions": {
+   "de": [
+    "Hüftbreit stehen, Stange über der Fußmitte, sehr breiter Griff.",
+    "Stange nah am Körper nach oben ziehen.",
+    "Explosiv Hüfte und Beine strecken und die Schultern hochziehen.",
+    "Unter die Stange tauchen und sie mit gestreckten Armen über dem Kopf in der tiefen Hocke fangen.",
+    "Mit der Stange über dem Kopf aufstehen."
+   ],
+   "en": [
+    "Stand hip-width with the bar over your midfoot, very wide grip.",
+    "Pull the bar up close to your body.",
+    "Explosively extend your hips and legs and shrug.",
+    "Drop under the bar and catch it with straight arms overhead in a deep squat.",
+    "Stand up with the bar overhead."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Stange weit vom Körper.",
+    "Arme beugen beim Fangen."
+   ],
+   "en": [
+    "Bar far from the body.",
+    "Bending the arms in the catch."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die technisch anspruchsvollste Langhantelübung, mit Trainer lernen."
+   ],
+   "en": [
+    "The most technical barbell lift, learn it with a coach."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-snatch"
+ },
+ {
+  "id": "hang-snatch",
+  "name": {
+   "de": "Hang Snatch",
+   "en": "Hang Snatch"
+  },
+  "aliases": [
+   "Reißen aus dem Hang",
+   "Hang Power Snatch"
+  ],
+  "category": "olympic",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "glutes",
+   "hamstrings",
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "quads",
+   "side_delts",
+   "triceps"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 5,
+  "defaultRepRange": [
+   2,
+   3
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Stange mit breitem Griff vor den Oberschenkeln, bis über die Knie absenken.",
+    "Stange nah am Körper nach oben ziehen.",
+    "Explosiv Hüfte und Beine strecken und die Schultern hochziehen.",
+    "Unter die Stange tauchen und sie mit gestreckten Armen über dem Kopf in der tiefen Hocke fangen.",
+    "Mit der Stange über dem Kopf aufstehen."
+   ],
+   "en": [
+    "Stand tall with a wide grip, bar at your thighs, and lower it to just above your knees.",
+    "Pull the bar up close to your body.",
+    "Explosively extend your hips and legs and shrug.",
+    "Drop under the bar and catch it with straight arms overhead in a deep squat.",
+    "Stand up with the bar overhead."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Stange weit vom Körper.",
+    "Arme beugen beim Fangen."
+   ],
+   "en": [
+    "Bar far from the body.",
+    "Bending the arms in the catch."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die technisch anspruchsvollste Langhantelübung, mit Trainer lernen."
+   ],
+   "en": [
+    "The most technical barbell lift, learn it with a coach."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-hang-snatch",
+  "variationOf": "snatch"
+ },
+ {
+  "id": "barbell-thruster",
+  "name": {
+   "de": "Thruster (Langhantel)",
+   "en": "Barbell Thruster"
+  },
+  "aliases": [
+   "Thruster",
+   "Squat Press"
+  ],
+  "category": "olympic",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "quads",
+   "glutes",
+   "front_delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "abs"
+  ],
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   5,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Langhantel vorn auf den Schultern, Ellbogen nach vorn, Füße schulterbreit.",
+    "Kontrolliert in die tiefe Kniebeuge gehen.",
+    "Explosiv aufstehen und die Kraft direkt nutzen, um das Gewicht über den Kopf zu drücken.",
+    "Oben Arme strecken.",
+    "Gewicht zurück auf die Schultern und direkt in die nächste Kniebeuge."
+   ],
+   "en": [
+    "Barbell on the front of your shoulders, elbows forward, feet shoulder-width.",
+    "Lower into a deep squat under control.",
+    "Stand up explosively and use that drive to press the weight overhead.",
+    "Lock out your arms at the top.",
+    "Bring the weight back to your shoulders and go straight into the next squat."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Pause zwischen Kniebeuge und Drücken.",
+    "Ellbogen fallen ab, das Gewicht kippt nach vorn."
+   ],
+   "en": [
+    "Pausing between the squat and the press.",
+    "Elbows dropping so the weight tips forward."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Eine flüssige Bewegung, kein Kniebeuge-plus-Drücken."
+   ],
+   "en": [
+    "One fluid movement, not a squat plus a press."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-barbell-thruster"
+ },
+ {
+  "id": "dumbbell-thruster",
+  "name": {
+   "de": "Thruster (Kurzhantel)",
+   "en": "Dumbbell Thruster"
+  },
+  "aliases": [
+   "KH Thruster",
+   "Dumbbell Thruster"
+  ],
+  "category": "olympic",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "quads",
+   "glutes",
+   "front_delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "abs"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Kurzhanteln auf den Schultern, Füße schulterbreit.",
+    "Kontrolliert in die tiefe Kniebeuge gehen.",
+    "Explosiv aufstehen und die Kraft direkt nutzen, um das Gewicht über den Kopf zu drücken.",
+    "Oben Arme strecken.",
+    "Gewicht zurück auf die Schultern und direkt in die nächste Kniebeuge."
+   ],
+   "en": [
+    "Dumbbells on your shoulders, feet shoulder-width.",
+    "Lower into a deep squat under control.",
+    "Stand up explosively and use that drive to press the weight overhead.",
+    "Lock out your arms at the top.",
+    "Bring the weight back to your shoulders and go straight into the next squat."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Pause zwischen Kniebeuge und Drücken.",
+    "Ellbogen fallen ab, das Gewicht kippt nach vorn."
+   ],
+   "en": [
+    "Pausing between the squat and the press.",
+    "Elbows dropping so the weight tips forward."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Eine flüssige Bewegung, kein Kniebeuge-plus-Drücken."
+   ],
+   "en": [
+    "One fluid movement, not a squat plus a press."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-dumbbell-thruster",
+  "variationOf": "barbell-thruster"
+ },
+ {
+  "id": "russian-kettlebell-swing",
+  "name": {
+   "de": "Kettlebell Swing (russisch)",
+   "en": "Russian Kettlebell Swing"
+  },
+  "aliases": [
+   "Kettlebell Swing",
+   "KB Swing",
+   "Russian Swing"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "lower_back",
+   "abs",
+   "forearms"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   15,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Etwas breiter als hüftbreit stehen, Kettlebell vor den Füßen.",
+    "Mit geradem Rücken greifen und die Kettlebell zwischen den Beinen nach hinten schwingen.",
+    "Hüfte explosiv nach vorn strecken, die Kettlebell schwingt nach vorn.",
+    "Kettlebell schwingt bis auf Brusthöhe, Körper oben gerade wie im Stand.",
+    "Kettlebell zurückfallen lassen und die Hüfte wieder nach hinten schieben."
+   ],
+   "en": [
+    "Stand a bit wider than hip-width with the kettlebell in front of your feet.",
+    "Grab it with a flat back and hike it back between your legs.",
+    "Snap your hips forward explosively so the kettlebell swings forward.",
+    "The kettlebell floats to chest height, body straight at the top like standing.",
+    "Let it fall back and push your hips back again."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Aus den Armen heben statt aus der Hüfte.",
+    "Kniebeuge statt Hüftbeuge.",
+    "Runder Rücken unten."
+   ],
+   "en": [
+    "Lifting with the arms instead of the hips.",
+    "Squatting instead of hinging.",
+    "Rounded back at the bottom."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Arme sind nur Seile, die Hüfte ist der Motor."
+   ],
+   "en": [
+    "Your arms are just ropes, your hips are the engine."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-russian-kettlebell-swing"
+ },
+ {
+  "id": "american-kettlebell-swing",
+  "name": {
+   "de": "Kettlebell Swing (amerikanisch)",
+   "en": "American Kettlebell Swing"
+  },
+  "aliases": [
+   "American Swing",
+   "Overhead Swing"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "glutes",
+   "hamstrings",
+   "front_delts"
+  ],
+  "secondaryMuscles": [
+   "lower_back",
+   "abs"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   12,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Etwas breiter als hüftbreit stehen, Kettlebell vor den Füßen.",
+    "Mit geradem Rücken greifen und die Kettlebell zwischen den Beinen nach hinten schwingen.",
+    "Hüfte explosiv nach vorn strecken, die Kettlebell schwingt nach vorn.",
+    "Kettlebell schwingt bis über den Kopf, Boden der Kettlebell zeigt nach oben.",
+    "Kettlebell zurückfallen lassen und die Hüfte wieder nach hinten schieben."
+   ],
+   "en": [
+    "Stand a bit wider than hip-width with the kettlebell in front of your feet.",
+    "Grab it with a flat back and hike it back between your legs.",
+    "Snap your hips forward explosively so the kettlebell swings forward.",
+    "The kettlebell swings overhead with its bottom pointing up.",
+    "Let it fall back and push your hips back again."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Aus den Armen heben statt aus der Hüfte.",
+    "Kniebeuge statt Hüftbeuge.",
+    "Runder Rücken unten."
+   ],
+   "en": [
+    "Lifting with the arms instead of the hips.",
+    "Squatting instead of hinging.",
+    "Rounded back at the bottom."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Arme sind nur Seile, die Hüfte ist der Motor."
+   ],
+   "en": [
+    "Your arms are just ropes, your hips are the engine."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-american-kettlebell-swing",
+  "variationOf": "russian-kettlebell-swing"
+ },
+ {
+  "id": "kettlebell-snatch",
+  "name": {
+   "de": "Kettlebell Snatch",
+   "en": "Kettlebell Snatch"
+  },
+  "aliases": [
+   "KB Snatch",
+   "Kettlebell Reißen"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "glutes",
+   "hamstrings",
+   "front_delts"
+  ],
+  "secondaryMuscles": [
+   "traps",
+   "abs",
+   "forearms"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 3,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   6,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Kettlebell zwischen den Beinen nach hinten schwingen, eine Hand.",
+    "Hüfte explosiv strecken.",
+    "Kettlebell nah am Körper nach oben ziehen und am Ende die Hand durchstoßen.",
+    "Kettlebell landet ruhig auf dem Unterarm, Arm gestreckt über dem Kopf.",
+    "In einem Bogen zurück zwischen die Beine."
+   ],
+   "en": [
+    "Swing the kettlebell back between your legs with one hand.",
+    "Snap your hips forward.",
+    "Pull the kettlebell up close to your body and punch your hand through at the top.",
+    "It lands softly on your forearm with your arm straight overhead.",
+    "Bring it back between your legs in an arc."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Kettlebell schlägt auf den Unterarm.",
+    "Arm zieht statt Hüfte."
+   ],
+   "en": [
+    "Kettlebell slamming onto the forearm.",
+    "Pulling with the arm instead of the hips."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Erst Swing und Clean sicher können."
+   ],
+   "en": [
+    "Master the swing and clean first."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-kettlebell-snatch",
+  "variationOf": "russian-kettlebell-swing"
+ },
+ {
+  "id": "kettlebell-clean-and-press",
+  "name": {
+   "de": "Kettlebell Clean & Press",
+   "en": "Kettlebell Clean and Press"
+  },
+  "aliases": [
+   "KB Clean and Press",
+   "Kettlebell Umsetzen und Drücken"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "front_delts",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "triceps",
+   "abs"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 2,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   5,
+   8
+  ],
+  "instructions": {
+   "de": [
+    "Kettlebell zwischen den Beinen nach hinten schwingen, eine Hand.",
+    "Hüfte strecken und die Kettlebell nah am Körper in die Rack-Position ziehen.",
+    "Kettlebell ruht auf dem Unterarm, Ellbogen am Körper.",
+    "Über den Kopf drücken, bis der Arm gestreckt ist.",
+    "Zurück in die Rack-Position und wieder zwischen die Beine."
+   ],
+   "en": [
+    "Swing the kettlebell back between your legs with one hand.",
+    "Extend your hips and pull it close to your body into the rack position.",
+    "It rests on your forearm, elbow tight to your body.",
+    "Press it overhead until your arm is straight.",
+    "Return to the rack and back between your legs."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Kettlebell schwingt weit vom Körper weg.",
+    "Hohlkreuz beim Drücken."
+   ],
+   "en": [
+    "Kettlebell swinging far from the body.",
+    "Arching while pressing."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Handgelenk gerade halten."
+   ],
+   "en": [
+    "Keep your wrist straight."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-kettlebell-clean-and-press"
+ },
+ {
+  "id": "turkish-get-up",
+  "name": {
+   "de": "Turkish Get-up",
+   "en": "Turkish Get-up"
+  },
+  "aliases": [
+   "Türkisches Aufstehen",
+   "TGU",
+   "Get Up"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs",
+   "front_delts",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "obliques",
+   "triceps",
+   "quads"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 3,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   1,
+   3
+  ],
+  "instructions": {
+   "de": [
+    "Auf dem Rücken liegen, Kettlebell mit gestrecktem Arm senkrecht über der Schulter, Bein auf derselben Seite gebeugt.",
+    "Auf den gegenüberliegenden Ellbogen und dann auf die Hand hochrollen.",
+    "Hüfte anheben und das gestreckte Bein unter dem Körper durch nach hinten auf das Knie führen.",
+    "Aus dem Kniestand aufstehen, der Arm bleibt immer senkrecht.",
+    "Alle Schritte in umgekehrter Reihenfolge zurück."
+   ],
+   "en": [
+    "Lie on your back with the kettlebell straight up over your shoulder, same-side leg bent.",
+    "Roll up onto your opposite elbow, then onto your hand.",
+    "Lift your hips and sweep the straight leg back under you onto the knee.",
+    "Stand up from the half-kneeling position, the arm stays vertical.",
+    "Reverse every step to return."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Blick weicht von der Kettlebell.",
+    "Arm beugt sich."
+   ],
+   "en": [
+    "Taking your eyes off the kettlebell.",
+    "Bending the arm."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Zuerst ohne Gewicht oder mit einem Schuh auf der Faust üben."
+   ],
+   "en": [
+    "Practice first without weight or with a shoe balanced on your fist."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-turkish-get-up"
+ },
+ {
+  "id": "burpee",
+  "name": {
+   "de": "Burpee",
+   "en": "Burpee"
+  },
+  "aliases": [
+   "Burpees",
+   "Strecksprung Liegestütz"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "quads",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "triceps",
+   "abs",
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen.",
+    "In die Hocke gehen und die Hände vor den Füßen aufsetzen.",
+    "Füße nach hinten in die Liegestützposition springen und optional einen Liegestütz machen.",
+    "Füße zurück zu den Händen springen.",
+    "Explosiv nach oben springen und über dem Kopf klatschen."
+   ],
+   "en": [
+    "Stand tall.",
+    "Squat down and place your hands in front of your feet.",
+    "Jump your feet back into a plank and optionally do a push-up.",
+    "Jump your feet back to your hands.",
+    "Jump up explosively and clap overhead."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hängt in der Liegestützposition durch.",
+    "Landung mit gestreckten Knien."
+   ],
+   "en": [
+    "Sagging hips in the plank.",
+    "Landing with straight knees."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Tempo nur so hoch, dass die Technik sauber bleibt."
+   ],
+   "en": [
+    "Only go as fast as your technique stays clean."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-burpee"
+ },
+ {
+  "id": "box-jump",
+  "name": {
+   "de": "Box Jump",
+   "en": "Box Jump"
+  },
+  "aliases": [
+   "Box Jumps",
+   "Kastensprung"
+  ],
+  "category": "plyometric",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "hamstrings"
+  ],
+  "equipment": [
+   "box"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   3,
+   6
+  ],
+  "instructions": {
+   "de": [
+    "Schulterbreit etwa 30 cm vor einer stabilen Box stehen.",
+    "Kurz in die Knie gehen und die Arme nach hinten schwingen.",
+    "Explosiv abspringen und die Arme nach vorn oben reißen.",
+    "Weich und leise in der Hocke mitten auf der Box landen.",
+    "Aufrichten und rückwärts herabsteigen, nicht springen."
+   ],
+   "en": [
+    "Stand shoulder-width about 30 cm in front of a sturdy box.",
+    "Dip briefly and swing your arms back.",
+    "Jump explosively and drive your arms forward and up.",
+    "Land softly and quietly in a squat in the middle of the box.",
+    "Stand up and step down backward, do not jump down."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Harte Landung mit gestreckten Beinen.",
+    "Knie fallen bei der Landung nach innen."
+   ],
+   "en": [
+    "Hard landing with straight legs.",
+    "Knees caving in on landing."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Qualität vor Menge: lieber wenige, explosive Sprünge."
+   ],
+   "en": [
+    "Quality over quantity: few explosive jumps are better."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-box-jump"
+ },
+ {
+  "id": "broad-jump",
+  "name": {
+   "de": "Broad Jump",
+   "en": "Broad Jump"
+  },
+  "aliases": [
+   "Weitsprung aus dem Stand",
+   "Standing Long Jump"
+  ],
+  "category": "plyometric",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "glutes",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   3,
+   6
+  ],
+  "instructions": {
+   "de": [
+    "Schulterbreit stehen, genug Platz nach vorn.",
+    "Kurz in die Knie gehen und die Arme nach hinten schwingen.",
+    "Explosiv abspringen und die Arme nach vorn oben reißen.",
+    "Weit nach vorn springen und weich in der Hocke landen.",
+    "Kurz stabilisieren, zurückgehen, nächster Sprung."
+   ],
+   "en": [
+    "Stand shoulder-width with plenty of space ahead.",
+    "Dip briefly and swing your arms back.",
+    "Jump explosively and drive your arms forward and up.",
+    "Jump as far forward as you can and land softly in a squat.",
+    "Stabilize, walk back, next jump."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Harte Landung mit gestreckten Beinen.",
+    "Knie fallen bei der Landung nach innen."
+   ],
+   "en": [
+    "Hard landing with straight legs.",
+    "Knees caving in on landing."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Qualität vor Menge: lieber wenige, explosive Sprünge."
+   ],
+   "en": [
+    "Quality over quantity: few explosive jumps are better."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-broad-jump",
+  "variationOf": "box-jump"
+ },
+ {
+  "id": "jump-squat",
+  "name": {
+   "de": "Jump Squat",
+   "en": "Jump Squat"
+  },
+  "aliases": [
+   "Sprungkniebeuge",
+   "Squat Jump"
+  ],
+  "category": "plyometric",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "hamstrings"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Schulterbreit stehen, Hände vor der Brust oder an den Seiten.",
+    "Kurz in die Knie gehen und die Arme nach hinten schwingen.",
+    "Explosiv abspringen und die Arme nach vorn oben reißen.",
+    "Weich auf den Fußballen landen und direkt in die nächste Kniebeuge abfedern.",
+    "Ohne lange Pause in die nächste Wiederholung."
+   ],
+   "en": [
+    "Stand shoulder-width, hands at your chest or sides.",
+    "Dip briefly and swing your arms back.",
+    "Jump explosively and drive your arms forward and up.",
+    "Land softly on the balls of your feet and absorb straight into the next squat.",
+    "Go into the next rep without a long pause."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Harte Landung mit gestreckten Beinen.",
+    "Knie fallen bei der Landung nach innen."
+   ],
+   "en": [
+    "Hard landing with straight legs.",
+    "Knees caving in on landing."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Qualität vor Menge: lieber wenige, explosive Sprünge."
+   ],
+   "en": [
+    "Quality over quantity: few explosive jumps are better."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-jump-squat",
+  "variationOf": "barbell-back-squat"
+ },
+ {
+  "id": "medicine-ball-slam",
+  "name": {
+   "de": "Medizinball-Slam",
+   "en": "Medicine Ball Slam"
+  },
+  "aliases": [
+   "Ball Slam",
+   "Slam Ball",
+   "Medizinball werfen"
+  ],
+  "category": "plyometric",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "abs",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "glutes",
+   "triceps"
+  ],
+  "equipment": [
+   "medicine_ball"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Schulterbreit stehen, Slam Ball über den Kopf halten, Arme gestreckt.",
+    "Ball mit voller Kraft vor die Füße auf den Boden schmettern.",
+    "Dabei in die Hüfte und leicht in die Knie gehen.",
+    "Ball fangen oder aufnehmen und direkt weitermachen."
+   ],
+   "en": [
+    "Stand shoulder-width holding the slam ball overhead with straight arms.",
+    "Slam the ball into the floor in front of your feet with full force.",
+    "Hinge at the hips and bend your knees slightly as you do.",
+    "Catch or pick up the ball and continue right away."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Runder Rücken beim Aufnehmen.",
+    "Nur aus den Armen arbeiten."
+   ],
+   "en": [
+    "Rounded back when picking up the ball.",
+    "Working with the arms only."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Kraft kommt aus Beinen und Hüfte."
+   ],
+   "en": [
+    "The power comes from your legs and hips."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-medicine-ball-slam"
+ },
+ {
+  "id": "wall-ball",
+  "name": {
+   "de": "Wall Ball",
+   "en": "Wall Ball"
+  },
+  "aliases": [
+   "Wall Balls",
+   "Wandball"
+  ],
+  "category": "plyometric",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes",
+   "front_delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "abs"
+  ],
+  "equipment": [
+   "medicine_ball"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Etwa eine Armlänge vor einer Wand stehen, Medizinball vor der Brust.",
+    "In die tiefe Kniebeuge gehen.",
+    "Explosiv aufstehen und den Ball an ein Ziel hoch an der Wand werfen.",
+    "Ball fangen oder aufnehmen und direkt weitermachen."
+   ],
+   "en": [
+    "Stand about an arm’s length from a wall with a medicine ball at your chest.",
+    "Squat down deep.",
+    "Stand up explosively and throw the ball to a target high on the wall.",
+    "Catch or pick up the ball and continue right away."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Runder Rücken beim Aufnehmen.",
+    "Nur aus den Armen arbeiten."
+   ],
+   "en": [
+    "Rounded back when picking up the ball.",
+    "Working with the arms only."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Kraft kommt aus Beinen und Hüfte."
+   ],
+   "en": [
+    "The power comes from your legs and hips."
+   ]
+  },
+  "breathing": {
+   "de": "Vor dem Zug einatmen und anspannen. Explosiv ausatmen, sobald die Hantel in der Endposition ist.",
+   "en": "Inhale and brace before the pull. Exhale forcefully once the weight is in the final position."
+  },
+  "animationId": "anim-wall-ball"
+ },
+ {
+  "id": "sled-push",
+  "name": {
+   "de": "Schlitten schieben (Sled Push)",
+   "en": "Sled Push"
+  },
+  "aliases": [
+   "Sled Push",
+   "Schlitten schieben",
+   "Prowler"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "front_delts",
+   "triceps"
+  ],
+  "equipment": [
+   "sled"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "distance_time",
+  "defaultSets": 4,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Griffe des Schlittens hoch oder tief mit gestreckten Armen fassen.",
+    "Körper etwa 45° nach vorn lehnen.",
+    "Mit kräftigen, kurzen Schritten nach vorn schieben.",
+    "Rumpf fest, Rücken gerade, gleichmäßiges Tempo."
+   ],
+   "en": [
+    "Grab the sled handles high or low with straight arms.",
+    "Body leans forward about 45°.",
+    "Drive with powerful, short steps pushing forward.",
+    "Core braced, back flat, steady pace."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte zu hoch oder zu tief.",
+    "Zu lange Schritte."
+   ],
+   "en": [
+    "Hips too high or too low.",
+    "Steps too long."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Kaum Muskelkater, da fast nur konzentrische Arbeit."
+   ],
+   "en": [
+    "Little soreness since the work is almost all concentric."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-sled-push"
+ },
+ {
+  "id": "sled-pull",
+  "name": {
+   "de": "Schlitten ziehen",
+   "en": "Sled Pull"
+  },
+  "aliases": [
+   "Sled Pull",
+   "Sled Drag",
+   "Schlitten rückwärts ziehen"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "quads",
+   "upper_back"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": [
+   "sled"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "distance_time",
+  "defaultSets": 4,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Griffe des Schlittens am Seil oder Gurt mit beiden Händen fassen.",
+    "Körper leicht nach hinten lehnen, Knie gebeugt.",
+    "Mit kräftigen, kurzen Schritten rückwärts gehen.",
+    "Rumpf fest, Rücken gerade, gleichmäßiges Tempo."
+   ],
+   "en": [
+    "Grab the sled handles by the rope or straps with both hands.",
+    "Body leans back slightly, knees bent.",
+    "Drive with powerful, short steps walking backward.",
+    "Core braced, back flat, steady pace."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte zu hoch oder zu tief.",
+    "Zu lange Schritte."
+   ],
+   "en": [
+    "Hips too high or too low.",
+    "Steps too long."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Kaum Muskelkater, da fast nur konzentrische Arbeit."
+   ],
+   "en": [
+    "Little soreness since the work is almost all concentric."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-sled-pull",
+  "variationOf": "sled-push"
+ },
+ {
+  "id": "man-maker",
+  "name": {
+   "de": "Man Maker",
+   "en": "Man Maker"
+  },
+  "aliases": [
+   "Man Makers"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest",
+   "front_delts",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "upper_back",
+   "triceps",
+   "abs"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   5,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Mit Kurzhanteln in die Liegestützposition, Hände auf den Hanteln.",
+    "Einen Liegestütz machen, dann mit jeder Hand einmal rudern.",
+    "Füße zu den Händen springen und die Hanteln auf die Schultern umsetzen.",
+    "Mit einer Kniebeuge aufstehen und die Hanteln über den Kopf drücken."
+   ],
+   "en": [
+    "Get into a plank with your hands on the dumbbells.",
+    "Do a push-up, then row once with each hand.",
+    "Jump your feet to your hands and clean the dumbbells to your shoulders.",
+    "Squat up and press the dumbbells overhead."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Runder Rücken beim Hochnehmen der Hanteln.",
+    "Hüfte hängt in der Liegestützposition."
+   ],
+   "en": [
+    "Rounded back when lifting the dumbbells.",
+    "Sagging hips in the plank."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Leichte Hanteln wählen, die Übung ist sehr anstrengend."
+   ],
+   "en": [
+    "Pick light dumbbells, this is very demanding."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-man-maker",
+  "variationOf": "burpee"
+ },
+ {
+  "id": "devil-press",
+  "name": {
+   "de": "Devil Press",
+   "en": "Devil Press"
+  },
+  "aliases": [
+   "Devils Press"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "glutes",
+   "hamstrings",
+   "front_delts"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "triceps",
+   "abs"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   6,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Zwei Kurzhanteln am Boden halten und in die Liegestützposition springen.",
+    "Brust zum Boden, dann zurück in die Liegestützposition.",
+    "Füße zu den Händen springen, Rücken gerade.",
+    "Hanteln in einem Zug zwischen den Beinen schwingen und über den Kopf reißen."
+   ],
+   "en": [
+    "Hold two dumbbells on the floor and jump back into a plank.",
+    "Lower your chest to the floor, then push back up.",
+    "Jump your feet to your hands with a flat back.",
+    "Swing the dumbbells between your legs and snatch them overhead in one motion."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Runder Rücken beim Hochnehmen der Hanteln.",
+    "Hüfte hängt in der Liegestützposition."
+   ],
+   "en": [
+    "Rounded back when lifting the dumbbells.",
+    "Sagging hips in the plank."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Leichte Hanteln wählen, die Übung ist sehr anstrengend."
+   ],
+   "en": [
+    "Pick light dumbbells, this is very demanding."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-devil-press",
+  "variationOf": "burpee"
+ },
+ {
+  "id": "bear-crawl",
+  "name": {
+   "de": "Bear Crawl",
+   "en": "Bear Crawl"
+  },
+  "aliases": [
+   "Bärengang",
+   "Bear Walk"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs",
+   "front_delts"
+  ],
+  "secondaryMuscles": [
+   "quads",
+   "triceps",
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "distance_time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Vierfüßlerstand, Knie schweben wenige Zentimeter über dem Boden.",
+    "Rücken gerade, Hüfte auf Schulterhöhe.",
+    "Gegenüberliegende Hand und Fuß gleichzeitig einen kleinen Schritt nach vorn setzen.",
+    "Seiten wechseln und weiterkrabbeln."
+   ],
+   "en": [
+    "On all fours, knees hovering a few centimeters off the floor.",
+    "Back flat, hips at shoulder height.",
+    "Move the opposite hand and foot forward a small step at the same time.",
+    "Switch sides and keep crawling."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte zu hoch.",
+    "Knie berühren den Boden."
+   ],
+   "en": [
+    "Hips too high.",
+    "Knees touching the floor."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsam ist schwerer als schnell."
+   ],
+   "en": [
+    "Slow is harder than fast."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-bear-crawl"
+ }
+]

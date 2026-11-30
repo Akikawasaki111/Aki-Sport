@@ -1,0 +1,240 @@
+[
+ {
+  "id": "anim-cable-triceps-pushdown",
+  "view": "side",
+  "reference": true,
+  "basedOn": {
+   "template": "extension",
+   "params": {
+    "pos": "pushdown"
+   }
+  },
+  "props": [
+   {
+    "type": "cable",
+    "pulley": [
+     0.32,
+     2.15
+    ]
+   }
+  ],
+  "loopMs": 2400,
+  "keyframes": [
+   {
+    "t": 0,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 12,
+     "hip": 14,
+     "knee": 8,
+     "shoulder": 8,
+     "elbow": 105
+    }
+   },
+   {
+    "t": 0.45,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 12,
+     "hip": 14,
+     "knee": 8,
+     "shoulder": 8,
+     "elbow": 4
+    }
+   },
+   {
+    "t": 1,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 12,
+     "hip": 14,
+     "knee": 8,
+     "shoulder": 8,
+     "elbow": 105
+    }
+   }
+  ],
+  "constraints": {
+   "flatFeet": true,
+   "anchor": {
+    "joint": "toe_l",
+    "at": [
+     0.15,
+     0
+    ]
+   }
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-rope-triceps-pushdown",
+  "template": "extension",
+  "params": {
+   "pos": "pushdown"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-single-arm-reverse-pushdown",
+  "template": "extension",
+  "params": {
+   "pos": "pushdown_single"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-overhead-cable-triceps-extension",
+  "template": "extension",
+  "params": {
+   "pos": "overhead_cable"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-overhead-dumbbell-triceps-extension",
+  "template": "extension",
+  "params": {
+   "pos": "overhead_db"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-single-arm-overhead-dumbbell-extension",
+  "template": "extension",
+  "params": {
+   "pos": "overhead_single"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-ez-bar-skull-crusher",
+  "template": "extension",
+  "params": {
+   "pos": "skull"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-dumbbell-skull-crusher",
+  "template": "extension",
+  "params": {
+   "pos": "skull_db"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-close-grip-bench-press",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "bench",
+   "grip": "close"
+  },
+  "highlight": [
+   "triceps",
+   "chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-jm-press",
+  "template": "extension",
+  "params": {
+   "pos": "jm",
+   "prop": "barbell"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest"
+  ]
+ },
+ {
+  "id": "anim-triceps-dip",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "dip",
+   "focus": "triceps"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-bench-dip",
+  "template": "horizontal_press",
+  "params": {
+   "pos": "bench_dip"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "chest"
+  ]
+ },
+ {
+  "id": "anim-dumbbell-kickback",
+  "template": "extension",
+  "params": {
+   "pos": "kickback"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-cable-kickback",
+  "template": "extension",
+  "params": {
+   "pos": "kickback_cable"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-triceps-machine",
+  "template": "extension",
+  "params": {
+   "pos": "machine"
+  },
+  "highlight": [
+   "triceps"
+  ],
+  "secondary": []
+ }
+]

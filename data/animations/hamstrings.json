@@ -1,0 +1,112 @@
+[
+ {
+  "id": "anim-lying-leg-curl",
+  "template": "leg_curl",
+  "params": {
+   "pos": "lying"
+  },
+  "highlight": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ]
+ },
+ {
+  "id": "anim-seated-leg-curl",
+  "template": "leg_curl",
+  "params": {
+   "pos": "seated"
+  },
+  "highlight": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ]
+ },
+ {
+  "id": "anim-standing-leg-curl",
+  "template": "leg_curl",
+  "params": {
+   "pos": "standing"
+  },
+  "highlight": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ]
+ },
+ {
+  "id": "anim-nordic-hamstring-curl",
+  "template": "hyperextension",
+  "params": {
+   "style": "nordic"
+  },
+  "highlight": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "calves"
+  ]
+ },
+ {
+  "id": "anim-single-leg-romanian-deadlift",
+  "template": "hinge",
+  "params": {
+   "style": "single_leg"
+  },
+  "highlight": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondary": [
+   "lower_back",
+   "abductors"
+  ]
+ },
+ {
+  "id": "anim-stiff-leg-deadlift",
+  "template": "hinge",
+  "params": {
+   "style": "stiff"
+  },
+  "highlight": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "lower_back"
+  ]
+ },
+ {
+  "id": "anim-stability-ball-leg-curl",
+  "template": "leg_curl",
+  "params": {
+   "pos": "ball"
+  },
+  "highlight": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-glute-ham-raise",
+  "template": "hyperextension",
+  "params": {
+   "style": "ghr"
+  },
+  "highlight": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondary": [
+   "calves"
+  ]
+ }
+]

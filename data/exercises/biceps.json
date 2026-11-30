@@ -1,0 +1,1214 @@
+[
+ {
+  "id": "barbell-curl",
+  "name": {
+   "de": "Langhantelcurl",
+   "en": "Barbell Curl"
+  },
+  "aliases": [
+   "Langhantel Curl",
+   "Bizepscurls",
+   "Barbell Curl",
+   "Bizeps Curl"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Langhantel schulterbreit im Untergriff.",
+    "Oberarme am Körper fixieren, Rumpf fest.",
+    "Gewicht durch Beugen der Ellbogen zur Schulter heben.",
+    "Oben den Bizeps kurz anspannen.",
+    "Langsam ablassen, bis die Arme fast gestreckt sind."
+   ],
+   "en": [
+    "Stand tall with the barbell shoulder-width underhand.",
+    "Pin your upper arms to your sides, brace your core.",
+    "Curl the weight toward your shoulders by bending your elbows.",
+    "Squeeze your biceps briefly at the top.",
+    "Lower slowly until your arms are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schwung aus dem Oberkörper.",
+    "Ellbogen wandern nach vorn.",
+    "Nur halbe Bewegung nach unten."
+   ],
+   "en": [
+    "Swinging with the torso.",
+    "Elbows drifting forward.",
+    "Only lowering halfway."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Lieber leichter und sauber als schwer mit Schwung."
+   ],
+   "en": [
+    "Better lighter and clean than heavy with momentum."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-barbell-curl"
+ },
+ {
+  "id": "ez-bar-curl",
+  "name": {
+   "de": "SZ-Curl",
+   "en": "EZ-Bar Curl"
+  },
+  "aliases": [
+   "SZ Curl",
+   "EZ Curl",
+   "SZ-Stange Curl"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "equipment": [
+   "ez_bar"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, SZ-Stange an den inneren Knicken greifen.",
+    "Oberarme am Körper fixieren, Rumpf fest.",
+    "Gewicht durch Beugen der Ellbogen zur Schulter heben.",
+    "Oben den Bizeps kurz anspannen.",
+    "Langsam ablassen, bis die Arme fast gestreckt sind."
+   ],
+   "en": [
+    "Stand tall and grip the EZ bar on the inner angles.",
+    "Pin your upper arms to your sides, brace your core.",
+    "Curl the weight toward your shoulders by bending your elbows.",
+    "Squeeze your biceps briefly at the top.",
+    "Lower slowly until your arms are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schwung aus dem Oberkörper.",
+    "Ellbogen wandern nach vorn.",
+    "Nur halbe Bewegung nach unten."
+   ],
+   "en": [
+    "Swinging with the torso.",
+    "Elbows drifting forward.",
+    "Only lowering halfway."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die SZ-Stange schont die Handgelenke."
+   ],
+   "en": [
+    "The EZ bar is easier on the wrists."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-ez-bar-curl",
+  "variationOf": "barbell-curl"
+ },
+ {
+  "id": "dumbbell-curl",
+  "name": {
+   "de": "Kurzhantelcurl (supiniert)",
+   "en": "Dumbbell Curl"
+  },
+  "aliases": [
+   "Kurzhantel Curl",
+   "Bizepscurls",
+   "DB Curl"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Kurzhanteln seitlich, beim Heben die Handflächen nach oben drehen.",
+    "Oberarme am Körper fixieren, Rumpf fest.",
+    "Gewicht durch Beugen der Ellbogen zur Schulter heben.",
+    "Oben den Bizeps kurz anspannen.",
+    "Langsam ablassen, bis die Arme fast gestreckt sind."
+   ],
+   "en": [
+    "Stand tall, dumbbells at your sides, turn your palms up as you curl.",
+    "Pin your upper arms to your sides, brace your core.",
+    "Curl the weight toward your shoulders by bending your elbows.",
+    "Squeeze your biceps briefly at the top.",
+    "Lower slowly until your arms are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schwung aus dem Oberkörper.",
+    "Ellbogen wandern nach vorn.",
+    "Nur halbe Bewegung nach unten."
+   ],
+   "en": [
+    "Swinging with the torso.",
+    "Elbows drifting forward.",
+    "Only lowering halfway."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Lieber leichter und sauber als schwer mit Schwung."
+   ],
+   "en": [
+    "Better lighter and clean than heavy with momentum."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-dumbbell-curl",
+  "variationOf": "barbell-curl"
+ },
+ {
+  "id": "hammer-curl",
+  "name": {
+   "de": "Hammercurl",
+   "en": "Hammer Curl"
+  },
+  "aliases": [
+   "Hammercurls",
+   "Hammer Curls"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps",
+   "forearms"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Kurzhanteln im neutralen Griff, Handflächen zueinander.",
+    "Oberarme am Körper fixieren, Rumpf fest.",
+    "Gewicht durch Beugen der Ellbogen zur Schulter heben.",
+    "Oben den Bizeps kurz anspannen.",
+    "Langsam ablassen, bis die Arme fast gestreckt sind."
+   ],
+   "en": [
+    "Stand tall with the dumbbells in a neutral grip, palms facing each other.",
+    "Pin your upper arms to your sides, brace your core.",
+    "Curl the weight toward your shoulders by bending your elbows.",
+    "Squeeze your biceps briefly at the top.",
+    "Lower slowly until your arms are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schwung aus dem Oberkörper.",
+    "Ellbogen wandern nach vorn.",
+    "Nur halbe Bewegung nach unten."
+   ],
+   "en": [
+    "Swinging with the torso.",
+    "Elbows drifting forward.",
+    "Only lowering halfway."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Trainiert besonders den Oberarmmuskel unter dem Bizeps und den Unterarm."
+   ],
+   "en": [
+    "Especially trains the brachialis and forearm."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-hammer-curl",
+  "variationOf": "dumbbell-curl"
+ },
+ {
+  "id": "concentration-curl",
+  "name": {
+   "de": "Konzentrationscurl",
+   "en": "Concentration Curl"
+  },
+  "aliases": [
+   "Konzentrations Curl"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Auf eine Bank setzen, Ellbogen innen am Oberschenkel abstützen.",
+    "Gewicht mit gestreckten Armen halten.",
+    "Gewicht durch Beugen der Ellbogen nach oben führen, der Oberarm bleibt fixiert.",
+    "Oben kurz anspannen.",
+    "Langsam und vollständig ablassen."
+   ],
+   "en": [
+    "Sit on a bench and brace your elbow against the inside of your thigh.",
+    "Hold the weight with straight arms.",
+    "Curl the weight up by bending your elbows while your upper arm stays fixed.",
+    "Squeeze briefly at the top.",
+    "Lower slowly and fully."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arm unten nicht ganz strecken.",
+    "Mit Schwung arbeiten."
+   ],
+   "en": [
+    "Not straightening the arm at the bottom.",
+    "Using momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Volle Streckung unten bringt den größten Reiz."
+   ],
+   "en": [
+    "Full extension at the bottom gives the biggest stimulus."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-concentration-curl",
+  "variationOf": "dumbbell-curl"
+ },
+ {
+  "id": "incline-dumbbell-curl",
+  "name": {
+   "de": "Schrägbank-Curl (Kurzhantel)",
+   "en": "Incline Dumbbell Curl"
+  },
+  "aliases": [
+   "Schrägbank Curl",
+   "Incline Curl"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "dumbbell",
+   "incline_bench"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Auf eine Schrägbank (etwa 45°) legen, Arme hängen senkrecht nach unten.",
+    "Gewicht mit gestreckten Armen halten.",
+    "Gewicht durch Beugen der Ellbogen nach oben führen, der Oberarm bleibt fixiert.",
+    "Oben kurz anspannen.",
+    "Langsam und vollständig ablassen."
+   ],
+   "en": [
+    "Lie back on an incline bench (about 45°), arms hanging straight down.",
+    "Hold the weight with straight arms.",
+    "Curl the weight up by bending your elbows while your upper arm stays fixed.",
+    "Squeeze briefly at the top.",
+    "Lower slowly and fully."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arm unten nicht ganz strecken.",
+    "Mit Schwung arbeiten."
+   ],
+   "en": [
+    "Not straightening the arm at the bottom.",
+    "Using momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Dehnung am Anfang ist der Sinn der Übung."
+   ],
+   "en": [
+    "The stretch at the start is the point of this exercise."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-incline-dumbbell-curl",
+  "variationOf": "dumbbell-curl"
+ },
+ {
+  "id": "ez-bar-preacher-curl",
+  "name": {
+   "de": "Preacher Curl (SZ)",
+   "en": "EZ-Bar Preacher Curl"
+  },
+  "aliases": [
+   "Scott Curl",
+   "Preacher Curl",
+   "Scottcurls"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "equipment": [
+   "ez_bar",
+   "bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "An die Scottbank setzen, Oberarme flach auf das Polster, SZ-Stange im Untergriff.",
+    "Gewicht mit gestreckten Armen halten.",
+    "Gewicht durch Beugen der Ellbogen nach oben führen, der Oberarm bleibt fixiert.",
+    "Oben kurz anspannen.",
+    "Langsam und vollständig ablassen."
+   ],
+   "en": [
+    "Sit at the preacher bench, upper arms flat on the pad, EZ bar underhand.",
+    "Hold the weight with straight arms.",
+    "Curl the weight up by bending your elbows while your upper arm stays fixed.",
+    "Squeeze briefly at the top.",
+    "Lower slowly and fully."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arm unten nicht ganz strecken.",
+    "Mit Schwung arbeiten."
+   ],
+   "en": [
+    "Not straightening the arm at the bottom.",
+    "Using momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Volle Streckung unten bringt den größten Reiz."
+   ],
+   "en": [
+    "Full extension at the bottom gives the biggest stimulus."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-ez-bar-preacher-curl",
+  "variationOf": "barbell-curl"
+ },
+ {
+  "id": "machine-preacher-curl",
+  "name": {
+   "de": "Preacher Curl (Maschine)",
+   "en": "Machine Preacher Curl"
+  },
+  "aliases": [
+   "Bizepsmaschine",
+   "Scott Curl Maschine"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Sitz so einstellen, dass die Ellbogen auf Höhe der Drehachse liegen.",
+    "Gewicht mit gestreckten Armen halten.",
+    "Gewicht durch Beugen der Ellbogen nach oben führen, der Oberarm bleibt fixiert.",
+    "Oben kurz anspannen.",
+    "Langsam und vollständig ablassen."
+   ],
+   "en": [
+    "Adjust the seat so your elbows line up with the pivot.",
+    "Hold the weight with straight arms.",
+    "Curl the weight up by bending your elbows while your upper arm stays fixed.",
+    "Squeeze briefly at the top.",
+    "Lower slowly and fully."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arm unten nicht ganz strecken.",
+    "Mit Schwung arbeiten."
+   ],
+   "en": [
+    "Not straightening the arm at the bottom.",
+    "Using momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Volle Streckung unten bringt den größten Reiz."
+   ],
+   "en": [
+    "Full extension at the bottom gives the biggest stimulus."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-machine-preacher-curl",
+  "variationOf": "ez-bar-preacher-curl"
+ },
+ {
+  "id": "cable-bar-curl",
+  "name": {
+   "de": "Kabelcurl (Stange)",
+   "en": "Cable Bar Curl"
+  },
+  "aliases": [
+   "Kabel Curl",
+   "Cable Curl"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Vor dem unteren Kabel stehen, Stange schulterbreit im Untergriff.",
+    "Oberarme am Körper fixieren, Rumpf fest.",
+    "Gewicht durch Beugen der Ellbogen zur Schulter heben.",
+    "Oben den Bizeps kurz anspannen.",
+    "Langsam ablassen, bis die Arme fast gestreckt sind."
+   ],
+   "en": [
+    "Stand facing the low cable with a shoulder-width underhand grip on the bar.",
+    "Pin your upper arms to your sides, brace your core.",
+    "Curl the weight toward your shoulders by bending your elbows.",
+    "Squeeze your biceps briefly at the top.",
+    "Lower slowly until your arms are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schwung aus dem Oberkörper.",
+    "Ellbogen wandern nach vorn.",
+    "Nur halbe Bewegung nach unten."
+   ],
+   "en": [
+    "Swinging with the torso.",
+    "Elbows drifting forward.",
+    "Only lowering halfway."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Das Kabel hält die Spannung auch oben."
+   ],
+   "en": [
+    "The cable keeps tension even at the top."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-cable-bar-curl",
+  "variationOf": "barbell-curl"
+ },
+ {
+  "id": "single-arm-cable-curl",
+  "name": {
+   "de": "Kabelcurl einarmig",
+   "en": "Single-Arm Cable Curl"
+  },
+  "aliases": [
+   "Einarmiger Kabelcurl"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Vor dem unteren Kabel stehen und den Einzelgriff mit einer Hand fassen.",
+    "Oberarme am Körper fixieren, Rumpf fest.",
+    "Gewicht durch Beugen der Ellbogen zur Schulter heben.",
+    "Oben den Bizeps kurz anspannen.",
+    "Langsam ablassen, bis die Arme fast gestreckt sind."
+   ],
+   "en": [
+    "Stand facing the low cable and grab the single handle with one hand.",
+    "Pin your upper arms to your sides, brace your core.",
+    "Curl the weight toward your shoulders by bending your elbows.",
+    "Squeeze your biceps briefly at the top.",
+    "Lower slowly until your arms are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schwung aus dem Oberkörper.",
+    "Ellbogen wandern nach vorn.",
+    "Nur halbe Bewegung nach unten."
+   ],
+   "en": [
+    "Swinging with the torso.",
+    "Elbows drifting forward.",
+    "Only lowering halfway."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Lieber leichter und sauber als schwer mit Schwung."
+   ],
+   "en": [
+    "Better lighter and clean than heavy with momentum."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-single-arm-cable-curl",
+  "variationOf": "cable-bar-curl"
+ },
+ {
+  "id": "bayesian-cable-curl",
+  "name": {
+   "de": "Bayesian Cable Curl",
+   "en": "Bayesian Cable Curl"
+  },
+  "aliases": [
+   "Bayesian Curl"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 2,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Mit dem Rücken zum unteren Kabel stehen, Schrittstellung, Arm hängt leicht hinter dem Körper.",
+    "Gewicht mit gestreckten Armen halten.",
+    "Gewicht durch Beugen der Ellbogen nach oben führen, der Oberarm bleibt fixiert.",
+    "Oben kurz anspannen.",
+    "Langsam und vollständig ablassen."
+   ],
+   "en": [
+    "Stand with your back to the low cable in a split stance, arm hanging slightly behind your body.",
+    "Hold the weight with straight arms.",
+    "Curl the weight up by bending your elbows while your upper arm stays fixed.",
+    "Squeeze briefly at the top.",
+    "Lower slowly and fully."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arm unten nicht ganz strecken.",
+    "Mit Schwung arbeiten."
+   ],
+   "en": [
+    "Not straightening the arm at the bottom.",
+    "Using momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Der Arm hinter dem Körper dehnt den Bizeps in der Startposition."
+   ],
+   "en": [
+    "The arm behind your body stretches the biceps at the start."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-bayesian-cable-curl",
+  "variationOf": "single-arm-cable-curl"
+ },
+ {
+  "id": "spider-curl",
+  "name": {
+   "de": "Spider Curl",
+   "en": "Spider Curl"
+  },
+  "aliases": [
+   "Spider Curls"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "dumbbell",
+   "incline_bench"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Bäuchlings auf eine Schrägbank legen, Arme hängen senkrecht nach unten.",
+    "Gewicht mit gestreckten Armen halten.",
+    "Gewicht durch Beugen der Ellbogen nach oben führen, der Oberarm bleibt fixiert.",
+    "Oben kurz anspannen.",
+    "Langsam und vollständig ablassen."
+   ],
+   "en": [
+    "Lie face down on an incline bench, arms hanging straight down.",
+    "Hold the weight with straight arms.",
+    "Curl the weight up by bending your elbows while your upper arm stays fixed.",
+    "Squeeze briefly at the top.",
+    "Lower slowly and fully."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arm unten nicht ganz strecken.",
+    "Mit Schwung arbeiten."
+   ],
+   "en": [
+    "Not straightening the arm at the bottom.",
+    "Using momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Oben kurz halten, dort ist die Spannung am größten."
+   ],
+   "en": [
+    "Pause at the top, that is where tension peaks."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-spider-curl",
+  "variationOf": "dumbbell-curl"
+ },
+ {
+  "id": "zottman-curl",
+  "name": {
+   "de": "Zottman Curl",
+   "en": "Zottman Curl"
+  },
+  "aliases": [
+   "Zottman Curls"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps",
+   "forearms"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Kurzhanteln im Untergriff.",
+    "Hanteln wie beim normalen Curl nach oben bringen.",
+    "Oben die Handflächen nach unten drehen (Obergriff).",
+    "Im Obergriff langsam ablassen.",
+    "Unten zurück in den Untergriff drehen."
+   ],
+   "en": [
+    "Stand tall with the dumbbells in an underhand grip.",
+    "Curl them up like a normal curl.",
+    "At the top, rotate your palms to face down.",
+    "Lower slowly with the overhand grip.",
+    "Rotate back to underhand at the bottom."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schnelles Absenken.",
+    "Schwung aus dem Oberkörper."
+   ],
+   "en": [
+    "Lowering too fast.",
+    "Swinging the torso."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Trainiert Bizeps und Unterarme in einer Übung."
+   ],
+   "en": [
+    "Trains biceps and forearms in one exercise."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-zottman-curl",
+  "variationOf": "dumbbell-curl"
+ },
+ {
+  "id": "reverse-ez-bar-curl",
+  "name": {
+   "de": "Reverse Curl (SZ)",
+   "en": "Reverse EZ-Bar Curl"
+  },
+  "aliases": [
+   "Reverse Curl",
+   "Obergriff Curl"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "forearms",
+   "biceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "ez_bar"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, SZ-Stange im Obergriff.",
+    "Oberarme am Körper fixieren, Rumpf fest.",
+    "Gewicht durch Beugen der Ellbogen zur Schulter heben.",
+    "Oben den Bizeps kurz anspannen.",
+    "Langsam ablassen, bis die Arme fast gestreckt sind."
+   ],
+   "en": [
+    "Stand tall holding the EZ bar overhand.",
+    "Pin your upper arms to your sides, brace your core.",
+    "Curl the weight toward your shoulders by bending your elbows.",
+    "Squeeze your biceps briefly at the top.",
+    "Lower slowly until your arms are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schwung aus dem Oberkörper.",
+    "Ellbogen wandern nach vorn.",
+    "Nur halbe Bewegung nach unten."
+   ],
+   "en": [
+    "Swinging with the torso.",
+    "Elbows drifting forward.",
+    "Only lowering halfway."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Trainiert vor allem die Unterarmstrecker und den Oberarmspeichenmuskel."
+   ],
+   "en": [
+    "Mainly trains the forearm extensors and brachioradialis."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-reverse-ez-bar-curl",
+  "variationOf": "ez-bar-curl"
+ },
+ {
+  "id": "drag-curl",
+  "name": {
+   "de": "Drag Curl",
+   "en": "Drag Curl"
+  },
+  "aliases": [
+   "Drag Curls"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Langhantel schulterbreit im Untergriff. Beim Heben die Stange am Körper hochziehen, Ellbogen wandern nach hinten.",
+    "Oberarme am Körper fixieren, Rumpf fest.",
+    "Gewicht durch Beugen der Ellbogen zur Schulter heben.",
+    "Oben den Bizeps kurz anspannen.",
+    "Langsam ablassen, bis die Arme fast gestreckt sind."
+   ],
+   "en": [
+    "Hold the barbell shoulder-width underhand. Drag it up along your body as your elbows move back.",
+    "Pin your upper arms to your sides, brace your core.",
+    "Curl the weight toward your shoulders by bending your elbows.",
+    "Squeeze your biceps briefly at the top.",
+    "Lower slowly until your arms are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schwung aus dem Oberkörper.",
+    "Ellbogen wandern nach vorn.",
+    "Nur halbe Bewegung nach unten."
+   ],
+   "en": [
+    "Swinging with the torso.",
+    "Elbows drifting forward.",
+    "Only lowering halfway."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Stange berührt fast den Bauch auf dem ganzen Weg."
+   ],
+   "en": [
+    "The bar almost touches your torso the whole way."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-drag-curl",
+  "variationOf": "barbell-curl"
+ },
+ {
+  "id": "21s-curl",
+  "name": {
+   "de": "21er-Curls",
+   "en": "21s Curl"
+  },
+  "aliases": [
+   "21er",
+   "21s",
+   "Einundzwanziger"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   21,
+   21
+  ],
+  "instructions": {
+   "de": [
+    "Langhantel oder SZ-Stange schulterbreit im Untergriff halten.",
+    "7 Wiederholungen von unten bis zur Mitte (Unterarme waagerecht).",
+    "7 Wiederholungen von der Mitte bis ganz oben.",
+    "7 Wiederholungen über den vollen Bewegungsweg.",
+    "Ohne Pause zwischen den Teilen arbeiten."
+   ],
+   "en": [
+    "Hold a barbell or EZ bar shoulder-width underhand.",
+    "Do 7 reps from the bottom to halfway (forearms horizontal).",
+    "Do 7 reps from halfway to the top.",
+    "Do 7 reps over the full range.",
+    "No rest between the parts."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schweres Gewicht.",
+    "Schwung in den letzten Wiederholungen."
+   ],
+   "en": [
+    "Too much weight.",
+    "Swinging in the last reps."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Etwa 30 % weniger Gewicht als beim normalen Curl wählen."
+   ],
+   "en": [
+    "Use about 30% less weight than for a normal curl."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-21s-curl",
+  "variationOf": "barbell-curl"
+ },
+ {
+  "id": "close-grip-chin-up",
+  "name": {
+   "de": "Chin-up eng (Bizepsfokus)",
+   "en": "Close-Grip Chin-up"
+  },
+  "aliases": [
+   "Enge Chin-ups",
+   "Bizeps Klimmzug"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "biceps",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "upper_back"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   5,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "An die Stange hängen, Untergriff, Hände etwa eine Handbreit auseinander.",
+    "Schultern aktiv nach unten ziehen, Rumpf anspannen.",
+    "Brust zur Stange ziehen, Ellbogen Richtung Hüfte führen.",
+    "Oben das Kinn über die Stange bringen.",
+    "Kontrolliert ablassen, bis die Arme fast gestreckt sind."
+   ],
+   "en": [
+    "Hang from the bar, underhand grip, hands about a hand-width apart.",
+    "Pull your shoulders down actively and brace your core.",
+    "Pull your chest toward the bar, driving your elbows toward your hips.",
+    "Get your chin over the bar at the top.",
+    "Lower under control until your arms are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schwung aus den Beinen.",
+    "Nur halbe Wiederholungen.",
+    "Schultern bleiben oben bei den Ohren."
+   ],
+   "en": [
+    "Kipping with the legs.",
+    "Only doing half reps.",
+    "Shoulders stuck up by the ears."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Oben kurz halten und den Bizeps fest anspannen."
+   ],
+   "en": [
+    "Pause at the top and squeeze your biceps hard."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-close-grip-chin-up",
+  "variationOf": "chin-up"
+ }
+]

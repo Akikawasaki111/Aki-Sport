@@ -1,0 +1,2455 @@
+[
+ {
+  "id": "pull-up",
+  "name": {
+   "de": "Klimmzug (Obergriff)",
+   "en": "Pull-up"
+  },
+  "aliases": [
+   "Klimmzüge",
+   "Klimmzug",
+   "Pullup",
+   "Pull Up"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper_back",
+   "rear_delts"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   5,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "An die Stange hängen, Obergriff etwas breiter als schulterbreit.",
+    "Schultern aktiv nach unten ziehen, Rumpf anspannen.",
+    "Brust zur Stange ziehen, Ellbogen Richtung Hüfte führen.",
+    "Oben das Kinn über die Stange bringen.",
+    "Kontrolliert ablassen, bis die Arme fast gestreckt sind."
+   ],
+   "en": [
+    "Hang from the bar, overhand grip slightly wider than shoulder width.",
+    "Pull your shoulders down actively and brace your core.",
+    "Pull your chest toward the bar, driving your elbows toward your hips.",
+    "Get your chin over the bar at the top.",
+    "Lower under control until your arms are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schwung aus den Beinen.",
+    "Nur halbe Wiederholungen.",
+    "Schultern bleiben oben bei den Ohren."
+   ],
+   "en": [
+    "Kipping with the legs.",
+    "Only doing half reps.",
+    "Shoulders stuck up by the ears."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Zu schwer? Mit Band oder an der Klimmzugmaschine beginnen."
+   ],
+   "en": [
+    "Too hard? Start with a band or on the assisted machine."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-pull-up"
+ },
+ {
+  "id": "chin-up",
+  "name": {
+   "de": "Klimmzug (Untergriff / Chin-up)",
+   "en": "Chin-up"
+  },
+  "aliases": [
+   "Chin-up",
+   "Chinups",
+   "Untergriff Klimmzug"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "upper_back"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   5,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "An die Stange hängen, Untergriff etwa schulterbreit, Handflächen zu dir.",
+    "Schultern aktiv nach unten ziehen, Rumpf anspannen.",
+    "Brust zur Stange ziehen, Ellbogen Richtung Hüfte führen.",
+    "Oben das Kinn über die Stange bringen.",
+    "Kontrolliert ablassen, bis die Arme fast gestreckt sind."
+   ],
+   "en": [
+    "Hang from the bar, underhand grip about shoulder width, palms facing you.",
+    "Pull your shoulders down actively and brace your core.",
+    "Pull your chest toward the bar, driving your elbows toward your hips.",
+    "Get your chin over the bar at the top.",
+    "Lower under control until your arms are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schwung aus den Beinen.",
+    "Nur halbe Wiederholungen.",
+    "Schultern bleiben oben bei den Ohren."
+   ],
+   "en": [
+    "Kipping with the legs.",
+    "Only doing half reps.",
+    "Shoulders stuck up by the ears."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Zu schwer? Mit Band oder an der Klimmzugmaschine beginnen."
+   ],
+   "en": [
+    "Too hard? Start with a band or on the assisted machine."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-chin-up",
+  "variationOf": "pull-up"
+ },
+ {
+  "id": "neutral-grip-pull-up",
+  "name": {
+   "de": "Klimmzug (neutraler Griff)",
+   "en": "Neutral-Grip Pull-up"
+  },
+  "aliases": [
+   "Hammergriff Klimmzug",
+   "Parallelgriff Klimmzug"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper_back",
+   "forearms"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   5,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "An die Stange hängen, parallele Griffe, Handflächen zueinander.",
+    "Schultern aktiv nach unten ziehen, Rumpf anspannen.",
+    "Brust zur Stange ziehen, Ellbogen Richtung Hüfte führen.",
+    "Oben das Kinn über die Stange bringen.",
+    "Kontrolliert ablassen, bis die Arme fast gestreckt sind."
+   ],
+   "en": [
+    "Hang from the bar, parallel handles, palms facing each other.",
+    "Pull your shoulders down actively and brace your core.",
+    "Pull your chest toward the bar, driving your elbows toward your hips.",
+    "Get your chin over the bar at the top.",
+    "Lower under control until your arms are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schwung aus den Beinen.",
+    "Nur halbe Wiederholungen.",
+    "Schultern bleiben oben bei den Ohren."
+   ],
+   "en": [
+    "Kipping with the legs.",
+    "Only doing half reps.",
+    "Shoulders stuck up by the ears."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Zu schwer? Mit Band oder an der Klimmzugmaschine beginnen."
+   ],
+   "en": [
+    "Too hard? Start with a band or on the assisted machine."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-neutral-grip-pull-up",
+  "variationOf": "pull-up"
+ },
+ {
+  "id": "assisted-pull-up",
+  "name": {
+   "de": "Klimmzug assistiert (Band/Maschine)",
+   "en": "Assisted Pull-up"
+  },
+  "aliases": [
+   "Unterstützte Klimmzüge",
+   "Klimmzugmaschine",
+   "Band Pull-up"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper_back"
+  ],
+  "equipment": [
+   "resistance_band",
+   "pullup_bar"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   6,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "An die Stange hängen, Fuß oder Knie im Band oder auf dem Polster der Maschine, Obergriff schulterbreit.",
+    "Schultern aktiv nach unten ziehen, Rumpf anspannen.",
+    "Brust zur Stange ziehen, Ellbogen Richtung Hüfte führen.",
+    "Oben das Kinn über die Stange bringen.",
+    "Kontrolliert ablassen, bis die Arme fast gestreckt sind."
+   ],
+   "en": [
+    "Hang from the bar, foot or knee in the band or on the machine pad, overhand grip at shoulder width.",
+    "Pull your shoulders down actively and brace your core.",
+    "Pull your chest toward the bar, driving your elbows toward your hips.",
+    "Get your chin over the bar at the top.",
+    "Lower under control until your arms are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schwung aus den Beinen.",
+    "Nur halbe Wiederholungen.",
+    "Schultern bleiben oben bei den Ohren."
+   ],
+   "en": [
+    "Kipping with the legs.",
+    "Only doing half reps.",
+    "Shoulders stuck up by the ears."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Unterstützung von Woche zu Woche verringern."
+   ],
+   "en": [
+    "Reduce the assistance week by week."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-assisted-pull-up",
+  "variationOf": "pull-up"
+ },
+ {
+  "id": "lat-pulldown",
+  "name": {
+   "de": "Latzug (breit)",
+   "en": "Lat Pulldown"
+  },
+  "aliases": [
+   "Latzug",
+   "Lat Pulldown",
+   "Latziehen"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper_back",
+   "rear_delts"
+  ],
+  "equipment": [
+   "cable",
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Oberschenkel unter das Polster klemmen, Stange breit im Obergriff fassen.",
+    "Leicht zurücklehnen, Brust raus.",
+    "Griff zur oberen Brust ziehen, Ellbogen nach unten und hinten.",
+    "Kurz halten und die Schulterblätter zusammendrücken.",
+    "Langsam nach oben zurück, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Lock your thighs under the pad, take a wide overhand grip on the bar.",
+    "Lean back slightly, chest up.",
+    "Pull the handle to your upper chest, elbows down and back.",
+    "Hold briefly and squeeze your shoulder blades.",
+    "Return slowly until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Stark nach hinten fallen und mit Schwung ziehen.",
+    "Griff hinter den Nacken ziehen.",
+    "Schultern ziehen hoch."
+   ],
+   "en": [
+    "Leaning way back and using momentum.",
+    "Pulling behind the neck.",
+    "Shrugging the shoulders."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Denke daran, die Ellbogen in die Hosentaschen zu ziehen."
+   ],
+   "en": [
+    "Think of driving your elbows into your back pockets."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-lat-pulldown"
+ },
+ {
+  "id": "close-grip-lat-pulldown",
+  "name": {
+   "de": "Latzug eng (V-Griff)",
+   "en": "Close-Grip Lat Pulldown"
+  },
+  "aliases": [
+   "Enger Latzug",
+   "V-Griff Latzug"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper_back"
+  ],
+  "equipment": [
+   "cable",
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Oberschenkel unter das Polster klemmen, V-Griff mit beiden Händen fassen, Handflächen zueinander.",
+    "Leicht zurücklehnen, Brust raus.",
+    "Griff zur oberen Brust ziehen, Ellbogen nach unten und hinten.",
+    "Kurz halten und die Schulterblätter zusammendrücken.",
+    "Langsam nach oben zurück, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Lock your thighs under the pad, grab the V-handle with both hands, palms facing each other.",
+    "Lean back slightly, chest up.",
+    "Pull the handle to your upper chest, elbows down and back.",
+    "Hold briefly and squeeze your shoulder blades.",
+    "Return slowly until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Stark nach hinten fallen und mit Schwung ziehen.",
+    "Griff hinter den Nacken ziehen.",
+    "Schultern ziehen hoch."
+   ],
+   "en": [
+    "Leaning way back and using momentum.",
+    "Pulling behind the neck.",
+    "Shrugging the shoulders."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Denke daran, die Ellbogen in die Hosentaschen zu ziehen."
+   ],
+   "en": [
+    "Think of driving your elbows into your back pockets."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-close-grip-lat-pulldown",
+  "variationOf": "lat-pulldown"
+ },
+ {
+  "id": "underhand-lat-pulldown",
+  "name": {
+   "de": "Latzug Untergriff",
+   "en": "Underhand Lat Pulldown"
+  },
+  "aliases": [
+   "Reverse Grip Pulldown",
+   "Latzug Untergriff"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "upper_back"
+  ],
+  "equipment": [
+   "cable",
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Oberschenkel unter das Polster klemmen, Stange schulterbreit im Untergriff fassen.",
+    "Leicht zurücklehnen, Brust raus.",
+    "Griff zur oberen Brust ziehen, Ellbogen nach unten und hinten.",
+    "Kurz halten und die Schulterblätter zusammendrücken.",
+    "Langsam nach oben zurück, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Lock your thighs under the pad, take a shoulder-width underhand grip on the bar.",
+    "Lean back slightly, chest up.",
+    "Pull the handle to your upper chest, elbows down and back.",
+    "Hold briefly and squeeze your shoulder blades.",
+    "Return slowly until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Stark nach hinten fallen und mit Schwung ziehen.",
+    "Griff hinter den Nacken ziehen.",
+    "Schultern ziehen hoch."
+   ],
+   "en": [
+    "Leaning way back and using momentum.",
+    "Pulling behind the neck.",
+    "Shrugging the shoulders."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Denke daran, die Ellbogen in die Hosentaschen zu ziehen."
+   ],
+   "en": [
+    "Think of driving your elbows into your back pockets."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-underhand-lat-pulldown",
+  "variationOf": "lat-pulldown"
+ },
+ {
+  "id": "single-arm-lat-pulldown",
+  "name": {
+   "de": "Latzug einarmig",
+   "en": "Single-Arm Lat Pulldown"
+  },
+  "aliases": [
+   "Einarmiger Latzug"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps"
+  ],
+  "equipment": [
+   "cable",
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Oberschenkel unter das Polster klemmen, Einzelgriff mit einer Hand fassen.",
+    "Leicht zurücklehnen, Brust raus.",
+    "Griff zur oberen Brust ziehen, Ellbogen nach unten und hinten.",
+    "Kurz halten und die Schulterblätter zusammendrücken.",
+    "Langsam nach oben zurück, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Lock your thighs under the pad, grab a single handle with one hand.",
+    "Lean back slightly, chest up.",
+    "Pull the handle to your upper chest, elbows down and back.",
+    "Hold briefly and squeeze your shoulder blades.",
+    "Return slowly until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Stark nach hinten fallen und mit Schwung ziehen.",
+    "Griff hinter den Nacken ziehen.",
+    "Schultern ziehen hoch."
+   ],
+   "en": [
+    "Leaning way back and using momentum.",
+    "Pulling behind the neck.",
+    "Shrugging the shoulders."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Denke daran, die Ellbogen in die Hosentaschen zu ziehen."
+   ],
+   "en": [
+    "Think of driving your elbows into your back pockets."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-single-arm-lat-pulldown",
+  "variationOf": "lat-pulldown"
+ },
+ {
+  "id": "barbell-bent-over-row",
+  "name": {
+   "de": "Langhantelrudern vorgebeugt",
+   "en": "Barbell Bent-Over Row"
+  },
+  "aliases": [
+   "Langhantelrudern",
+   "Rudern vorgebeugt",
+   "Barbell Row",
+   "Bent Over Row"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats",
+   "upper_back"
+  ],
+  "secondaryMuscles": [
+   "rear_delts",
+   "biceps",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   6,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Hüftbreit stehen, Langhantel schulterbreit im Obergriff greifen.",
+    "Knie leicht beugen, Oberkörper mit geradem Rücken auf etwa 45° vorneigen.",
+    "Gewicht zum unteren Bauch ziehen, Ellbogen nah am Körper.",
+    "Oben die Schulterblätter zusammendrücken.",
+    "Kontrolliert ablassen, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Stand hip-width apart, grip the barbell shoulder-width overhand.",
+    "Bend your knees slightly and hinge forward with a flat back to about 45°.",
+    "Pull the weight to your lower stomach, elbows close to your body.",
+    "Squeeze your shoulder blades together at the top.",
+    "Lower under control until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Runder Rücken.",
+    "Oberkörper richtet sich beim Ziehen auf.",
+    "Ziehen nur mit den Armen."
+   ],
+   "en": [
+    "Rounded back.",
+    "Standing up while pulling.",
+    "Pulling with the arms only."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Oberkörperwinkel über alle Wiederholungen gleich halten."
+   ],
+   "en": [
+    "Keep the same torso angle for every rep."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-barbell-bent-over-row"
+ },
+ {
+  "id": "pendlay-row",
+  "name": {
+   "de": "Pendlay Row",
+   "en": "Pendlay Row"
+  },
+  "aliases": [
+   "Pendlay Rudern"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "upper_back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear_delts",
+   "biceps",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   5,
+   8
+  ],
+  "instructions": {
+   "de": [
+    "Hüftbreit stehen, Langhantel liegt vor den Füßen, Obergriff etwas breiter als schulterbreit.",
+    "Knie leicht beugen, Oberkörper mit geradem Rücken auf etwa waagerecht, jede Wiederholung startet vom Boden vorneigen.",
+    "Gewicht zum unteren Bauch ziehen, Ellbogen nah am Körper.",
+    "Oben die Schulterblätter zusammendrücken.",
+    "Kontrolliert ablassen, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Stand hip-width apart, the bar rests in front of your feet, overhand grip slightly wider than shoulder width.",
+    "Bend your knees slightly and hinge forward with a flat back to about horizontal, every rep starts from the floor.",
+    "Pull the weight to your lower stomach, elbows close to your body.",
+    "Squeeze your shoulder blades together at the top.",
+    "Lower under control until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Runder Rücken.",
+    "Oberkörper richtet sich beim Ziehen auf.",
+    "Ziehen nur mit den Armen."
+   ],
+   "en": [
+    "Rounded back.",
+    "Standing up while pulling.",
+    "Pulling with the arms only."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Oberkörperwinkel über alle Wiederholungen gleich halten."
+   ],
+   "en": [
+    "Keep the same torso angle for every rep."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-pendlay-row",
+  "variationOf": "barbell-bent-over-row"
+ },
+ {
+  "id": "one-arm-dumbbell-row",
+  "name": {
+   "de": "Kurzhantelrudern einarmig",
+   "en": "One-Arm Dumbbell Row"
+  },
+  "aliases": [
+   "Kurzhantelrudern",
+   "Einarmiges Rudern",
+   "DB Row"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "upper_back",
+   "rear_delts",
+   "biceps"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Ein Knie und dieselbe Hand auf die Bank stützen, Rücken gerade.",
+    "Kurzhantel mit der freien Hand greifen, Arm hängt gestreckt.",
+    "Hantel zur Hüfte ziehen, Ellbogen nah am Körper.",
+    "Oben kurz halten.",
+    "Langsam ablassen und die Schulter etwas nach unten dehnen lassen."
+   ],
+   "en": [
+    "Place one knee and the same hand on the bench, back flat.",
+    "Grab the dumbbell with the free hand, arm hanging straight.",
+    "Pull the dumbbell to your hip, elbow close to your body.",
+    "Hold briefly at the top.",
+    "Lower slowly and let your shoulder stretch down a little."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oberkörper dreht sich mit auf.",
+    "Ellbogen geht weit nach außen."
+   ],
+   "en": [
+    "Twisting the torso open.",
+    "Elbow flaring far out."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ziehe die Hantel in einem leichten Bogen Richtung Hosentasche."
+   ],
+   "en": [
+    "Pull the dumbbell in a slight arc toward your pocket."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-one-arm-dumbbell-row"
+ },
+ {
+  "id": "chest-supported-dumbbell-row",
+  "name": {
+   "de": "Kurzhantelrudern beidarmig (Brust auf Schrägbank)",
+   "en": "Chest-Supported Dumbbell Row"
+  },
+  "aliases": [
+   "Brustgestütztes Rudern",
+   "Incline Row"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "upper_back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear_delts",
+   "biceps"
+  ],
+  "equipment": [
+   "dumbbell",
+   "incline_bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Hüftbreit stehen, mit der Brust auf die Schrägbank legen und je eine Kurzhantel greifen.",
+    "Knie leicht beugen, Oberkörper mit geradem Rücken auf etwa 45° (die Bank stützt dich) vorneigen.",
+    "Gewicht zum unteren Bauch ziehen, Ellbogen nah am Körper.",
+    "Oben die Schulterblätter zusammendrücken.",
+    "Kontrolliert ablassen, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Stand hip-width apart, lie chest-down on an incline bench holding a dumbbell in each hand.",
+    "Bend your knees slightly and hinge forward with a flat back to about 45° (the bench supports you).",
+    "Pull the weight to your lower stomach, elbows close to your body.",
+    "Squeeze your shoulder blades together at the top.",
+    "Lower under control until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Runder Rücken.",
+    "Oberkörper richtet sich beim Ziehen auf.",
+    "Ziehen nur mit den Armen."
+   ],
+   "en": [
+    "Rounded back.",
+    "Standing up while pulling.",
+    "Pulling with the arms only."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Oberkörperwinkel über alle Wiederholungen gleich halten."
+   ],
+   "en": [
+    "Keep the same torso angle for every rep."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-chest-supported-dumbbell-row",
+  "variationOf": "barbell-bent-over-row"
+ },
+ {
+  "id": "t-bar-row",
+  "name": {
+   "de": "T-Bar-Rudern",
+   "en": "T-Bar Row"
+  },
+  "aliases": [
+   "T-Bar Rudern",
+   "Landmine Row"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "upper_back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear_delts",
+   "biceps",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell",
+   "landmine"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   6,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Hüftbreit stehen, über die Stange stellen und den V-Griff unter den Scheiben greifen.",
+    "Knie leicht beugen, Oberkörper mit geradem Rücken auf etwa 45° vorneigen.",
+    "Gewicht zum unteren Bauch ziehen, Ellbogen nah am Körper.",
+    "Oben die Schulterblätter zusammendrücken.",
+    "Kontrolliert ablassen, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Stand hip-width apart, straddle the bar and grab the V-handle under the plates.",
+    "Bend your knees slightly and hinge forward with a flat back to about 45°.",
+    "Pull the weight to your lower stomach, elbows close to your body.",
+    "Squeeze your shoulder blades together at the top.",
+    "Lower under control until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Runder Rücken.",
+    "Oberkörper richtet sich beim Ziehen auf.",
+    "Ziehen nur mit den Armen."
+   ],
+   "en": [
+    "Rounded back.",
+    "Standing up while pulling.",
+    "Pulling with the arms only."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Oberkörperwinkel über alle Wiederholungen gleich halten."
+   ],
+   "en": [
+    "Keep the same torso angle for every rep."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-t-bar-row",
+  "variationOf": "barbell-bent-over-row"
+ },
+ {
+  "id": "seated-cable-row",
+  "name": {
+   "de": "Kabelrudern sitzend (eng)",
+   "en": "Seated Cable Row"
+  },
+  "aliases": [
+   "Kabelrudern",
+   "Seated Row",
+   "Rudern am Kabel"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats",
+   "upper_back"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "rear_delts"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht hinsetzen, Füße an die Platte, Knie leicht gebeugt.",
+    "V-Griff mit beiden Händen fassen.",
+    "Griff zum Bauch ziehen, Brust raus, Schulterblätter zusammen.",
+    "Kurz halten.",
+    "Arme kontrolliert nach vorn strecken und die Schultern leicht mitgehen lassen."
+   ],
+   "en": [
+    "Sit upright, feet on the platform, knees slightly bent.",
+    "Grab the V-handle with both hands.",
+    "Pull the handle to your stomach, chest up, shoulder blades together.",
+    "Hold briefly.",
+    "Extend your arms forward under control and let your shoulders follow a little."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit dem ganzen Oberkörper nach hinten schwingen.",
+    "Runder Rücken in der Dehnung."
+   ],
+   "en": [
+    "Swinging the whole torso back.",
+    "Rounding the back in the stretch."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Der Oberkörper bewegt sich nur wenig, die Arbeit machen die Arme und der Rücken."
+   ],
+   "en": [
+    "Your torso moves only a little, your back and arms do the work."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-seated-cable-row"
+ },
+ {
+  "id": "wide-grip-seated-cable-row",
+  "name": {
+   "de": "Kabelrudern sitzend (breit)",
+   "en": "Wide-Grip Seated Cable Row"
+  },
+  "aliases": [
+   "Breites Kabelrudern"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "upper_back",
+   "rear_delts"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "biceps"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht hinsetzen, Füße an die Platte, Knie leicht gebeugt.",
+    "Breite Stange im Obergriff fassen, Ellbogen beim Ziehen weiter außen.",
+    "Griff zum Bauch ziehen, Brust raus, Schulterblätter zusammen.",
+    "Kurz halten.",
+    "Arme kontrolliert nach vorn strecken und die Schultern leicht mitgehen lassen."
+   ],
+   "en": [
+    "Sit upright, feet on the platform, knees slightly bent.",
+    "Take a wide overhand grip on the bar and keep your elbows wider as you pull.",
+    "Pull the handle to your stomach, chest up, shoulder blades together.",
+    "Hold briefly.",
+    "Extend your arms forward under control and let your shoulders follow a little."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit dem ganzen Oberkörper nach hinten schwingen.",
+    "Runder Rücken in der Dehnung."
+   ],
+   "en": [
+    "Swinging the whole torso back.",
+    "Rounding the back in the stretch."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Der Oberkörper bewegt sich nur wenig, die Arbeit machen die Arme und der Rücken."
+   ],
+   "en": [
+    "Your torso moves only a little, your back and arms do the work."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-wide-grip-seated-cable-row",
+  "variationOf": "seated-cable-row"
+ },
+ {
+  "id": "chest-supported-machine-row",
+  "name": {
+   "de": "Rudermaschine (brustgestützt)",
+   "en": "Chest-Supported Machine Row"
+  },
+  "aliases": [
+   "Rudermaschine",
+   "Machine Row"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "upper_back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear_delts",
+   "biceps"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht hinsetzen, Füße an die Platte, Knie leicht gebeugt.",
+    "Brust an das Polster legen und die Griffe fassen.",
+    "Griff zum Bauch ziehen, Brust raus, Schulterblätter zusammen.",
+    "Kurz halten.",
+    "Arme kontrolliert nach vorn strecken und die Schultern leicht mitgehen lassen."
+   ],
+   "en": [
+    "Sit upright, feet on the platform, knees slightly bent.",
+    "Rest your chest on the pad and grab the handles.",
+    "Pull the handle to your stomach, chest up, shoulder blades together.",
+    "Hold briefly.",
+    "Extend your arms forward under control and let your shoulders follow a little."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit dem ganzen Oberkörper nach hinten schwingen.",
+    "Runder Rücken in der Dehnung."
+   ],
+   "en": [
+    "Swinging the whole torso back.",
+    "Rounding the back in the stretch."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Der Oberkörper bewegt sich nur wenig, die Arbeit machen die Arme und der Rücken."
+   ],
+   "en": [
+    "Your torso moves only a little, your back and arms do the work."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-chest-supported-machine-row",
+  "variationOf": "seated-cable-row"
+ },
+ {
+  "id": "meadows-row",
+  "name": {
+   "de": "Meadows Row",
+   "en": "Meadows Row"
+  },
+  "aliases": [
+   "Meadows Rudern"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats",
+   "upper_back"
+  ],
+  "secondaryMuscles": [
+   "rear_delts",
+   "biceps"
+  ],
+  "equipment": [
+   "barbell",
+   "landmine"
+  ],
+  "difficulty": 3,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Ein Knie und dieselbe Hand auf die Bank stützen, Rücken gerade.",
+    "Kurzhantel mit der freien Hand greifen, Arm hängt gestreckt.",
+    "Hantel zur Hüfte ziehen, Ellbogen nah am Körper.",
+    "Oben kurz halten.",
+    "Langsam ablassen und die Schulter etwas nach unten dehnen lassen."
+   ],
+   "en": [
+    "Place one knee and the same hand on the bench, back flat.",
+    "Grab the dumbbell with the free hand, arm hanging straight.",
+    "Pull the dumbbell to your hip, elbow close to your body.",
+    "Hold briefly at the top.",
+    "Lower slowly and let your shoulder stretch down a little."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oberkörper dreht sich mit auf.",
+    "Ellbogen geht weit nach außen."
+   ],
+   "en": [
+    "Twisting the torso open.",
+    "Elbow flaring far out."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ziehe die Hantel in einem leichten Bogen Richtung Hosentasche."
+   ],
+   "en": [
+    "Pull the dumbbell in a slight arc toward your pocket."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-meadows-row",
+  "variationOf": "one-arm-dumbbell-row"
+ },
+ {
+  "id": "inverted-row",
+  "name": {
+   "de": "Inverted Row (Australian Pull-up)",
+   "en": "Inverted Row"
+  },
+  "aliases": [
+   "Australian Pull-up",
+   "Rudern am Körpergewicht",
+   "Körperrudern"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "upper_back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "rear_delts"
+  ],
+  "equipment": [
+   "rack"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Unter eine hüfthohe Stange legen und sie etwa schulterbreit greifen.",
+    "Körper von Kopf bis Ferse gerade, Fersen am Boden.",
+    "Brust zur Stange ziehen, Schulterblätter zusammen.",
+    "Kontrolliert ablassen, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Lie under a bar set at hip height and grip it about shoulder-width.",
+    "Keep your body straight from head to heels, heels on the floor.",
+    "Pull your chest to the bar, shoulder blades together.",
+    "Lower under control until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hängt durch.",
+    "Kinn zur Stange strecken statt die Brust."
+   ],
+   "en": [
+    "Sagging hips.",
+    "Reaching with the chin instead of the chest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Je waagerechter der Körper, desto schwerer."
+   ],
+   "en": [
+    "The more horizontal your body, the harder it gets."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-inverted-row"
+ },
+ {
+  "id": "straight-arm-pulldown",
+  "name": {
+   "de": "Straight-Arm Pulldown",
+   "en": "Straight-Arm Pulldown"
+  },
+  "aliases": [
+   "Überzüge am Kabel",
+   "Lat Pushdown"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Stange oder Seil am oberen Kabel greifen, einen Schritt zurück.",
+    "Hüfte leicht beugen, Oberkörper etwas vorgeneigt, Arme fast gestreckt.",
+    "Griff in einem Bogen bis zu den Oberschenkeln ziehen.",
+    "Unten den Lat anspannen.",
+    "Kontrolliert nach oben zurückführen."
+   ],
+   "en": [
+    "Grab a bar or rope on the high cable and step back.",
+    "Hinge slightly, lean forward a little, arms almost straight.",
+    "Pull the handle in an arc down to your thighs.",
+    "Squeeze your lats at the bottom.",
+    "Return to the top under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen beugen, dann wird es ein Pushdown.",
+    "Oberkörper schwingt mit."
+   ],
+   "en": [
+    "Bending the elbows, which turns it into a pushdown.",
+    "Swinging the torso."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gute Übung, um den Lat vor Klimmzügen zu aktivieren."
+   ],
+   "en": [
+    "Good for waking up the lats before pull-ups."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-straight-arm-pulldown"
+ },
+ {
+  "id": "conventional-deadlift",
+  "name": {
+   "de": "Kreuzheben (konventionell)",
+   "en": "Conventional Deadlift"
+  },
+  "aliases": [
+   "Kreuzheben",
+   "Deadlift",
+   "Kreuzheben klassisch"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "hamstrings",
+   "glutes",
+   "lower_back"
+  ],
+  "secondaryMuscles": [
+   "quads",
+   "traps",
+   "forearms",
+   "lats"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   3,
+   6
+  ],
+  "instructions": {
+   "de": [
+    "Hüftbreit stehen, Stange über der Fußmitte.",
+    "Stange mit gestreckten Armen greifen, Schienbeine nah an der Stange.",
+    "Hüfte senken, Brust raus, Rücken gerade, tief in den Bauch atmen.",
+    "Stange vom Boden drücken, indem du die Beine streckst, Stange bleibt nah am Körper.",
+    "Oben Hüfte vollständig strecken und Gesäß anspannen.",
+    "Kontrolliert mit geradem Rücken wieder absetzen."
+   ],
+   "en": [
+    "Stand hip-width with the bar over your midfoot.",
+    "Grip the bar with straight arms, shins close to the bar.",
+    "Drop your hips, chest up, flat back, take a deep belly breath.",
+    "Push the floor away with your legs, keeping the bar close to your body.",
+    "Fully extend your hips at the top and squeeze your glutes.",
+    "Lower it back down with a flat back under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Runder Rücken.",
+    "Hüfte schießt zuerst hoch.",
+    "Stange wandert vom Körper weg.",
+    "Oben ins Hohlkreuz überstrecken."
+   ],
+   "en": [
+    "Rounded back.",
+    "Hips shooting up first.",
+    "Bar drifting away from the body.",
+    "Hyperextending at the top."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Spanne vor dem Zug die Arme an, als wolltest du die Stange verbiegen."
+   ],
+   "en": [
+    "Before pulling, tense your arms as if bending the bar."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-conventional-deadlift"
+ },
+ {
+  "id": "sumo-deadlift",
+  "name": {
+   "de": "Sumo-Kreuzheben",
+   "en": "Sumo Deadlift"
+  },
+  "aliases": [
+   "Sumo Deadlift",
+   "Sumo Kreuzheben"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "glutes",
+   "quads",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "lower_back",
+   "traps"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   3,
+   6
+  ],
+  "instructions": {
+   "de": [
+    "Breit stehen, Zehen nach außen, Stange über der Fußmitte, Hände innerhalb der Knie.",
+    "Stange mit gestreckten Armen greifen, Schienbeine nah an der Stange.",
+    "Hüfte senken, Brust raus, Rücken gerade, tief in den Bauch atmen.",
+    "Stange vom Boden drücken, indem du die Beine streckst, Stange bleibt nah am Körper.",
+    "Oben Hüfte vollständig strecken und Gesäß anspannen.",
+    "Kontrolliert mit geradem Rücken wieder absetzen."
+   ],
+   "en": [
+    "Take a wide stance, toes out, bar over midfoot, hands inside your knees.",
+    "Grip the bar with straight arms, shins close to the bar.",
+    "Drop your hips, chest up, flat back, take a deep belly breath.",
+    "Push the floor away with your legs, keeping the bar close to your body.",
+    "Fully extend your hips at the top and squeeze your glutes.",
+    "Lower it back down with a flat back under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Runder Rücken.",
+    "Hüfte schießt zuerst hoch.",
+    "Stange wandert vom Körper weg.",
+    "Oben ins Hohlkreuz überstrecken."
+   ],
+   "en": [
+    "Rounded back.",
+    "Hips shooting up first.",
+    "Bar drifting away from the body.",
+    "Hyperextending at the top."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Spanne vor dem Zug die Arme an, als wolltest du die Stange verbiegen."
+   ],
+   "en": [
+    "Before pulling, tense your arms as if bending the bar."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-sumo-deadlift",
+  "variationOf": "conventional-deadlift"
+ },
+ {
+  "id": "barbell-romanian-deadlift",
+  "name": {
+   "de": "Rumänisches Kreuzheben (Langhantel)",
+   "en": "Barbell Romanian Deadlift"
+  },
+  "aliases": [
+   "Rumänisches Kreuzheben",
+   "RDL",
+   "Romanian Deadlift"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "lower_back",
+   "forearms"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   6,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht mit dem Gewicht vor den Oberschenkeln stehen, Knie leicht gebeugt.",
+    "Hüfte nach hinten schieben, Oberkörper mit geradem Rücken nach vorn neigen.",
+    "Gewicht nah an den Beinen nach unten gleiten lassen, bis du eine deutliche Dehnung hinten im Oberschenkel spürst.",
+    "Hüfte nach vorn schieben und aufrichten.",
+    "Oben das Gesäß anspannen."
+   ],
+   "en": [
+    "Stand tall with the weight in front of your thighs, knees slightly bent.",
+    "Push your hips back and hinge forward with a flat back.",
+    "Slide the weight down close to your legs until you feel a strong stretch in your hamstrings.",
+    "Drive your hips forward and stand up.",
+    "Squeeze your glutes at the top."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Knie werden zu stark gebeugt, dann wird es eine Kniebeuge.",
+    "Runder Rücken.",
+    "Gewicht weit weg vom Körper."
+   ],
+   "en": [
+    "Bending the knees too much so it becomes a squat.",
+    "Rounded back.",
+    "Weight far from the body."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gehe nur so tief, wie dein Rücken gerade bleibt."
+   ],
+   "en": [
+    "Only go as low as your back stays flat."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-barbell-romanian-deadlift"
+ },
+ {
+  "id": "dumbbell-romanian-deadlift",
+  "name": {
+   "de": "Rumänisches Kreuzheben (Kurzhantel)",
+   "en": "Dumbbell Romanian Deadlift"
+  },
+  "aliases": [
+   "KH RDL",
+   "Dumbbell RDL"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "lower_back",
+   "forearms"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht mit dem Gewicht vor den Oberschenkeln stehen, Knie leicht gebeugt.",
+    "Hüfte nach hinten schieben, Oberkörper mit geradem Rücken nach vorn neigen.",
+    "Gewicht nah an den Beinen nach unten gleiten lassen, bis du eine deutliche Dehnung hinten im Oberschenkel spürst.",
+    "Hüfte nach vorn schieben und aufrichten.",
+    "Oben das Gesäß anspannen."
+   ],
+   "en": [
+    "Stand tall with the weight in front of your thighs, knees slightly bent.",
+    "Push your hips back and hinge forward with a flat back.",
+    "Slide the weight down close to your legs until you feel a strong stretch in your hamstrings.",
+    "Drive your hips forward and stand up.",
+    "Squeeze your glutes at the top."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Knie werden zu stark gebeugt, dann wird es eine Kniebeuge.",
+    "Runder Rücken.",
+    "Gewicht weit weg vom Körper."
+   ],
+   "en": [
+    "Bending the knees too much so it becomes a squat.",
+    "Rounded back.",
+    "Weight far from the body."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gehe nur so tief, wie dein Rücken gerade bleibt."
+   ],
+   "en": [
+    "Only go as low as your back stays flat."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-dumbbell-romanian-deadlift",
+  "variationOf": "barbell-romanian-deadlift"
+ },
+ {
+  "id": "trap-bar-deadlift",
+  "name": {
+   "de": "Trap-Bar-Kreuzheben",
+   "en": "Trap Bar Deadlift"
+  },
+  "aliases": [
+   "Hex Bar Deadlift",
+   "Trap Bar Kreuzheben"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "quads",
+   "glutes",
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "lower_back",
+   "traps",
+   "forearms"
+  ],
+  "equipment": [
+   "trap_bar"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   4,
+   8
+  ],
+  "instructions": {
+   "de": [
+    "In die Mitte der Trap Bar stellen, Füße hüftbreit, Griffe seitlich.",
+    "Stange mit gestreckten Armen greifen, Schienbeine nah an der Stange.",
+    "Hüfte senken, Brust raus, Rücken gerade, tief in den Bauch atmen.",
+    "Stange vom Boden drücken, indem du die Beine streckst, Stange bleibt nah am Körper.",
+    "Oben Hüfte vollständig strecken und Gesäß anspannen.",
+    "Kontrolliert mit geradem Rücken wieder absetzen."
+   ],
+   "en": [
+    "Stand in the middle of the trap bar, feet hip-width, handles at your sides.",
+    "Grip the bar with straight arms, shins close to the bar.",
+    "Drop your hips, chest up, flat back, take a deep belly breath.",
+    "Push the floor away with your legs, keeping the bar close to your body.",
+    "Fully extend your hips at the top and squeeze your glutes.",
+    "Lower it back down with a flat back under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Runder Rücken.",
+    "Hüfte schießt zuerst hoch.",
+    "Stange wandert vom Körper weg.",
+    "Oben ins Hohlkreuz überstrecken."
+   ],
+   "en": [
+    "Rounded back.",
+    "Hips shooting up first.",
+    "Bar drifting away from the body.",
+    "Hyperextending at the top."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Spanne vor dem Zug die Arme an, als wolltest du die Stange verbiegen."
+   ],
+   "en": [
+    "Before pulling, tense your arms as if bending the bar."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-trap-bar-deadlift",
+  "variationOf": "conventional-deadlift"
+ },
+ {
+  "id": "rack-pull",
+  "name": {
+   "de": "Rack Pull",
+   "en": "Rack Pull"
+  },
+  "aliases": [
+   "Teilkreuzheben",
+   "Rack Pulls"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "upper_back",
+   "glutes",
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "lower_back",
+   "forearms"
+  ],
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   3,
+   6
+  ],
+  "instructions": {
+   "de": [
+    "Stange im Rack auf Kniehöhe ablegen, hüftbreit davorstellen.",
+    "Stange mit gestreckten Armen greifen, Schienbeine nah an der Stange.",
+    "Hüfte senken, Brust raus, Rücken gerade, tief in den Bauch atmen.",
+    "Stange vom Boden drücken, indem du die Beine streckst, Stange bleibt nah am Körper.",
+    "Oben Hüfte vollständig strecken und Gesäß anspannen.",
+    "Kontrolliert mit geradem Rücken wieder absetzen."
+   ],
+   "en": [
+    "Set the bar in the rack at knee height and stand hip-width in front of it.",
+    "Grip the bar with straight arms, shins close to the bar.",
+    "Drop your hips, chest up, flat back, take a deep belly breath.",
+    "Push the floor away with your legs, keeping the bar close to your body.",
+    "Fully extend your hips at the top and squeeze your glutes.",
+    "Lower it back down with a flat back under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Runder Rücken.",
+    "Hüfte schießt zuerst hoch.",
+    "Stange wandert vom Körper weg.",
+    "Oben ins Hohlkreuz überstrecken."
+   ],
+   "en": [
+    "Rounded back.",
+    "Hips shooting up first.",
+    "Bar drifting away from the body.",
+    "Hyperextending at the top."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Spanne vor dem Zug die Arme an, als wolltest du die Stange verbiegen."
+   ],
+   "en": [
+    "Before pulling, tense your arms as if bending the bar."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-rack-pull",
+  "variationOf": "conventional-deadlift"
+ },
+ {
+  "id": "good-morning",
+  "name": {
+   "de": "Good Morning",
+   "en": "Good Morning"
+  },
+  "aliases": [
+   "Guten Morgen",
+   "Good Mornings"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "hamstrings",
+   "lower_back"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Langhantel wie bei der Kniebeuge auf den oberen Rücken legen.",
+    "Füße hüftbreit, Knie leicht gebeugt, Rumpf fest.",
+    "Hüfte nach hinten schieben und den Oberkörper mit geradem Rücken nach vorn neigen.",
+    "Bis knapp über waagerecht oder bis zur Dehnung hinten im Oberschenkel gehen.",
+    "Hüfte nach vorn schieben und aufrichten."
+   ],
+   "en": [
+    "Place the barbell on your upper back like for a squat.",
+    "Feet hip-width, knees slightly bent, core braced.",
+    "Push your hips back and lean forward with a flat back.",
+    "Go to just above horizontal or until you feel the hamstring stretch.",
+    "Drive your hips forward and stand up."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Runder Rücken.",
+    "Zu schweres Gewicht."
+   ],
+   "en": [
+    "Rounded back.",
+    "Going too heavy."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Leicht beginnen, die Übung ist anspruchsvoller als sie aussieht."
+   ],
+   "en": [
+    "Start light, it is harder than it looks."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-good-morning"
+ },
+ {
+  "id": "back-extension",
+  "name": {
+   "de": "Hyperextension / Rückenstrecker",
+   "en": "Back Extension"
+  },
+  "aliases": [
+   "Hyperextension",
+   "Rückenstrecker",
+   "Back Extension"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "lower_back",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Hüfte so einstellen, dass die Hüftknochen knapp über dem Polster liegen, Füße fixiert.",
+    "Arme vor der Brust kreuzen.",
+    "Oberkörper mit geradem Rücken kontrolliert nach unten sinken lassen.",
+    "Über Gesäß und Rückenstrecker hochkommen, bis der Körper eine Linie bildet."
+   ],
+   "en": [
+    "Set the pad so your hip bones are just above it, feet locked in.",
+    "Cross your arms over your chest.",
+    "Lower your torso with a flat back under control.",
+    "Rise using your glutes and lower back until your body forms a straight line."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oben stark ins Hohlkreuz überstrecken.",
+    "Schwung von unten."
+   ],
+   "en": [
+    "Hyperextending hard at the top.",
+    "Bouncing from the bottom."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Mit einer Hantelscheibe vor der Brust wird es schwerer."
+   ],
+   "en": [
+    "Hold a plate on your chest to make it harder."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-back-extension"
+ },
+ {
+  "id": "reverse-hyperextension",
+  "name": {
+   "de": "Reverse Hyper",
+   "en": "Reverse Hyperextension"
+  },
+  "aliases": [
+   "Reverse Hyper",
+   "Umgekehrte Hyperextension"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "glutes",
+   "lower_back"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Mit dem Oberkörper bäuchlings auf das Polster legen, Hüfte an der Kante, Griffe festhalten.",
+    "Beine hängen gestreckt nach unten.",
+    "Beine mit angespanntem Gesäß nach hinten oben anheben, bis sie etwa waagerecht sind.",
+    "Kontrolliert wieder absenken."
+   ],
+   "en": [
+    "Lie face down with your torso on the pad, hips at the edge, holding the handles.",
+    "Let your legs hang straight down.",
+    "Raise your legs back and up with tight glutes until about horizontal.",
+    "Lower them under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Beine mit Schwung hochschleudern.",
+    "Überstrecken im unteren Rücken."
+   ],
+   "en": [
+    "Swinging the legs up with momentum.",
+    "Overarching the lower back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Geht auch auf einer hohen Bank ohne Spezialgerät."
+   ],
+   "en": [
+    "Works on a high bench without a special machine."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-reverse-hyperextension"
+ },
+ {
+  "id": "barbell-shrug",
+  "name": {
+   "de": "Shrugs (Langhantel)",
+   "en": "Barbell Shrug"
+  },
+  "aliases": [
+   "Shrugs",
+   "Schulterheben",
+   "Nackenheben"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Langhantel schulterbreit vor den Oberschenkeln halten.",
+    "Arme bleiben gestreckt.",
+    "Schultern gerade nach oben Richtung Ohren ziehen.",
+    "Oben kurz halten.",
+    "Langsam ganz nach unten sinken lassen."
+   ],
+   "en": [
+    "Stand tall, hold the barbell shoulder-width in front of your thighs.",
+    "Keep your arms straight.",
+    "Shrug your shoulders straight up toward your ears.",
+    "Hold briefly at the top.",
+    "Lower slowly all the way down."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schultern kreisen.",
+    "Arme beugen und mitziehen."
+   ],
+   "en": [
+    "Rolling the shoulders.",
+    "Bending the arms to help."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Kurze Pause oben bringt mehr als viel Gewicht."
+   ],
+   "en": [
+    "A short pause at the top beats more weight."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-barbell-shrug"
+ },
+ {
+  "id": "dumbbell-shrug",
+  "name": {
+   "de": "Shrugs (Kurzhantel)",
+   "en": "Dumbbell Shrug"
+  },
+  "aliases": [
+   "KH Shrugs",
+   "Kurzhantel Schulterheben"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, je eine Kurzhantel seitlich neben dem Körper halten.",
+    "Arme bleiben gestreckt.",
+    "Schultern gerade nach oben Richtung Ohren ziehen.",
+    "Oben kurz halten.",
+    "Langsam ganz nach unten sinken lassen."
+   ],
+   "en": [
+    "Stand tall, hold a dumbbell at each side.",
+    "Keep your arms straight.",
+    "Shrug your shoulders straight up toward your ears.",
+    "Hold briefly at the top.",
+    "Lower slowly all the way down."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schultern kreisen.",
+    "Arme beugen und mitziehen."
+   ],
+   "en": [
+    "Rolling the shoulders.",
+    "Bending the arms to help."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Kurze Pause oben bringt mehr als viel Gewicht."
+   ],
+   "en": [
+    "A short pause at the top beats more weight."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-dumbbell-shrug",
+  "variationOf": "barbell-shrug"
+ },
+ {
+  "id": "cable-shrug",
+  "name": {
+   "de": "Shrugs (Kabel)",
+   "en": "Cable Shrug"
+  },
+  "aliases": [
+   "Kabel Shrugs"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Stange am unteren Kabel schulterbreit halten.",
+    "Arme bleiben gestreckt.",
+    "Schultern gerade nach oben Richtung Ohren ziehen.",
+    "Oben kurz halten.",
+    "Langsam ganz nach unten sinken lassen."
+   ],
+   "en": [
+    "Stand tall, hold a bar on the low cable at shoulder width.",
+    "Keep your arms straight.",
+    "Shrug your shoulders straight up toward your ears.",
+    "Hold briefly at the top.",
+    "Lower slowly all the way down."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schultern kreisen.",
+    "Arme beugen und mitziehen."
+   ],
+   "en": [
+    "Rolling the shoulders.",
+    "Bending the arms to help."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Kurze Pause oben bringt mehr als viel Gewicht."
+   ],
+   "en": [
+    "A short pause at the top beats more weight."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-cable-shrug",
+  "variationOf": "barbell-shrug"
+ },
+ {
+  "id": "face-pull",
+  "name": {
+   "de": "Face Pull",
+   "en": "Face Pull"
+  },
+  "aliases": [
+   "Face Pulls",
+   "Facepull"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "rear_delts",
+   "upper_back"
+  ],
+  "secondaryMuscles": [
+   "traps"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Seilgriff am Kabel auf Kopfhöhe oder etwas höher einstellen.",
+    "Seil mit Daumen nach hinten greifen und einen Schritt zurückgehen.",
+    "Seil Richtung Gesicht ziehen, Ellbogen hoch und nach außen.",
+    "Am Ende die Hände nach außen drehen, als würdest du einen Doppelbizeps zeigen.",
+    "Kontrolliert zurück."
+   ],
+   "en": [
+    "Set the rope attachment at head height or slightly above.",
+    "Grip the rope with thumbs pointing back and step back.",
+    "Pull the rope toward your face, elbows high and wide.",
+    "At the end, rotate your hands out as if doing a double biceps pose.",
+    "Return under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schweres Gewicht, dann wird es Rudern.",
+    "Ellbogen fallen nach unten."
+   ],
+   "en": [
+    "Too heavy, so it turns into a row.",
+    "Elbows dropping."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ideal als Ausgleich zu viel Drückarbeit."
+   ],
+   "en": [
+    "Great to balance lots of pressing."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-face-pull"
+ },
+ {
+  "id": "superman",
+  "name": {
+   "de": "Superman",
+   "en": "Superman"
+  },
+  "aliases": [
+   "Superman Hold",
+   "Bauchlage Rückenheben"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "lower_back"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "upper_back"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Bäuchlings auf den Boden legen, Arme nach vorn gestreckt.",
+    "Blick zum Boden, Nacken lang.",
+    "Arme, Brust und Beine gleichzeitig leicht vom Boden abheben.",
+    "Zwei Sekunden halten.",
+    "Langsam wieder ablegen."
+   ],
+   "en": [
+    "Lie face down with your arms stretched forward.",
+    "Look at the floor, keep your neck long.",
+    "Lift your arms, chest and legs off the floor at the same time.",
+    "Hold for two seconds.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Kopf in den Nacken legen.",
+    "Mit Schwung hochreißen."
+   ],
+   "en": [
+    "Cranking the head back.",
+    "Jerking up with momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Kleine Bewegung, volle Spannung."
+   ],
+   "en": [
+    "Small movement, full tension."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-superman"
+ }
+]

@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "bar-muscle-up",
+  "name": {
+   "de": "Muscle-up (Stange)",
+   "en": "Bar Muscle-up"
+  },
+  "aliases": [
+   "Muscle Up",
+   "Bar Muscle Up"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats",
+   "triceps",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "front_delts",
+   "abs"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   1,
+   5
+  ],
+  "instructions": {
+   "de": [
+    "An die Stange hängen, Griff schulterbreit, Daumen über der Stange.",
+    "Explosiven Klimmzug ziehen, die Brust kommt bis zur Stange.",
+    "Oberkörper nach vorn über die Hände kippen, Ellbogen kommen nach oben.",
+    "Aus der tiefen Stützposition nach oben drücken, bis die Arme gestreckt sind.",
+    "Kontrolliert zurück in den Hang."
+   ],
+   "en": [
+    "Hang from the bar with a shoulder-width grip, thumbs over the bar.",
+    "Do an explosive pull-up bringing your chest to the bar.",
+    "Tip your torso forward over your hands as your elbows come up.",
+    "Press up from the deep support until your arms are straight.",
+    "Lower back into the hang under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu wenig Zughöhe.",
+    "Ein Arm kommt vor dem anderen über die Stange."
+   ],
+   "en": [
+    "Not pulling high enough.",
+    "One arm getting over before the other."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Voraussetzung: etwa 10 saubere Klimmzüge und 10 Dips."
+   ],
+   "en": [
+    "Prerequisite: about 10 clean pull-ups and 10 dips."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-bar-muscle-up",
+  "variationOf": "pull-up"
+ },
+ {
+  "id": "ring-muscle-up",
+  "name": {
+   "de": "Muscle-up (Ringe)",
+   "en": "Ring Muscle-up"
+  },
+  "aliases": [
+   "Ring Muscle Up"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats",
+   "triceps",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "front_delts",
+   "abs"
+  ],
+  "equipment": [
+   "rings"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   1,
+   5
+  ],
+  "instructions": {
+   "de": [
+    "An die Ringe hängen, falscher Griff: Handgelenke über den Ringen.",
+    "Explosiven Klimmzug ziehen, die Brust kommt bis zur Höhe der Ringe.",
+    "Oberkörper nach vorn über die Hände kippen, Ellbogen kommen nach oben.",
+    "Aus der tiefen Stützposition nach oben drücken, bis die Arme gestreckt sind.",
+    "Kontrolliert zurück in den Hang."
+   ],
+   "en": [
+    "Hang from the rings with a false grip: wrists over the rings.",
+    "Do an explosive pull-up bringing your chest to the rings.",
+    "Tip your torso forward over your hands as your elbows come up.",
+    "Press up from the deep support until your arms are straight.",
+    "Lower back into the hang under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu wenig Zughöhe.",
+    "Ein Arm kommt vor dem anderen über die Stange."
+   ],
+   "en": [
+    "Not pulling high enough.",
+    "One arm getting over before the other."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Voraussetzung: etwa 10 saubere Klimmzüge und 10 Dips."
+   ],
+   "en": [
+    "Prerequisite: about 10 clean pull-ups and 10 dips."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-ring-muscle-up",
+  "variationOf": "bar-muscle-up"
+ },
+ {
+  "id": "ring-dip",
+  "name": {
+   "de": "Ring Dips",
+   "en": "Ring Dip"
+  },
+  "aliases": [
+   "Ringdips",
+   "Ring Dips"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "abs"
+  ],
+  "equipment": [
+   "rings"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   5,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Barren stützen, Arme gestreckt, Schultern tief.",
+    "Ringe eng am Körper halten und leicht nach außen drehen.",
+    "Ellbogen beugen und den Körper absenken, bis die Oberarme etwa parallel zum Boden sind.",
+    "Kraftvoll hochdrücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Support yourself on the bars, arms straight, shoulders down.",
+    "Keep the rings close to your body and turn them slightly out.",
+    "Bend your elbows and lower until your upper arms are about parallel to the floor.",
+    "Press back up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schultern ziehen hoch zu den Ohren.",
+    "Zu tief absenken bei Schulterbeschwerden.",
+    "Schwung aus den Beinen."
+   ],
+   "en": [
+    "Shoulders shrugging up to the ears.",
+    "Going too deep with shoulder issues.",
+    "Swinging with the legs."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Wenn es zu schwer ist: mit Band oder Maschine unterstützen."
+   ],
+   "en": [
+    "If it is too hard, use a band or the assisted machine."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-ring-dip",
+  "variationOf": "chest-dip"
+ },
+ {
+  "id": "ring-row",
+  "name": {
+   "de": "Ring Rows",
+   "en": "Ring Row"
+  },
+  "aliases": [
+   "Ringrudern",
+   "Ring Rudern"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "upper_back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "rear_delts"
+  ],
+  "equipment": [
+   "rings"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Ringe auf Hüfthöhe einstellen und mit gestreckten Armen greifen.",
+    "Körper gerade, Fersen am Boden, zurücklehnen.",
+    "Brust zu den Ringen ziehen, am Ende die Handflächen leicht nach außen drehen.",
+    "Kontrolliert ablassen."
+   ],
+   "en": [
+    "Set the rings at hip height and hold them with straight arms.",
+    "Body straight, heels down, lean back.",
+    "Pull your chest to the rings and rotate your palms slightly out at the end.",
+    "Lower under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hängt durch.",
+    "Schultern ziehen hoch."
+   ],
+   "en": [
+    "Sagging hips.",
+    "Shrugging the shoulders."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Je weiter die Füße vorn, desto schwerer."
+   ],
+   "en": [
+    "The further forward your feet, the harder it gets."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-ring-row",
+  "variationOf": "inverted-row"
+ },
+ {
+  "id": "archer-push-up",
+  "name": {
+   "de": "Archer Push-up",
+   "en": "Archer Push-up"
+  },
+  "aliases": [
+   "Bogenschützen Liegestütz",
+   "Archer Pushup"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "unilateral": true,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   4,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Liegestützposition mit sehr breitem Handabstand.",
+    "Körper zu einer Seite verlagern, dieser Arm beugt sich.",
+    "Der andere Arm bleibt fast gestreckt und hilft nur.",
+    "Zurück zur Mitte und zur anderen Seite."
+   ],
+   "en": [
+    "Push-up position with a very wide hand placement.",
+    "Shift your body to one side, that arm bends.",
+    "The other arm stays almost straight and only assists.",
+    "Return to the middle and go to the other side."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hilfsarm beugt sich stark.",
+    "Hüfte dreht sich weg."
+   ],
+   "en": [
+    "Bending the assisting arm a lot.",
+    "Hip rotating away."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Vorstufe für einarmige Varianten."
+   ],
+   "en": [
+    "A step toward one-arm variations."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-archer-push-up",
+  "variationOf": "push-up"
+ },
+ {
+  "id": "archer-pull-up",
+  "name": {
+   "de": "Archer Pull-up",
+   "en": "Archer Pull-up"
+  },
+  "aliases": [
+   "Bogenschützen Klimmzug",
+   "Archer Pullup"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "upper_back",
+   "forearms"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 3,
+  "unilateral": true,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   3,
+   6
+  ],
+  "instructions": {
+   "de": [
+    "An die Stange hängen, Griff sehr breit.",
+    "Körper zu einer Seite verlagern, dieser Arm beugt sich.",
+    "Der andere Arm bleibt fast gestreckt und hilft nur.",
+    "Zurück zur Mitte und zur anderen Seite."
+   ],
+   "en": [
+    "Hang from the bar with a very wide grip.",
+    "Shift your body to one side, that arm bends.",
+    "The other arm stays almost straight and only assists.",
+    "Return to the middle and go to the other side."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hilfsarm beugt sich stark.",
+    "Hüfte dreht sich weg."
+   ],
+   "en": [
+    "Bending the assisting arm a lot.",
+    "Hip rotating away."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Vorstufe für einarmige Varianten."
+   ],
+   "en": [
+    "A step toward one-arm variations."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-archer-pull-up",
+  "variationOf": "pull-up"
+ },
+ {
+  "id": "typewriter-pull-up",
+  "name": {
+   "de": "Typewriter Pull-up",
+   "en": "Typewriter Pull-up"
+  },
+  "aliases": [
+   "Schreibmaschinen Klimmzug"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "upper_back",
+   "forearms"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   2,
+   6
+  ],
+  "instructions": {
+   "de": [
+    "An die Stange hängen, Griff deutlich breiter als schulterbreit.",
+    "Hochziehen, bis das Kinn über der Stange ist.",
+    "Oben seitlich zur einen Hand schieben, ohne abzusinken.",
+    "Zur anderen Hand schieben.",
+    "Zurück zur Mitte und kontrolliert ablassen."
+   ],
+   "en": [
+    "Hang from the bar with a grip well wider than shoulder width.",
+    "Pull up until your chin is over the bar.",
+    "Slide sideways toward one hand without dropping.",
+    "Slide over to the other hand.",
+    "Return to the middle and lower under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Absinken beim seitlichen Schieben.",
+    "Schwung aus den Beinen."
+   ],
+   "en": [
+    "Dropping while sliding sideways.",
+    "Swinging the legs."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gute Vorbereitung für einarmige Klimmzüge."
+   ],
+   "en": [
+    "Good preparation for one-arm pull-ups."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Strecken der Arme einatmen, beim Ziehen ausatmen.",
+   "en": "Inhale as your arms straighten, exhale as you pull."
+  },
+  "animationId": "anim-typewriter-pull-up",
+  "variationOf": "archer-pull-up"
+ },
+ {
+  "id": "pseudo-planche-push-up",
+  "name": {
+   "de": "Pseudo Planche Push-up",
+   "en": "Pseudo Planche Push-up"
+  },
+  "aliases": [
+   "PPPU",
+   "Planche Liegestütz"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "front_delts",
+   "chest",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "abs",
+   "biceps"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   5,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Liegestützposition, Hände auf Höhe der Hüfte, Finger nach außen oder hinten gedreht.",
+    "Schultern weit vor die Hände schieben.",
+    "Brust kontrolliert zum Boden absenken, Ellbogen nah am Körper.",
+    "Zurück nach oben drücken, ohne die Schulterposition zu verlieren."
+   ],
+   "en": [
+    "Push-up position with your hands at hip level, fingers turned out or back.",
+    "Shift your shoulders well in front of your hands.",
+    "Lower your chest to the floor under control, elbows close to your body.",
+    "Press back up without losing the shoulder position."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schultern wandern zurück über die Hände.",
+    "Hüfte hängt durch."
+   ],
+   "en": [
+    "Shoulders drifting back over the hands.",
+    "Sagging hips."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Handgelenke vorher gut aufwärmen."
+   ],
+   "en": [
+    "Warm up your wrists well first."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-pseudo-planche-push-up",
+  "variationOf": "push-up"
+ },
+ {
+  "id": "tuck-front-lever",
+  "name": {
+   "de": "Front Lever (Tuck)",
+   "en": "Tuck Front Lever"
+  },
+  "aliases": [
+   "Front Lever",
+   "Tuck Front Lever"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "lats",
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "rear_delts",
+   "upper_back",
+   "biceps"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 4,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "An Stange oder Ringen hängen, Arme gestreckt.",
+    "Knie eng zur Brust ziehen (Tuck).",
+    "Arme nach unten drücken, bis der Rücken waagerecht ist und nach oben zeigt.",
+    "Arme gestreckt, Schultern aktiv.",
+    "Position halten, dann kontrolliert zurück."
+   ],
+   "en": [
+    "Hang from a bar or rings with straight arms.",
+    "Pull your knees tight to your chest (tuck).",
+    "Press your arms down until your back is horizontal and facing up.",
+    "Arms straight, shoulders active.",
+    "Hold, then return under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arme beugen sich.",
+    "Hüfte sinkt ab."
+   ],
+   "en": [
+    "Bending the arms.",
+    "Hips dropping."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Arme bleiben gestreckt, das ist schwerer als es aussieht."
+   ],
+   "en": [
+    "Arms stay straight, it is harder than it looks."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-tuck-front-lever"
+ },
+ {
+  "id": "tuck-back-lever",
+  "name": {
+   "de": "Back Lever (Tuck)",
+   "en": "Tuck Back Lever"
+  },
+  "aliases": [
+   "Back Lever",
+   "Tuck Back Lever"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "lats",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "abs",
+   "front_delts"
+  ],
+  "equipment": [
+   "rings"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 4,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "An Stange oder Ringen hängen, Arme gestreckt.",
+    "Knie eng zur Brust ziehen (Tuck).",
+    "Durch die Arme nach hinten drehen, bis der Rücken waagerecht ist und nach unten zeigt.",
+    "Arme gestreckt, Schultern aktiv.",
+    "Position halten, dann kontrolliert zurück."
+   ],
+   "en": [
+    "Hang from a bar or rings with straight arms.",
+    "Pull your knees tight to your chest (tuck).",
+    "Rotate back through your arms until your back is horizontal and facing down.",
+    "Arms straight, shoulders active.",
+    "Hold, then return under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arme beugen sich.",
+    "Hüfte sinkt ab."
+   ],
+   "en": [
+    "Bending the arms.",
+    "Hips dropping."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Bizepssehnen vorher mit Skin the Cat vorbereiten."
+   ],
+   "en": [
+    "Prepare your biceps tendons with skin the cats first."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-tuck-back-lever",
+  "variationOf": "skin-the-cat"
+ },
+ {
+  "id": "skin-the-cat",
+  "name": {
+   "de": "Skin the Cat",
+   "en": "Skin the Cat"
+  },
+  "aliases": [
+   "Skin the Cat",
+   "Katze häuten"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "lats",
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "chest",
+   "front_delts"
+  ],
+  "equipment": [
+   "rings"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   3,
+   6
+  ],
+  "instructions": {
+   "de": [
+    "An Ringen oder Stange hängen, Arme gestreckt.",
+    "Knie zur Brust ziehen und die Beine zwischen den Armen nach hinten oben führen.",
+    "Weiter nach hinten rotieren, bis du kopfüber und dann rückwärts hängst.",
+    "Nur so weit gehen, wie es für die Schultern angenehm ist.",
+    "Langsam denselben Weg zurück."
+   ],
+   "en": [
+    "Hang from rings or a bar with straight arms.",
+    "Pull your knees to your chest and bring your legs back and up between your arms.",
+    "Keep rotating back until you hang upside down and then behind.",
+    "Only go as far as is comfortable for your shoulders.",
+    "Return the same way slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schnell in die Endposition.",
+    "Arme beugen sich."
+   ],
+   "en": [
+    "Rushing into the end position.",
+    "Bending the arms."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gute Übung für Schulterbeweglichkeit, langsam steigern."
+   ],
+   "en": [
+    "A great shoulder mobility drill, progress slowly."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-skin-the-cat"
+ },
+ {
+  "id": "wall-handstand-hold",
+  "name": {
+   "de": "Handstand Hold (Wand)",
+   "en": "Wall Handstand Hold"
+  },
+  "aliases": [
+   "Handstand",
+   "Handstand an der Wand"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "traps",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 4,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Hände etwa 20 cm vor der Wand schulterbreit aufsetzen.",
+    "In den Handstand an die Wand schwingen.",
+    "Arme gestreckt, Schultern zu den Ohren gedrückt.",
+    "Bauch und Gesäß fest, Körper gerade.",
+    "Position halten und kontrolliert abrollen oder abgehen."
+   ],
+   "en": [
+    "Place your hands shoulder-width about 20 cm from the wall.",
+    "Kick up into a handstand against the wall.",
+    "Arms straight, shoulders pushed toward your ears.",
+    "Abs and glutes tight, body straight.",
+    "Hold, then come down under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Starkes Hohlkreuz.",
+    "Ellbogen beugen sich."
+   ],
+   "en": [
+    "Heavy lower-back arch.",
+    "Elbows bending."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Mit dem Bauch zur Wand ist die Position gerader als mit dem Rücken zur Wand."
+   ],
+   "en": [
+    "Belly to the wall gives a straighter line than back to the wall."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-wall-handstand-hold"
+ },
+ {
+  "id": "tuck-human-flag",
+  "name": {
+   "de": "Human Flag (Tuck)",
+   "en": "Tuck Human Flag"
+  },
+  "aliases": [
+   "Human Flag",
+   "Menschliche Fahne"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "obliques",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 4,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Eine senkrechte Stange mit beiden Händen greifen, untere Hand weit unten, obere Hand über dem Kopf.",
+    "Untere Hand drückt, obere Hand zieht.",
+    "Körper seitlich abheben, Knie zur Brust (Tuck).",
+    "Position so waagerecht wie möglich halten."
+   ],
+   "en": [
+    "Grip a vertical pole with both hands, bottom hand low and top hand overhead.",
+    "Push with the bottom hand, pull with the top hand.",
+    "Lift your body sideways with your knees tucked.",
+    "Hold the position as horizontal as possible."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Arme gebeugt.",
+    "Hüfte sinkt ab."
+   ],
+   "en": [
+    "Bent arms.",
+    "Hips dropping."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Erst Seitstütz und Klimmzüge stark machen."
+   ],
+   "en": [
+    "Build strong side planks and pull-ups first."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-tuck-human-flag"
+ },
+ {
+  "id": "shrimp-squat",
+  "name": {
+   "de": "Shrimp Squat",
+   "en": "Shrimp Squat"
+  },
+  "aliases": [
+   "Garnelen Kniebeuge",
+   "Shrimp"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "unilateral": true,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   3,
+   8
+  ],
+  "instructions": {
+   "de": [
+    "Auf einem Bein stehen, das andere Bein nach hinten beugen und den Fuß mit der Hand halten.",
+    "Freien Arm nach vorn strecken.",
+    "Auf dem Standbein langsam absenken, bis das hintere Knie fast den Boden berührt.",
+    "Zurück nach oben drücken."
+   ],
+   "en": [
+    "Stand on one leg, bend the other leg back and hold its foot with your hand.",
+    "Reach your free arm forward.",
+    "Lower slowly on the standing leg until the back knee almost touches the floor.",
+    "Drive back up."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oberkörper kippt weit nach vorn.",
+    "Unten fallen lassen."
+   ],
+   "en": [
+    "Torso tipping far forward.",
+    "Dropping into the bottom."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Mit einem Polster unter dem Knie üben."
+   ],
+   "en": [
+    "Practice with a pad under your knee."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-shrimp-squat",
+  "variationOf": "pistol-squat"
+ }
+]

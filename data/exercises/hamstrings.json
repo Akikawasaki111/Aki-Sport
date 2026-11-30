@@ -1,0 +1,571 @@
+[
+ {
+  "id": "lying-leg-curl",
+  "name": {
+   "de": "Beinbeuger liegend",
+   "en": "Lying Leg Curl"
+  },
+  "aliases": [
+   "Beinbeuger",
+   "Leg Curl",
+   "Beinbeuger liegend"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Bäuchlings auf die Maschine legen, Knie knapp über der Polsterkante.",
+    "Polster knapp über den Fersen.",
+    "Unterschenkel durch Beugen der Knie Richtung Gesäß bewegen.",
+    "Kurz die Beinbeuger anspannen.",
+    "Langsam zurück, bis die Beine fast gestreckt sind."
+   ],
+   "en": [
+    "Lie face down on the machine with your knees just past the pad edge.",
+    "Pad just above your heels.",
+    "Curl your lower legs toward your glutes by bending your knees.",
+    "Squeeze your hamstrings briefly.",
+    "Return slowly until your legs are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hebt vom Polster ab.",
+    "Mit Schwung arbeiten."
+   ],
+   "en": [
+    "Hips lifting off the pad.",
+    "Using momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Zehen zum Schienbein ziehen hilft vielen, die Beinbeuger besser zu spüren."
+   ],
+   "en": [
+    "Pulling your toes toward your shins helps many people feel the hamstrings better."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-lying-leg-curl"
+ },
+ {
+  "id": "seated-leg-curl",
+  "name": {
+   "de": "Beinbeuger sitzend",
+   "en": "Seated Leg Curl"
+  },
+  "aliases": [
+   "Sitzender Beinbeuger"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Hinsetzen, Knie auf Höhe der Drehachse, Oberschenkelpolster fest schließen.",
+    "Polster knapp über den Fersen.",
+    "Unterschenkel durch Beugen der Knie Richtung Gesäß bewegen.",
+    "Kurz die Beinbeuger anspannen.",
+    "Langsam zurück, bis die Beine fast gestreckt sind."
+   ],
+   "en": [
+    "Sit with your knees at the pivot and lock the thigh pad down firmly.",
+    "Pad just above your heels.",
+    "Curl your lower legs toward your glutes by bending your knees.",
+    "Squeeze your hamstrings briefly.",
+    "Return slowly until your legs are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hebt vom Polster ab.",
+    "Mit Schwung arbeiten."
+   ],
+   "en": [
+    "Hips lifting off the pad.",
+    "Using momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Zehen zum Schienbein ziehen hilft vielen, die Beinbeuger besser zu spüren."
+   ],
+   "en": [
+    "Pulling your toes toward your shins helps many people feel the hamstrings better."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-seated-leg-curl",
+  "variationOf": "lying-leg-curl"
+ },
+ {
+  "id": "standing-leg-curl",
+  "name": {
+   "de": "Beinbeuger stehend einbeinig",
+   "en": "Standing Single-Leg Curl"
+  },
+  "aliases": [
+   "Stehender Beinbeuger"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "An die Maschine stellen, Oberschenkel am Polster, ein Bein unter der Rolle.",
+    "Polster knapp über den Fersen.",
+    "Unterschenkel durch Beugen der Knie Richtung Gesäß bewegen.",
+    "Kurz die Beinbeuger anspannen.",
+    "Langsam zurück, bis die Beine fast gestreckt sind."
+   ],
+   "en": [
+    "Stand at the machine, thigh against the pad, one leg under the roller.",
+    "Pad just above your heels.",
+    "Curl your lower legs toward your glutes by bending your knees.",
+    "Squeeze your hamstrings briefly.",
+    "Return slowly until your legs are almost straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hebt vom Polster ab.",
+    "Mit Schwung arbeiten."
+   ],
+   "en": [
+    "Hips lifting off the pad.",
+    "Using momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Zehen zum Schienbein ziehen hilft vielen, die Beinbeuger besser zu spüren."
+   ],
+   "en": [
+    "Pulling your toes toward your shins helps many people feel the hamstrings better."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-standing-leg-curl",
+  "variationOf": "lying-leg-curl"
+ },
+ {
+  "id": "nordic-hamstring-curl",
+  "name": {
+   "de": "Nordic Hamstring Curl",
+   "en": "Nordic Hamstring Curl"
+  },
+  "aliases": [
+   "Nordic Curl",
+   "Nordics",
+   "Nordischer Beinbeuger"
+  ],
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   3,
+   8
+  ],
+  "instructions": {
+   "de": [
+    "Auf eine Matte knien, Fersen unter einem Polster fixieren oder von einem Partner halten lassen.",
+    "Körper von Knie bis Kopf gerade, Hüfte gestreckt.",
+    "Langsam nach vorn Richtung Boden sinken, so lange es kontrolliert geht.",
+    "Mit den Händen abfangen.",
+    "Zurück in die Ausgangsposition drücken oder ziehen."
+   ],
+   "en": [
+    "Kneel on a mat with your heels locked under a pad or held by a partner.",
+    "Keep a straight line from knees to head, hips extended.",
+    "Lower slowly toward the floor for as long as you can control it.",
+    "Catch yourself with your hands.",
+    "Push or pull yourself back to the start."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte knickt ein.",
+    "Zu schnelles Fallen."
+   ],
+   "en": [
+    "Bending at the hips.",
+    "Falling too fast."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Sehr intensiv, mit wenigen Wiederholungen beginnen."
+   ],
+   "en": [
+    "Very intense, start with few reps."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-nordic-hamstring-curl"
+ },
+ {
+  "id": "single-leg-romanian-deadlift",
+  "name": {
+   "de": "Einbeiniges Rumänisches Kreuzheben",
+   "en": "Single-Leg Romanian Deadlift"
+  },
+  "aliases": [
+   "Einbeiniges RDL",
+   "Single Leg RDL"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "lower_back",
+   "abductors"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 2,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Auf einem Bein stehen, Knie leicht gebeugt, Gewicht in der gegenüberliegenden Hand.",
+    "Oberkörper nach vorn neigen, das freie Bein gestreckt nach hinten heben.",
+    "Oberkörper und Bein bilden eine Linie, Hüfte bleibt gerade.",
+    "Bis zur Dehnung im Standbein absenken.",
+    "Über Gesäß und Beinbeuger zurück aufrichten."
+   ],
+   "en": [
+    "Stand on one leg, knee slightly bent, weight in the opposite hand.",
+    "Lean forward and raise your free leg straight behind you.",
+    "Torso and leg form one line, hips stay level.",
+    "Lower until you feel the stretch in the standing leg.",
+    "Stand back up using your glutes and hamstrings."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte dreht sich auf.",
+    "Runder Rücken."
+   ],
+   "en": [
+    "Hip opening up.",
+    "Rounded back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Blick auf einen Punkt am Boden hilft beim Gleichgewicht."
+   ],
+   "en": [
+    "Looking at a spot on the floor helps balance."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-single-leg-romanian-deadlift",
+  "variationOf": "dumbbell-romanian-deadlift"
+ },
+ {
+  "id": "stiff-leg-deadlift",
+  "name": {
+   "de": "Steifbeiniges Kreuzheben",
+   "en": "Stiff-Leg Deadlift"
+  },
+  "aliases": [
+   "Stiff Leg Deadlift",
+   "Kreuzheben gestreckte Beine"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht mit dem Gewicht vor den Oberschenkeln stehen, Knie leicht gebeugt.",
+    "Hüfte nach hinten schieben, Oberkörper mit geradem Rücken nach vorn neigen.",
+    "Gewicht nah an den Beinen nach unten gleiten lassen, bis du eine deutliche Dehnung hinten im Oberschenkel spürst.",
+    "Hüfte nach vorn schieben und aufrichten.",
+    "Oben das Gesäß anspannen."
+   ],
+   "en": [
+    "Stand tall with the weight in front of your thighs, knees slightly bent.",
+    "Push your hips back and hinge forward with a flat back.",
+    "Slide the weight down close to your legs until you feel a strong stretch in your hamstrings.",
+    "Drive your hips forward and stand up.",
+    "Squeeze your glutes at the top."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Knie werden zu stark gebeugt, dann wird es eine Kniebeuge.",
+    "Runder Rücken.",
+    "Gewicht weit weg vom Körper."
+   ],
+   "en": [
+    "Bending the knees too much so it becomes a squat.",
+    "Rounded back.",
+    "Weight far from the body."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gehe nur so tief, wie dein Rücken gerade bleibt."
+   ],
+   "en": [
+    "Only go as low as your back stays flat."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-stiff-leg-deadlift",
+  "variationOf": "barbell-romanian-deadlift"
+ },
+ {
+  "id": "stability-ball-leg-curl",
+  "name": {
+   "de": "Stability Ball Leg Curl",
+   "en": "Stability Ball Leg Curl"
+  },
+  "aliases": [
+   "Ball Beinbeuger",
+   "Swiss Ball Curl"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Rücken legen, Fersen auf einen Gymnastikball.",
+    "Hüfte anheben, bis der Körper eine gerade Linie bildet.",
+    "Ball mit den Fersen Richtung Gesäß rollen, Hüfte bleibt oben.",
+    "Langsam wieder ausrollen."
+   ],
+   "en": [
+    "Lie on your back with your heels on a stability ball.",
+    "Lift your hips until your body forms a straight line.",
+    "Roll the ball toward your glutes with your heels, hips stay up.",
+    "Roll it back out slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte sinkt ab.",
+    "Zu schnell."
+   ],
+   "en": [
+    "Hips dropping.",
+    "Going too fast."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Einbeinig wird es deutlich schwerer."
+   ],
+   "en": [
+    "Single-leg is much harder."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-stability-ball-leg-curl"
+ },
+ {
+  "id": "glute-ham-raise",
+  "name": {
+   "de": "Glute-Ham Raise",
+   "en": "Glute-Ham Raise"
+  },
+  "aliases": [
+   "GHR",
+   "Glute Ham Raise"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "primaryMuscles": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   5,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Knie hinter das Polster, Füße fest gegen die Fußplatte.",
+    "Oberkörper aufrecht, Hüfte gestreckt.",
+    "Körper kontrolliert nach vorn absenken, bis er etwa waagerecht ist.",
+    "Mit den Beinbeugern zurück in die aufrechte Position ziehen."
+   ],
+   "en": [
+    "Knees behind the pad, feet pressed against the footplate.",
+    "Torso upright, hips extended.",
+    "Lower your body forward under control until about horizontal.",
+    "Pull yourself back upright with your hamstrings."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte beugt sich statt gestreckt zu bleiben.",
+    "Schwung von unten."
+   ],
+   "en": [
+    "Bending at the hips instead of staying extended.",
+    "Bouncing from the bottom."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Hände vor der Brust machen es leichter als über dem Kopf."
+   ],
+   "en": [
+    "Hands at your chest make it easier than overhead."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-glute-ham-raise",
+  "variationOf": "nordic-hamstring-curl"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "anim-power-clean",
+  "template": "olympic",
+  "params": {
+   "pos": "clean"
+  },
+  "highlight": [
+   "glutes",
+   "hamstrings",
+   "traps"
+  ],
+  "secondary": [
+   "quads",
+   "upper_back",
+   "front_delts",
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-hang-clean",
+  "template": "olympic",
+  "params": {
+   "pos": "hang_clean"
+  },
+  "highlight": [
+   "glutes",
+   "hamstrings",
+   "traps"
+  ],
+  "secondary": [
+   "quads",
+   "upper_back",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-clean-and-jerk",
+  "template": "olympic",
+  "params": {
+   "pos": "clean_jerk"
+  },
+  "highlight": [
+   "glutes",
+   "quads",
+   "front_delts",
+   "traps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "triceps",
+   "upper_back"
+  ]
+ },
+ {
+  "id": "anim-snatch",
+  "template": "olympic",
+  "params": {
+   "pos": "snatch"
+  },
+  "highlight": [
+   "glutes",
+   "hamstrings",
+   "traps",
+   "side_delts"
+  ],
+  "secondary": [
+   "quads",
+   "upper_back",
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-hang-snatch",
+  "template": "olympic",
+  "params": {
+   "pos": "hang_snatch"
+  },
+  "highlight": [
+   "glutes",
+   "hamstrings",
+   "traps"
+  ],
+  "secondary": [
+   "quads",
+   "side_delts",
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-barbell-thruster",
+  "template": "olympic",
+  "params": {
+   "pos": "thruster"
+  },
+  "highlight": [
+   "quads",
+   "glutes",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-dumbbell-thruster",
+  "template": "olympic",
+  "params": {
+   "pos": "thruster",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "quads",
+   "glutes",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-russian-kettlebell-swing",
+  "template": "hinge",
+  "params": {
+   "style": "swing"
+  },
+  "highlight": [
+   "glutes",
+   "hamstrings"
+  ],
+  "secondary": [
+   "lower_back",
+   "abs",
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-american-kettlebell-swing",
+  "template": "hinge",
+  "params": {
+   "style": "swing",
+   "american": true
+  },
+  "highlight": [
+   "glutes",
+   "hamstrings",
+   "front_delts"
+  ],
+  "secondary": [
+   "lower_back",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-kettlebell-snatch",
+  "template": "olympic",
+  "params": {
+   "pos": "kb_snatch"
+  },
+  "highlight": [
+   "glutes",
+   "hamstrings",
+   "front_delts"
+  ],
+  "secondary": [
+   "traps",
+   "abs",
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-kettlebell-clean-and-press",
+  "template": "olympic",
+  "params": {
+   "pos": "kb_clean_press"
+  },
+  "highlight": [
+   "front_delts",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "triceps",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-turkish-get-up",
+  "template": "olympic",
+  "params": {
+   "pos": "turkish"
+  },
+  "highlight": [
+   "abs",
+   "front_delts",
+   "glutes"
+  ],
+  "secondary": [
+   "obliques",
+   "triceps",
+   "quads"
+  ]
+ },
+ {
+  "id": "anim-burpee",
+  "template": "jump",
+  "params": {
+   "pos": "burpee"
+  },
+  "highlight": [
+   "quads",
+   "chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps",
+   "abs",
+   "glutes"
+  ]
+ },
+ {
+  "id": "anim-box-jump",
+  "template": "jump",
+  "params": {
+   "pos": "box_jump"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "calves",
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-broad-jump",
+  "template": "jump",
+  "params": {
+   "pos": "broad_jump"
+  },
+  "highlight": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ]
+ },
+ {
+  "id": "anim-jump-squat",
+  "template": "jump",
+  "params": {
+   "pos": "jump_squat"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "calves",
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-medicine-ball-slam",
+  "template": "olympic",
+  "params": {
+   "pos": "slam"
+  },
+  "highlight": [
+   "abs",
+   "lats"
+  ],
+  "secondary": [
+   "front_delts",
+   "glutes",
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-wall-ball",
+  "template": "olympic",
+  "params": {
+   "pos": "wall_ball"
+  },
+  "highlight": [
+   "quads",
+   "glutes",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-sled-push",
+  "template": "carry",
+  "params": {
+   "pos": "sled_push"
+  },
+  "highlight": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "calves",
+   "front_delts",
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-sled-pull",
+  "template": "carry",
+  "params": {
+   "pos": "sled_pull"
+  },
+  "highlight": [
+   "quads",
+   "upper_back"
+  ],
+  "secondary": [
+   "glutes",
+   "biceps",
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-man-maker",
+  "template": "jump",
+  "params": {
+   "pos": "man_maker"
+  },
+  "highlight": [
+   "chest",
+   "front_delts",
+   "quads"
+  ],
+  "secondary": [
+   "upper_back",
+   "triceps",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-devil-press",
+  "template": "jump",
+  "params": {
+   "pos": "devil_press"
+  },
+  "highlight": [
+   "glutes",
+   "hamstrings",
+   "front_delts"
+  ],
+  "secondary": [
+   "chest",
+   "triceps",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-bear-crawl",
+  "template": "carry",
+  "params": {
+   "pos": "bear_crawl"
+  },
+  "highlight": [
+   "abs",
+   "front_delts"
+  ],
+  "secondary": [
+   "quads",
+   "triceps",
+   "hip_flexors"
+  ]
+ }
+]

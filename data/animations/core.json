@@ -1,0 +1,443 @@
+[
+ {
+  "id": "anim-plank",
+  "view": "side",
+  "reference": true,
+  "basedOn": {
+   "template": "plank_hold",
+   "params": {
+    "pos": "plank"
+   }
+  },
+  "props": [],
+  "loopMs": 4000,
+  "keyframes": [
+   {
+    "t": 0,
+    "easing": "easeInOut",
+    "angles": {
+     "hip": 0,
+     "knee": 0,
+     "ankle": 10,
+     "neck": -10,
+     "body": 81.5,
+     "shoulder": 81.5,
+     "elbow": 92
+    }
+   },
+   {
+    "t": 0.5,
+    "easing": "easeInOut",
+    "angles": {
+     "hip": 0,
+     "knee": 0,
+     "ankle": 10,
+     "neck": -10,
+     "body": 82.1,
+     "shoulder": 81.5,
+     "elbow": 92,
+     "spine": 1.5
+    }
+   },
+   {
+    "t": 1,
+    "easing": "easeInOut",
+    "angles": {
+     "hip": 0,
+     "knee": 0,
+     "ankle": 10,
+     "neck": -10,
+     "body": 81.5,
+     "shoulder": 81.5,
+     "elbow": 92
+    }
+   }
+  ],
+  "constraints": {
+   "flatFeet": false,
+   "anchor": {
+    "joint": "toe_l",
+    "at": [
+     -0.95,
+     0
+    ]
+   }
+  },
+  "highlight": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "front_delts",
+   "glutes"
+  ]
+ },
+ {
+  "id": "anim-side-plank",
+  "template": "plank_hold",
+  "params": {
+   "pos": "side_plank"
+  },
+  "highlight": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "abductors"
+  ]
+ },
+ {
+  "id": "anim-crunch",
+  "template": "crunch",
+  "params": {
+   "pos": "crunch"
+  },
+  "highlight": [
+   "abs"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-kneeling-cable-crunch",
+  "template": "crunch",
+  "params": {
+   "pos": "cable"
+  },
+  "highlight": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques"
+  ]
+ },
+ {
+  "id": "anim-reverse-crunch",
+  "template": "crunch",
+  "params": {
+   "pos": "reverse_crunch"
+  },
+  "highlight": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ]
+ },
+ {
+  "id": "anim-hanging-leg-raise",
+  "template": "crunch",
+  "params": {
+   "pos": "hanging_leg"
+  },
+  "highlight": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondary": [
+   "forearms",
+   "obliques"
+  ]
+ },
+ {
+  "id": "anim-hanging-knee-raise",
+  "template": "crunch",
+  "params": {
+   "pos": "hanging_knee"
+  },
+  "highlight": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondary": [
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-lying-leg-raise",
+  "template": "crunch",
+  "params": {
+   "pos": "lying_leg_raise"
+  },
+  "highlight": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-captains-chair-knee-raise",
+  "template": "crunch",
+  "params": {
+   "pos": "captains"
+  },
+  "highlight": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-ab-wheel-rollout",
+  "template": "crunch",
+  "params": {
+   "pos": "ab_wheel"
+  },
+  "highlight": [
+   "abs"
+  ],
+  "secondary": [
+   "lats",
+   "obliques"
+  ]
+ },
+ {
+  "id": "anim-dead-bug",
+  "template": "plank_hold",
+  "params": {
+   "pos": "dead_bug"
+  },
+  "highlight": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ]
+ },
+ {
+  "id": "anim-bird-dog",
+  "template": "plank_hold",
+  "params": {
+   "pos": "bird_dog"
+  },
+  "highlight": [
+   "lower_back",
+   "glutes"
+  ],
+  "secondary": [
+   "abs",
+   "rear_delts"
+  ]
+ },
+ {
+  "id": "anim-hollow-hold",
+  "template": "plank_hold",
+  "params": {
+   "pos": "hollow"
+  },
+  "highlight": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ]
+ },
+ {
+  "id": "anim-russian-twist",
+  "template": "crunch",
+  "params": {
+   "pos": "russian_twist"
+  },
+  "highlight": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-pallof-press",
+  "template": "plank_hold",
+  "params": {
+   "pos": "pallof"
+  },
+  "highlight": [
+   "obliques",
+   "abs"
+  ],
+  "secondary": [
+   "glutes"
+  ]
+ },
+ {
+  "id": "anim-cable-woodchopper-high-to-low",
+  "template": "rotation",
+  "params": {
+   "pos": "woodchop_high"
+  },
+  "highlight": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-cable-woodchopper-low-to-high",
+  "template": "rotation",
+  "params": {
+   "pos": "woodchop_low"
+  },
+  "highlight": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "front_delts",
+   "glutes"
+  ]
+ },
+ {
+  "id": "anim-mountain-climber",
+  "template": "cardio_cycle",
+  "params": {
+   "pos": "mountain_climber"
+  },
+  "highlight": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondary": [
+   "front_delts",
+   "quads"
+  ]
+ },
+ {
+  "id": "anim-bicycle-crunch",
+  "template": "crunch",
+  "params": {
+   "pos": "bicycle"
+  },
+  "highlight": [
+   "abs",
+   "obliques"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ]
+ },
+ {
+  "id": "anim-v-up",
+  "template": "crunch",
+  "params": {
+   "pos": "v_up"
+  },
+  "highlight": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ]
+ },
+ {
+  "id": "anim-toes-to-bar",
+  "template": "crunch",
+  "params": {
+   "pos": "toes_to_bar"
+  },
+  "highlight": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondary": [
+   "lats",
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-dragon-flag",
+  "template": "crunch",
+  "params": {
+   "pos": "dragon_flag"
+  },
+  "highlight": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "lats"
+  ]
+ },
+ {
+  "id": "anim-l-sit",
+  "template": "plank_hold",
+  "params": {
+   "pos": "l_sit"
+  },
+  "highlight": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondary": [
+   "triceps",
+   "quads"
+  ]
+ },
+ {
+  "id": "anim-sit-up",
+  "template": "crunch",
+  "params": {
+   "pos": "situp"
+  },
+  "highlight": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-decline-sit-up",
+  "template": "crunch",
+  "params": {
+   "pos": "decline_situp"
+  },
+  "highlight": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-copenhagen-plank",
+  "template": "plank_hold",
+  "params": {
+   "pos": "copenhagen"
+  },
+  "highlight": [
+   "adductors",
+   "obliques"
+  ],
+  "secondary": [
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-suitcase-carry",
+  "template": "carry",
+  "params": {
+   "pos": "suitcase"
+  },
+  "highlight": [
+   "obliques"
+  ],
+  "secondary": [
+   "forearms",
+   "traps",
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-stir-the-pot",
+  "template": "plank_hold",
+  "params": {
+   "pos": "stir_pot"
+  },
+  "highlight": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "front_delts"
+  ]
+ }
+]

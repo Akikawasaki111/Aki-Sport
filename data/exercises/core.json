@@ -1,0 +1,1960 @@
+[
+ {
+  "id": "plank",
+  "name": {
+   "de": "Plank",
+   "en": "Plank"
+  },
+  "aliases": [
+   "Plank",
+   "Unterarmstütz",
+   "Planke"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques",
+   "front_delts",
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Unterarme schulterbreit auf den Boden, Ellbogen unter den Schultern.",
+    "Beine nach hinten strecken, auf die Zehen stellen.",
+    "Körper von Kopf bis Ferse gerade, Bauch und Gesäß fest.",
+    "Blick zum Boden, Nacken lang.",
+    "Position halten."
+   ],
+   "en": [
+    "Place your forearms shoulder-width on the floor, elbows under your shoulders.",
+    "Extend your legs back and rise onto your toes.",
+    "Keep a straight line from head to heels, abs and glutes tight.",
+    "Look at the floor, neck long.",
+    "Hold the position."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hängt durch.",
+    "Gesäß ragt nach oben.",
+    "Luft anhalten."
+   ],
+   "en": [
+    "Sagging hips.",
+    "Hips piked up.",
+    "Holding your breath."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Lieber kürzer mit perfekter Spannung als lang und durchhängend."
+   ],
+   "en": [
+    "Better short with perfect tension than long and sagging."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-plank"
+ },
+ {
+  "id": "side-plank",
+  "name": {
+   "de": "Seitstütz (Side Plank)",
+   "en": "Side Plank"
+  },
+  "aliases": [
+   "Side Plank",
+   "Seitstütz",
+   "Seitliche Planke"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "abs",
+   "abductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Auf die Seite legen, Ellbogen unter der Schulter.",
+    "Beine gestreckt übereinander legen.",
+    "Hüfte anheben, bis der Körper eine gerade Linie bildet.",
+    "Obere Hand auf die Hüfte oder nach oben strecken.",
+    "Position halten, dann Seite wechseln."
+   ],
+   "en": [
+    "Lie on your side with your elbow under your shoulder.",
+    "Stack your straight legs.",
+    "Lift your hips until your body forms a straight line.",
+    "Put your top hand on your hip or reach it up.",
+    "Hold, then switch sides."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte sinkt ab.",
+    "Oberkörper kippt nach vorn."
+   ],
+   "en": [
+    "Hips dropping.",
+    "Torso rolling forward."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Mit gebeugten Knien wird es leichter."
+   ],
+   "en": [
+    "Bending your knees makes it easier."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-side-plank",
+  "variationOf": "plank"
+ },
+ {
+  "id": "crunch",
+  "name": {
+   "de": "Crunch",
+   "en": "Crunch"
+  },
+  "aliases": [
+   "Crunches",
+   "Bauchpressen",
+   "Crunch"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Rücken legen, Knie gebeugt, Füße flach am Boden.",
+    "Hände leicht an die Schläfen oder vor die Brust.",
+    "Schultern und oberen Rücken durch Einrollen vom Boden lösen.",
+    "Oben kurz den Bauch anspannen.",
+    "Langsam zurückrollen."
+   ],
+   "en": [
+    "Lie on your back, knees bent, feet flat.",
+    "Hands lightly at your temples or across your chest.",
+    "Curl your shoulders and upper back off the floor.",
+    "Squeeze your abs briefly at the top.",
+    "Roll back down slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Am Kopf ziehen.",
+    "Mit Schwung hochkommen."
+   ],
+   "en": [
+    "Pulling on your head.",
+    "Using momentum to come up."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Stell dir vor, du bringst die unteren Rippen Richtung Becken."
+   ],
+   "en": [
+    "Imagine bringing your lower ribs toward your pelvis."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-crunch"
+ },
+ {
+  "id": "kneeling-cable-crunch",
+  "name": {
+   "de": "Kabel-Crunch (kniend)",
+   "en": "Kneeling Cable Crunch"
+  },
+  "aliases": [
+   "Kabel Crunch",
+   "Cable Crunch"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Vor das obere Kabel knien, Seil hinter dem Kopf oder an den Schläfen halten.",
+    "Hüfte bleibt über den Knien, sie bewegt sich nicht.",
+    "Oberkörper einrollen und die Ellbogen Richtung Knie ziehen.",
+    "Unten kurz halten.",
+    "Langsam aufrollen."
+   ],
+   "en": [
+    "Kneel in front of the high cable and hold the rope behind your head or at your temples.",
+    "Keep your hips over your knees, they do not move.",
+    "Curl your torso down and pull your elbows toward your knees.",
+    "Hold briefly at the bottom.",
+    "Uncurl slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte setzt sich auf die Fersen, dann ziehen die Arme.",
+    "Rücken bleibt gerade statt sich einzurollen."
+   ],
+   "en": [
+    "Sitting back onto your heels so the arms pull.",
+    "Keeping the back straight instead of curling."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Wirbelsäule rollt sich ein, die Hüfte bleibt ruhig."
+   ],
+   "en": [
+    "Your spine curls, your hips stay still."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-kneeling-cable-crunch",
+  "variationOf": "crunch"
+ },
+ {
+  "id": "reverse-crunch",
+  "name": {
+   "de": "Reverse Crunch",
+   "en": "Reverse Crunch"
+  },
+  "aliases": [
+   "Umgekehrter Crunch"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Rücken legen, Hüfte und Knie 90° gebeugt, Arme neben dem Körper.",
+    "Bauch anspannen, unteren Rücken stabil halten.",
+    "Becken einrollen und vom Boden heben, Knie Richtung Brust.",
+    "Oben kurz halten.",
+    "Langsam und kontrolliert absenken."
+   ],
+   "en": [
+    "Lie on your back, hips and knees bent 90°, arms by your sides.",
+    "Brace your abs, keep your lower back stable.",
+    "Curl your pelvis up off the floor, knees toward your chest.",
+    "Hold briefly at the top.",
+    "Lower slowly and under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung arbeiten.",
+    "Hohlkreuz beim Absenken."
+   ],
+   "en": [
+    "Swinging.",
+    "Arching the lower back while lowering."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Kleine Bewegung, aber ohne Schwung."
+   ],
+   "en": [
+    "Small movement, but no momentum."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-reverse-crunch"
+ },
+ {
+  "id": "hanging-leg-raise",
+  "name": {
+   "de": "Hängendes Beinheben",
+   "en": "Hanging Leg Raise"
+  },
+  "aliases": [
+   "Beinheben hängend",
+   "Hanging Leg Raise"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondaryMuscles": [
+   "forearms",
+   "obliques"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "An eine Klimmzugstange hängen, Schultern aktiv.",
+    "Bauch anspannen, unteren Rücken stabil halten.",
+    "Gestreckte Beine bis mindestens waagerecht heben, Becken leicht einrollen.",
+    "Oben kurz halten.",
+    "Langsam und kontrolliert absenken."
+   ],
+   "en": [
+    "Hang from a pull-up bar with active shoulders.",
+    "Brace your abs, keep your lower back stable.",
+    "Raise your straight legs to at least horizontal, curling your pelvis slightly.",
+    "Hold briefly at the top.",
+    "Lower slowly and under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung arbeiten.",
+    "Hohlkreuz beim Absenken."
+   ],
+   "en": [
+    "Swinging.",
+    "Arching the lower back while lowering."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Pendeln vermeiden: kurz zur Ruhe kommen vor jeder Wiederholung."
+   ],
+   "en": [
+    "Avoid swinging: settle briefly before each rep."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-hanging-leg-raise"
+ },
+ {
+  "id": "hanging-knee-raise",
+  "name": {
+   "de": "Hängendes Knieheben",
+   "en": "Hanging Knee Raise"
+  },
+  "aliases": [
+   "Knieheben hängend",
+   "Hanging Knee Raise"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "An eine Klimmzugstange hängen, Schultern aktiv.",
+    "Bauch anspannen, unteren Rücken stabil halten.",
+    "Knie zur Brust ziehen und das Becken einrollen.",
+    "Oben kurz halten.",
+    "Langsam und kontrolliert absenken."
+   ],
+   "en": [
+    "Hang from a pull-up bar with active shoulders.",
+    "Brace your abs, keep your lower back stable.",
+    "Pull your knees to your chest and curl your pelvis.",
+    "Hold briefly at the top.",
+    "Lower slowly and under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung arbeiten.",
+    "Hohlkreuz beim Absenken."
+   ],
+   "en": [
+    "Swinging.",
+    "Arching the lower back while lowering."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Vorstufe zum gestreckten Beinheben."
+   ],
+   "en": [
+    "The step before straight-leg raises."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-hanging-knee-raise",
+  "variationOf": "hanging-leg-raise"
+ },
+ {
+  "id": "lying-leg-raise",
+  "name": {
+   "de": "Beinheben liegend",
+   "en": "Lying Leg Raise"
+  },
+  "aliases": [
+   "Beinheben",
+   "Leg Raise"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Rücken legen, Hände unter das Gesäß oder neben den Körper.",
+    "Bauch anspannen, unteren Rücken stabil halten.",
+    "Gestreckte Beine bis senkrecht heben, der untere Rücken bleibt am Boden.",
+    "Oben kurz halten.",
+    "Langsam und kontrolliert absenken."
+   ],
+   "en": [
+    "Lie on your back with your hands under your glutes or by your sides.",
+    "Brace your abs, keep your lower back stable.",
+    "Raise your straight legs to vertical while your lower back stays down.",
+    "Hold briefly at the top.",
+    "Lower slowly and under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung arbeiten.",
+    "Hohlkreuz beim Absenken."
+   ],
+   "en": [
+    "Swinging.",
+    "Arching the lower back while lowering."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Nur so tief absenken, wie der Rücken am Boden bleibt."
+   ],
+   "en": [
+    "Only lower as far as your back stays down."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-lying-leg-raise",
+  "variationOf": "hanging-leg-raise"
+ },
+ {
+  "id": "captains-chair-knee-raise",
+  "name": {
+   "de": "Captain's Chair Knee Raise",
+   "en": "Captain's Chair Knee Raise"
+  },
+  "aliases": [
+   "Knieheben am Dipständer",
+   "Captains Chair"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "dip_bars"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Unterarme auf die Polster, Rücken an die Lehne, Beine hängen.",
+    "Bauch anspannen, unteren Rücken stabil halten.",
+    "Knie zur Brust ziehen, Becken leicht einrollen.",
+    "Oben kurz halten.",
+    "Langsam und kontrolliert absenken."
+   ],
+   "en": [
+    "Forearms on the pads, back against the backrest, legs hanging.",
+    "Brace your abs, keep your lower back stable.",
+    "Pull your knees to your chest and curl your pelvis slightly.",
+    "Hold briefly at the top.",
+    "Lower slowly and under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung arbeiten.",
+    "Hohlkreuz beim Absenken."
+   ],
+   "en": [
+    "Swinging.",
+    "Arching the lower back while lowering."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Rücken bleibt an der Lehne."
+   ],
+   "en": [
+    "Keep your back on the backrest."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-captains-chair-knee-raise",
+  "variationOf": "hanging-knee-raise"
+ },
+ {
+  "id": "ab-wheel-rollout",
+  "name": {
+   "de": "Ab Wheel Rollout",
+   "en": "Ab Wheel Rollout"
+  },
+  "aliases": [
+   "Bauchroller",
+   "Ab Roller",
+   "Rollout"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   6,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Knien, Ab Wheel unter den Schultern greifen.",
+    "Bauch und Gesäß anspannen, Rücken leicht rund.",
+    "Rad langsam nach vorn rollen, so weit du die Spannung halten kannst.",
+    "Mit dem Bauch zurück zur Ausgangsposition ziehen."
+   ],
+   "en": [
+    "Kneel and hold the ab wheel under your shoulders.",
+    "Brace your abs and glutes, back slightly rounded.",
+    "Roll the wheel forward slowly as far as you can keep tension.",
+    "Pull back to the start using your abs."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hohlkreuz in der gestreckten Position.",
+    "Zu weit rollen."
+   ],
+   "en": [
+    "Arching the lower back when extended.",
+    "Rolling out too far."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gegen eine Wand rollen begrenzt die Strecke beim Lernen."
+   ],
+   "en": [
+    "Rolling toward a wall limits the distance while learning."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-ab-wheel-rollout"
+ },
+ {
+  "id": "dead-bug",
+  "name": {
+   "de": "Dead Bug",
+   "en": "Dead Bug"
+  },
+  "aliases": [
+   "Toter Käfer",
+   "Deadbug"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Rücken legen, Arme senkrecht nach oben, Hüfte und Knie 90° gebeugt.",
+    "Unteren Rücken flach in den Boden drücken.",
+    "Gegenüberliegenden Arm und Bein langsam strecken und absenken.",
+    "Kurz über dem Boden halten.",
+    "Zurück zur Mitte und Seite wechseln."
+   ],
+   "en": [
+    "Lie on your back, arms straight up, hips and knees bent 90°.",
+    "Press your lower back flat into the floor.",
+    "Slowly extend and lower the opposite arm and leg.",
+    "Hold just above the floor.",
+    "Return to the middle and switch sides."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Unterer Rücken hebt ab.",
+    "Zu schnell."
+   ],
+   "en": [
+    "Lower back lifting off.",
+    "Going too fast."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsam ausatmen, während Arm und Bein gestreckt werden."
+   ],
+   "en": [
+    "Exhale slowly as arm and leg extend."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-dead-bug"
+ },
+ {
+  "id": "bird-dog",
+  "name": {
+   "de": "Bird Dog",
+   "en": "Bird Dog"
+  },
+  "aliases": [
+   "Vierfüßlerstand diagonal",
+   "Birddog"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "lower_back",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "abs",
+   "rear_delts"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Vierfüßlerstand: Hände unter den Schultern, Knie unter der Hüfte.",
+    "Rücken gerade, Bauch leicht angespannt.",
+    "Gegenüberliegenden Arm und Bein strecken, bis sie mit dem Rücken eine Linie bilden.",
+    "Zwei Sekunden halten.",
+    "Zurück und Seite wechseln."
+   ],
+   "en": [
+    "Get on all fours: hands under shoulders, knees under hips.",
+    "Back flat, abs lightly braced.",
+    "Extend the opposite arm and leg until they line up with your back.",
+    "Hold for two seconds.",
+    "Return and switch sides."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte dreht sich auf.",
+    "Hohlkreuz durch zu hohes Bein."
+   ],
+   "en": [
+    "Hip rotating open.",
+    "Arching from lifting the leg too high."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Stell dir ein Glas Wasser auf dem unteren Rücken vor."
+   ],
+   "en": [
+    "Imagine a glass of water on your lower back."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-bird-dog"
+ },
+ {
+  "id": "hollow-hold",
+  "name": {
+   "de": "Hollow Hold",
+   "en": "Hollow Hold"
+  },
+  "aliases": [
+   "Hollow Body",
+   "Schiffchen"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Auf den Rücken legen, Arme über den Kopf strecken.",
+    "Unteren Rücken fest in den Boden drücken.",
+    "Schultern und gestreckte Beine leicht vom Boden abheben.",
+    "Körper bildet eine flache Banane.",
+    "Position halten."
+   ],
+   "en": [
+    "Lie on your back with your arms overhead.",
+    "Press your lower back firmly into the floor.",
+    "Lift your shoulders and straight legs slightly off the floor.",
+    "Your body forms a shallow banana shape.",
+    "Hold the position."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Unterer Rücken hebt ab.",
+    "Beine zu hoch, dann ist es zu leicht."
+   ],
+   "en": [
+    "Lower back lifting.",
+    "Legs too high, which makes it too easy."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Arme an den Körper legen, um es leichter zu machen."
+   ],
+   "en": [
+    "Bring your arms to your sides to make it easier."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-hollow-hold"
+ },
+ {
+  "id": "russian-twist",
+  "name": {
+   "de": "Russian Twist",
+   "en": "Russian Twist"
+  },
+  "aliases": [
+   "Russischer Twist",
+   "Russian Twists"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "primaryMuscles": [
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "abs"
+  ],
+  "equipment": [
+   "medicine_ball"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   16,
+   24
+  ],
+  "instructions": {
+   "de": [
+    "Hinsetzen, Knie gebeugt, Oberkörper leicht zurückgelehnt.",
+    "Füße am Boden oder für mehr Schwierigkeit anheben.",
+    "Gewicht oder Hände vor der Brust halten.",
+    "Oberkörper abwechselnd nach links und rechts drehen.",
+    "Der Rücken bleibt lang."
+   ],
+   "en": [
+    "Sit down with knees bent and torso leaning back slightly.",
+    "Keep your feet on the floor or lift them for more difficulty.",
+    "Hold a weight or your hands in front of your chest.",
+    "Rotate your torso to the left and right alternately.",
+    "Keep your back long."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Nur die Arme bewegen sich.",
+    "Runder Rücken."
+   ],
+   "en": [
+    "Only moving the arms.",
+    "Rounded back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Der Brustkorb dreht sich, nicht nur die Hände."
+   ],
+   "en": [
+    "Your ribcage rotates, not just your hands."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-russian-twist"
+ },
+ {
+  "id": "pallof-press",
+  "name": {
+   "de": "Pallof Press",
+   "en": "Pallof Press"
+  },
+  "aliases": [
+   "Pallof Drücken",
+   "Anti-Rotation Press"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "obliques",
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Seitlich zum Kabel auf Brusthöhe stehen, Griff mit beiden Händen vor der Brust.",
+    "Füße schulterbreit, Knie leicht gebeugt, Rumpf fest.",
+    "Griff gerade nach vorn drücken, ohne dass dich das Kabel dreht.",
+    "Zwei Sekunden halten.",
+    "Zurück zur Brust."
+   ],
+   "en": [
+    "Stand side-on to a chest-height cable, handle in both hands at your chest.",
+    "Feet shoulder-width, knees soft, core braced.",
+    "Press the handle straight out without letting the cable rotate you.",
+    "Hold for two seconds.",
+    "Return to your chest."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oberkörper dreht sich zum Kabel.",
+    "Zu schweres Gewicht."
+   ],
+   "en": [
+    "Torso rotating toward the cable.",
+    "Too much weight."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Anti-Rotation: Die Kunst ist, sich nicht zu bewegen."
+   ],
+   "en": [
+    "Anti-rotation: the skill is not moving."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-pallof-press"
+ },
+ {
+  "id": "cable-woodchopper-high-to-low",
+  "name": {
+   "de": "Woodchopper Kabel (hoch → tief)",
+   "en": "Cable Woodchopper (High to Low)"
+  },
+  "aliases": [
+   "Holzhacker",
+   "Woodchopper",
+   "Wood Chop"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "rotation",
+  "primaryMuscles": [
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "abs",
+   "front_delts"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Seitlich zum Kabel stehen, Griff oben über der Schulter mit beiden Händen fassen.",
+    "Füße etwas breiter als schulterbreit, Arme fast gestreckt.",
+    "Griff diagonal nach unten zur gegenüberliegenden Hüfte ziehen, dabei Rumpf und Hüfte mitdrehen.",
+    "Hinterer Fuß dreht sich auf dem Ballen mit.",
+    "Kontrolliert zurück."
+   ],
+   "en": [
+    "Stand side-on to the cable and grab the handle high above your shoulder with both hands.",
+    "Feet slightly wider than shoulder-width, arms almost straight.",
+    "Pull the handle diagonally down to the opposite hip, rotating your torso and hips.",
+    "Pivot your back foot on the ball.",
+    "Return under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ziehen nur mit den Armen.",
+    "Runder Rücken."
+   ],
+   "en": [
+    "Pulling with the arms only.",
+    "Rounded back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Kraft kommt aus Hüfte und Rumpf."
+   ],
+   "en": [
+    "The power comes from your hips and core."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-cable-woodchopper-high-to-low"
+ },
+ {
+  "id": "cable-woodchopper-low-to-high",
+  "name": {
+   "de": "Woodchopper Kabel (tief → hoch)",
+   "en": "Cable Woodchopper (Low to High)"
+  },
+  "aliases": [
+   "Holzhacker von unten",
+   "Low to High Chop"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "rotation",
+  "primaryMuscles": [
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "abs",
+   "front_delts",
+   "glutes"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Seitlich zum Kabel stehen, Griff unten neben dem Knie mit beiden Händen fassen.",
+    "Füße etwas breiter als schulterbreit, Arme fast gestreckt.",
+    "Griff diagonal nach oben über die gegenüberliegende Schulter ziehen, dabei Rumpf und Hüfte mitdrehen.",
+    "Hinterer Fuß dreht sich auf dem Ballen mit.",
+    "Kontrolliert zurück."
+   ],
+   "en": [
+    "Stand side-on to the cable and grab the handle low next to your knee with both hands.",
+    "Feet slightly wider than shoulder-width, arms almost straight.",
+    "Pull the handle diagonally up past the opposite shoulder, rotating your torso and hips.",
+    "Pivot your back foot on the ball.",
+    "Return under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ziehen nur mit den Armen.",
+    "Runder Rücken."
+   ],
+   "en": [
+    "Pulling with the arms only.",
+    "Rounded back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Kraft kommt aus Hüfte und Rumpf."
+   ],
+   "en": [
+    "The power comes from your hips and core."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-cable-woodchopper-low-to-high",
+  "variationOf": "cable-woodchopper-high-to-low"
+ },
+ {
+  "id": "mountain-climber",
+  "name": {
+   "de": "Mountain Climbers",
+   "en": "Mountain Climber"
+  },
+  "aliases": [
+   "Bergsteiger",
+   "Mountain Climbers"
+  ],
+  "category": "cardio",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "quads"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "In die hohe Liegestützposition gehen, Hände unter den Schultern.",
+    "Körper gerade, Bauch fest.",
+    "Ein Knie zügig Richtung Brust ziehen.",
+    "Beine im Wechsel schnell tauschen.",
+    "Hüfte bleibt auf Schulterhöhe."
+   ],
+   "en": [
+    "Get into a high plank, hands under your shoulders.",
+    "Body straight, abs tight.",
+    "Drive one knee quickly toward your chest.",
+    "Switch legs rapidly.",
+    "Keep your hips at shoulder height."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte springt nach oben.",
+    "Schultern wandern hinter die Hände."
+   ],
+   "en": [
+    "Hips bouncing up.",
+    "Shoulders drifting behind the hands."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsam für Rumpfkraft, schnell für Kondition."
+   ],
+   "en": [
+    "Slow for core strength, fast for conditioning."
+   ]
+  },
+  "breathing": {
+   "de": "Rhythmisch und tief atmen. Das Tempo so wählen, dass du noch kurze Sätze sprechen kannst, außer bei Intervallen.",
+   "en": "Breathe deeply and rhythmically. Pick a pace that still lets you speak short sentences, except during intervals."
+  },
+  "animationId": "anim-mountain-climber"
+ },
+ {
+  "id": "bicycle-crunch",
+  "name": {
+   "de": "Bicycle Crunch",
+   "en": "Bicycle Crunch"
+  },
+  "aliases": [
+   "Fahrrad Crunch",
+   "Bicycle Crunches"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "primaryMuscles": [
+   "abs",
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   16,
+   24
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Rücken legen, Hände leicht an den Schläfen.",
+    "Schultern abheben, Beine anheben.",
+    "Ein Knie zur Brust ziehen und den gegenüberliegenden Ellbogen Richtung Knie drehen.",
+    "Das andere Bein streckt sich dabei.",
+    "Seiten in ruhigem Tempo wechseln."
+   ],
+   "en": [
+    "Lie on your back, hands lightly at your temples.",
+    "Lift your shoulders and legs.",
+    "Pull one knee in and rotate the opposite elbow toward it.",
+    "The other leg extends at the same time.",
+    "Alternate sides at a steady pace."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Am Kopf ziehen.",
+    "Zu schnell, ohne Drehung."
+   ],
+   "en": [
+    "Pulling on your head.",
+    "Going too fast without rotating."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsam und mit echter Rotation wirkt mehr."
+   ],
+   "en": [
+    "Slow with real rotation works better."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-bicycle-crunch"
+ },
+ {
+  "id": "v-up",
+  "name": {
+   "de": "V-Ups",
+   "en": "V-Up"
+  },
+  "aliases": [
+   "V-Up",
+   "Klappmesser",
+   "Jackknife"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Gestreckt auf den Rücken legen, Arme über dem Kopf.",
+    "Bauch anspannen.",
+    "Oberkörper und gestreckte Beine gleichzeitig anheben.",
+    "Mit den Händen Richtung Füße greifen, der Körper bildet ein V.",
+    "Kontrolliert zurück in die gestreckte Lage."
+   ],
+   "en": [
+    "Lie flat on your back with your arms overhead.",
+    "Brace your abs.",
+    "Lift your torso and straight legs at the same time.",
+    "Reach your hands toward your feet so your body forms a V.",
+    "Lower back to the flat position under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung aus den Armen.",
+    "Beine knallen auf den Boden."
+   ],
+   "en": [
+    "Swinging with the arms.",
+    "Dropping the legs onto the floor."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Mit gebeugten Knien (Tuck-up) leichter."
+   ],
+   "en": [
+    "Easier with bent knees (tuck-up)."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-v-up"
+ },
+ {
+  "id": "toes-to-bar",
+  "name": {
+   "de": "Toes to Bar",
+   "en": "Toes to Bar"
+  },
+  "aliases": [
+   "T2B",
+   "Füße zur Stange"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "forearms"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   5,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "An eine Klimmzugstange hängen, Griff schulterbreit.",
+    "Bauch anspannen, unteren Rücken stabil halten.",
+    "Gestreckte Beine bis zur Stange führen, dabei leicht gegen die Stange drücken.",
+    "Oben kurz halten.",
+    "Langsam und kontrolliert absenken."
+   ],
+   "en": [
+    "Hang from a pull-up bar with a shoulder-width grip.",
+    "Brace your abs, keep your lower back stable.",
+    "Bring your straight legs up to the bar while pressing slightly against it.",
+    "Hold briefly at the top.",
+    "Lower slowly and under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung arbeiten.",
+    "Hohlkreuz beim Absenken."
+   ],
+   "en": [
+    "Swinging.",
+    "Arching the lower back while lowering."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Erst hängendes Beinheben sicher beherrschen."
+   ],
+   "en": [
+    "Master hanging leg raises first."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-toes-to-bar",
+  "variationOf": "hanging-leg-raise"
+ },
+ {
+  "id": "dragon-flag",
+  "name": {
+   "de": "Dragon Flag",
+   "en": "Dragon Flag"
+  },
+  "aliases": [
+   "Drachenflagge"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques",
+   "lats"
+  ],
+  "equipment": [
+   "bench"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   3,
+   8
+  ],
+  "instructions": {
+   "de": [
+    "Auf eine Bank legen und hinter dem Kopf festhalten.",
+    "Körper von den Schultern an gestreckt nach oben heben.",
+    "Nur die oberen Schultern berühren die Bank.",
+    "Körper als gerade Linie langsam absenken.",
+    "Kurz über der Bank stoppen und wieder heben."
+   ],
+   "en": [
+    "Lie on a bench and hold on behind your head.",
+    "Raise your body straight up from your shoulders.",
+    "Only your upper shoulders touch the bench.",
+    "Lower your body slowly as one straight line.",
+    "Stop just above the bench and raise again."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte knickt ein.",
+    "Absenken ohne Kontrolle."
+   ],
+   "en": [
+    "Bending at the hips.",
+    "Lowering without control."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Zum Lernen nur die negative Phase üben."
+   ],
+   "en": [
+    "Practice only the lowering phase to learn it."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-dragon-flag"
+ },
+ {
+  "id": "l-sit",
+  "name": {
+   "de": "L-Sit",
+   "en": "L-Sit"
+  },
+  "aliases": [
+   "L Sit",
+   "Winkelstütz"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "quads"
+  ],
+  "equipment": [
+   "dip_bars"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Auf Parallettes, Barren oder den Boden stützen, Arme gestreckt.",
+    "Schultern nach unten drücken.",
+    "Gestreckte Beine anheben, bis sie waagerecht sind.",
+    "Position halten."
+   ],
+   "en": [
+    "Support yourself on parallettes, bars or the floor with straight arms.",
+    "Push your shoulders down.",
+    "Raise your straight legs until horizontal.",
+    "Hold the position."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schultern sinken zu den Ohren.",
+    "Knie beugen sich."
+   ],
+   "en": [
+    "Shoulders sinking to the ears.",
+    "Knees bending."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Mit gebeugten Knien (Tuck) beginnen."
+   ],
+   "en": [
+    "Start with bent knees (tuck)."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-l-sit"
+ },
+ {
+  "id": "sit-up",
+  "name": {
+   "de": "Sit-up",
+   "en": "Sit-up"
+  },
+  "aliases": [
+   "Situps",
+   "Aufrichter"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Rücken legen, Knie gebeugt, Füße flach oder unter einem Halt fixiert.",
+    "Hände vor der Brust kreuzen oder an die Schläfen.",
+    "Oberkörper komplett aufrichten, bis er aufrecht ist.",
+    "Langsam Wirbel für Wirbel zurückrollen."
+   ],
+   "en": [
+    "Lie on your back, knees bent, feet flat or hooked under something.",
+    "Cross your hands over your chest or put them at your temples.",
+    "Sit all the way up until your torso is upright.",
+    "Roll back down slowly one vertebra at a time."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Am Kopf ziehen.",
+    "Fallenlassen beim Zurückgehen."
+   ],
+   "en": [
+    "Pulling on your head.",
+    "Dropping back down."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Hüftbeuger arbeiten stark mit, das ist normal."
+   ],
+   "en": [
+    "Your hip flexors work hard too, that is normal."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-sit-up",
+  "variationOf": "crunch"
+ },
+ {
+  "id": "decline-sit-up",
+  "name": {
+   "de": "Decline Sit-up",
+   "en": "Decline Sit-up"
+  },
+  "aliases": [
+   "Negativ Sit-up",
+   "Schrägbank Sit-up"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "bench"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Auf die Negativbank legen, Füße unter den Polstern fixieren.",
+    "Hände vor der Brust kreuzen oder an die Schläfen.",
+    "Oberkörper komplett aufrichten, bis er aufrecht ist.",
+    "Langsam Wirbel für Wirbel zurückrollen."
+   ],
+   "en": [
+    "Lie on the decline bench with your feet hooked under the pads.",
+    "Cross your hands over your chest or put them at your temples.",
+    "Sit all the way up until your torso is upright.",
+    "Roll back down slowly one vertebra at a time."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Am Kopf ziehen.",
+    "Fallenlassen beim Zurückgehen."
+   ],
+   "en": [
+    "Pulling on your head.",
+    "Dropping back down."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Hüftbeuger arbeiten stark mit, das ist normal."
+   ],
+   "en": [
+    "Your hip flexors work hard too, that is normal."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Anspannen ausatmen, beim Zurückgehen einatmen.",
+   "en": "Exhale as you contract, inhale as you return."
+  },
+  "animationId": "anim-decline-sit-up",
+  "variationOf": "sit-up"
+ },
+ {
+  "id": "copenhagen-plank",
+  "name": {
+   "de": "Copenhagen Plank",
+   "en": "Copenhagen Plank"
+  },
+  "aliases": [
+   "Copenhagen Adduktoren Stütz"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "adductors",
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "abs"
+  ],
+  "equipment": [
+   "bench"
+  ],
+  "difficulty": 2,
+  "unilateral": true,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Seitlich neben eine Bank legen, Ellbogen unter der Schulter.",
+    "Oberes Bein mit der Innenseite des Knies oder Fußes auf die Bank legen.",
+    "Hüfte anheben, bis der Körper gerade ist, das untere Bein hängt frei oder kommt zur Bank.",
+    "Position halten, dann Seite wechseln."
+   ],
+   "en": [
+    "Lie on your side next to a bench, elbow under your shoulder.",
+    "Rest your top leg on the bench by the inside of the knee or foot.",
+    "Lift your hips until your body is straight, the bottom leg hangs free or joins the bench.",
+    "Hold, then switch sides."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte sinkt ab.",
+    "Zu lange Hebel zu früh."
+   ],
+   "en": [
+    "Hips dropping.",
+    "Using the long lever too early."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Knie auf der Bank ist leichter als der Fuß."
+   ],
+   "en": [
+    "Knee on the bench is easier than the foot."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-copenhagen-plank",
+  "variationOf": "side-plank"
+ },
+ {
+  "id": "suitcase-carry",
+  "name": {
+   "de": "Suitcase Carry",
+   "en": "Suitcase Carry"
+  },
+  "aliases": [
+   "Koffertragen",
+   "Einarmiges Tragen"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "carry",
+  "primaryMuscles": [
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "forearms",
+   "traps",
+   "abs"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Eine schwere Kurzhantel oder Kettlebell in eine Hand nehmen.",
+    "Aufrecht stehen, Schultern gerade, nicht zur Gewichtsseite kippen.",
+    "Mit ruhigen Schritten geradeaus gehen.",
+    "Nach der Strecke Hand wechseln."
+   ],
+   "en": [
+    "Hold one heavy dumbbell or kettlebell in one hand.",
+    "Stand tall, shoulders level, do not lean toward the weight.",
+    "Walk forward with steady steps.",
+    "Switch hands after the distance."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oberkörper neigt sich zur Seite.",
+    "Schulter zieht hoch."
+   ],
+   "en": [
+    "Leaning to one side.",
+    "Shrugging the shoulder."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Trainiert besonders die seitliche Bauchmuskulatur."
+   ],
+   "en": [
+    "Especially trains the obliques."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-suitcase-carry",
+  "variationOf": "farmers-walk"
+ },
+ {
+  "id": "stir-the-pot",
+  "name": {
+   "de": "Stir the Pot",
+   "en": "Stir the Pot"
+  },
+  "aliases": [
+   "Topf rühren",
+   "Ball Plank Kreise"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques",
+   "front_delts"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Unterarme auf einen Gymnastikball, Füße hinten, Körper gerade wie in der Plank.",
+    "Bauch und Gesäß fest anspannen.",
+    "Mit den Unterarmen kleine Kreise auf dem Ball beschreiben.",
+    "Nach einigen Kreisen die Richtung wechseln."
+   ],
+   "en": [
+    "Forearms on a stability ball, feet back, body straight like a plank.",
+    "Brace your abs and glutes hard.",
+    "Make small circles on the ball with your forearms.",
+    "Switch direction after a few circles."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte hängt durch.",
+    "Zu große Kreise."
+   ],
+   "en": [
+    "Sagging hips.",
+    "Circles too big."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Kleine Kreise reichen, die Spannung ist enorm."
+   ],
+   "en": [
+    "Small circles are enough, the tension is huge."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-stir-the-pot",
+  "variationOf": "plank"
+ }
+]

@@ -1,0 +1,419 @@
+[
+ {
+  "id": "standing-calf-raise-machine",
+  "name": {
+   "de": "Wadenheben stehend (Maschine)",
+   "en": "Standing Calf Raise Machine"
+  },
+  "aliases": [
+   "Wadenheben",
+   "Calf Raise",
+   "Wadenheben stehend"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Schultern unter die Polster, Fußballen auf die Kante, Beine fast gestreckt.",
+    "Fersen so tief wie möglich absenken, bis du eine Dehnung in der Wade spürst.",
+    "Auf die Fußballen hochdrücken, so hoch es geht.",
+    "Oben eine Sekunde halten.",
+    "Langsam wieder absenken."
+   ],
+   "en": [
+    "Shoulders under the pads, balls of your feet on the edge, legs almost straight.",
+    "Lower your heels as far as possible until you feel a calf stretch.",
+    "Push up onto the balls of your feet as high as you can.",
+    "Hold for one second at the top.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen ohne Pause.",
+    "Nur halber Bewegungsweg.",
+    "Knie beugen und mitdrücken."
+   ],
+   "en": [
+    "Bouncing without a pause.",
+    "Only half range of motion.",
+    "Bending the knees to help."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsame Wiederholungen mit Pause oben und unten wirken am besten."
+   ],
+   "en": [
+    "Slow reps with a pause at top and bottom work best."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-standing-calf-raise-machine"
+ },
+ {
+  "id": "seated-calf-raise",
+  "name": {
+   "de": "Wadenheben sitzend",
+   "en": "Seated Calf Raise"
+  },
+  "aliases": [
+   "Sitzendes Wadenheben"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Hinsetzen, Polster auf den Knien, Fußballen auf der Kante.",
+    "Fersen so tief wie möglich absenken, bis du eine Dehnung in der Wade spürst.",
+    "Auf die Fußballen hochdrücken, so hoch es geht.",
+    "Oben eine Sekunde halten.",
+    "Langsam wieder absenken."
+   ],
+   "en": [
+    "Sit with the pad on your knees and the balls of your feet on the edge.",
+    "Lower your heels as far as possible until you feel a calf stretch.",
+    "Push up onto the balls of your feet as high as you can.",
+    "Hold for one second at the top.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen ohne Pause.",
+    "Nur halber Bewegungsweg.",
+    "Knie beugen und mitdrücken."
+   ],
+   "en": [
+    "Bouncing without a pause.",
+    "Only half range of motion.",
+    "Bending the knees to help."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Mit gebeugtem Knie arbeitet vor allem der tiefe Wadenmuskel."
+   ],
+   "en": [
+    "With bent knees the deeper calf muscle does most of the work."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-seated-calf-raise",
+  "variationOf": "standing-calf-raise-machine"
+ },
+ {
+  "id": "leg-press-calf-raise",
+  "name": {
+   "de": "Wadenheben an der Beinpresse",
+   "en": "Leg Press Calf Raise"
+  },
+  "aliases": [
+   "Beinpresse Wadenheben"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   12,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "In die Beinpresse setzen, nur die Fußballen auf den unteren Rand der Plattform.",
+    "Fersen so tief wie möglich absenken, bis du eine Dehnung in der Wade spürst.",
+    "Auf die Fußballen hochdrücken, so hoch es geht.",
+    "Oben eine Sekunde halten.",
+    "Langsam wieder absenken."
+   ],
+   "en": [
+    "Sit in the leg press with only the balls of your feet on the bottom edge of the platform.",
+    "Lower your heels as far as possible until you feel a calf stretch.",
+    "Push up onto the balls of your feet as high as you can.",
+    "Hold for one second at the top.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen ohne Pause.",
+    "Nur halber Bewegungsweg.",
+    "Knie beugen und mitdrücken."
+   ],
+   "en": [
+    "Bouncing without a pause.",
+    "Only half range of motion.",
+    "Bending the knees to help."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Sicherung eingehängt lassen, falls du abrutschst."
+   ],
+   "en": [
+    "Keep the safety engaged in case your feet slip."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-leg-press-calf-raise",
+  "variationOf": "standing-calf-raise-machine"
+ },
+ {
+  "id": "single-leg-dumbbell-calf-raise",
+  "name": {
+   "de": "Wadenheben einbeinig (Kurzhantel)",
+   "en": "Single-Leg Dumbbell Calf Raise"
+  },
+  "aliases": [
+   "Einbeiniges Wadenheben"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Auf einer Stufe einbeinig stehen, Kurzhantel in der Hand der gleichen Seite, mit der anderen Hand festhalten.",
+    "Fersen so tief wie möglich absenken, bis du eine Dehnung in der Wade spürst.",
+    "Auf die Fußballen hochdrücken, so hoch es geht.",
+    "Oben eine Sekunde halten.",
+    "Langsam wieder absenken."
+   ],
+   "en": [
+    "Stand on one leg on a step, dumbbell in the same-side hand, hold on with the other hand.",
+    "Lower your heels as far as possible until you feel a calf stretch.",
+    "Push up onto the balls of your feet as high as you can.",
+    "Hold for one second at the top.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen ohne Pause.",
+    "Nur halber Bewegungsweg.",
+    "Knie beugen und mitdrücken."
+   ],
+   "en": [
+    "Bouncing without a pause.",
+    "Only half range of motion.",
+    "Bending the knees to help."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsame Wiederholungen mit Pause oben und unten wirken am besten."
+   ],
+   "en": [
+    "Slow reps with a pause at top and bottom work best."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-single-leg-dumbbell-calf-raise",
+  "variationOf": "standing-calf-raise-machine"
+ },
+ {
+  "id": "smith-machine-calf-raise",
+  "name": {
+   "de": "Smith-Wadenheben",
+   "en": "Smith Machine Calf Raise"
+  },
+  "aliases": [
+   "Multipresse Wadenheben"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "smith_machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Stange der Multipresse auf den oberen Rücken, Fußballen auf eine Scheibe oder Stufe.",
+    "Fersen so tief wie möglich absenken, bis du eine Dehnung in der Wade spürst.",
+    "Auf die Fußballen hochdrücken, so hoch es geht.",
+    "Oben eine Sekunde halten.",
+    "Langsam wieder absenken."
+   ],
+   "en": [
+    "Smith bar on your upper back, balls of your feet on a plate or step.",
+    "Lower your heels as far as possible until you feel a calf stretch.",
+    "Push up onto the balls of your feet as high as you can.",
+    "Hold for one second at the top.",
+    "Lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Wippen ohne Pause.",
+    "Nur halber Bewegungsweg.",
+    "Knie beugen und mitdrücken."
+   ],
+   "en": [
+    "Bouncing without a pause.",
+    "Only half range of motion.",
+    "Bending the knees to help."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsame Wiederholungen mit Pause oben und unten wirken am besten."
+   ],
+   "en": [
+    "Slow reps with a pause at top and bottom work best."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-smith-machine-calf-raise",
+  "variationOf": "standing-calf-raise-machine"
+ },
+ {
+  "id": "tibialis-raise",
+  "name": {
+   "de": "Tibialis Raise",
+   "en": "Tibialis Raise"
+  },
+  "aliases": [
+   "Schienbeinheben",
+   "Tib Raise"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   15,
+   25
+  ],
+  "instructions": {
+   "de": [
+    "Mit dem Rücken an eine Wand lehnen, Füße etwa 30 cm vor der Wand.",
+    "Beine gestreckt, Fersen am Boden.",
+    "Zehen so weit wie möglich Richtung Schienbein ziehen.",
+    "Kurz halten und langsam absenken."
+   ],
+   "en": [
+    "Lean your back against a wall with your feet about 30 cm in front of it.",
+    "Legs straight, heels on the floor.",
+    "Pull your toes up toward your shins as far as you can.",
+    "Hold briefly and lower slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu nah an der Wand, dann ist es zu leicht.",
+    "Schnelles Wippen."
+   ],
+   "en": [
+    "Standing too close to the wall, which makes it too easy.",
+    "Fast bouncing."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Stärkt das Schienbein und kann bei Lauf-Schienbeinschmerzen helfen."
+   ],
+   "en": [
+    "Strengthens the shin and can help runners with shin pain."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-tibialis-raise"
+ }
+]

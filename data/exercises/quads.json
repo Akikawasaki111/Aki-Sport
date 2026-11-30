@@ -1,0 +1,1812 @@
+[
+ {
+  "id": "barbell-back-squat",
+  "name": {
+   "de": "Kniebeuge (Langhantel, High Bar)",
+   "en": "Barbell Back Squat (High Bar)"
+  },
+  "aliases": [
+   "Kniebeuge",
+   "Squat",
+   "Back Squat",
+   "High Bar Squat",
+   "Kniebeugen"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   5,
+   8
+  ],
+  "instructions": {
+   "de": [
+    "Langhantel hoch auf den oberen Trapezmuskel legen und aus dem Rack heben.",
+    "Füße etwa schulterbreit, Zehen leicht nach außen.",
+    "Tief einatmen, Rumpf anspannen.",
+    "Hüfte nach hinten unten senken, Knie folgen der Richtung der Zehen.",
+    "Mindestens bis die Oberschenkel waagerecht sind, Rücken bleibt gerade.",
+    "Aus der Mitte des Fußes kraftvoll nach oben drücken."
+   ],
+   "en": [
+    "Place the bar high on your upper traps and unrack it.",
+    "Feet about shoulder-width, toes turned out slightly.",
+    "Take a deep breath and brace your core.",
+    "Sit your hips back and down, knees tracking over your toes.",
+    "Go at least until your thighs are parallel, back stays flat.",
+    "Drive up powerfully through your midfoot."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Knie fallen nach innen.",
+    "Fersen heben ab.",
+    "Runder Rücken in der Tiefe.",
+    "Hüfte steigt schneller als die Brust."
+   ],
+   "en": [
+    "Knees caving in.",
+    "Heels lifting.",
+    "Rounded back at the bottom.",
+    "Hips rising faster than the chest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Drücke die Knie aktiv nach außen."
+   ],
+   "en": [
+    "Actively push your knees out."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-barbell-back-squat"
+ },
+ {
+  "id": "low-bar-back-squat",
+  "name": {
+   "de": "Kniebeuge (Langhantel, Low Bar)",
+   "en": "Low-Bar Back Squat"
+  },
+  "aliases": [
+   "Low Bar Squat",
+   "Low Bar Kniebeuge"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "glutes",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   3,
+   6
+  ],
+  "instructions": {
+   "de": [
+    "Langhantel tiefer auf die hinteren Schultern legen, Griff etwas enger.",
+    "Füße etwa schulterbreit, Zehen leicht nach außen.",
+    "Tief einatmen, Rumpf anspannen.",
+    "Hüfte nach hinten unten senken, Knie folgen der Richtung der Zehen.",
+    "Mindestens bis die Oberschenkel waagerecht sind, Rücken bleibt gerade.",
+    "Aus der Mitte des Fußes kraftvoll nach oben drücken."
+   ],
+   "en": [
+    "Place the bar lower across your rear delts, grip a bit narrower.",
+    "Feet about shoulder-width, toes turned out slightly.",
+    "Take a deep breath and brace your core.",
+    "Sit your hips back and down, knees tracking over your toes.",
+    "Go at least until your thighs are parallel, back stays flat.",
+    "Drive up powerfully through your midfoot."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Knie fallen nach innen.",
+    "Fersen heben ab.",
+    "Runder Rücken in der Tiefe.",
+    "Hüfte steigt schneller als die Brust."
+   ],
+   "en": [
+    "Knees caving in.",
+    "Heels lifting.",
+    "Rounded back at the bottom.",
+    "Hips rising faster than the chest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Der Oberkörper neigt sich stärker vor, das ist bei Low Bar normal."
+   ],
+   "en": [
+    "Your torso leans further forward, which is normal for low bar."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-low-bar-back-squat",
+  "variationOf": "barbell-back-squat"
+ },
+ {
+  "id": "front-squat",
+  "name": {
+   "de": "Frontkniebeuge",
+   "en": "Front Squat"
+  },
+  "aliases": [
+   "Frontkniebeuge",
+   "Front Squat",
+   "Frontsquat"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "upper_back",
+   "abs"
+  ],
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   4,
+   8
+  ],
+  "instructions": {
+   "de": [
+    "Langhantel vorn auf die Schultern legen, Ellbogen hoch nach vorn.",
+    "Füße etwa schulterbreit, Zehen leicht nach außen.",
+    "Tief einatmen, Rumpf anspannen.",
+    "Hüfte nach hinten unten senken, Knie folgen der Richtung der Zehen.",
+    "Mindestens bis die Oberschenkel waagerecht sind, Rücken bleibt gerade.",
+    "Aus der Mitte des Fußes kraftvoll nach oben drücken."
+   ],
+   "en": [
+    "Rest the bar on the front of your shoulders, elbows high and forward.",
+    "Feet about shoulder-width, toes turned out slightly.",
+    "Take a deep breath and brace your core.",
+    "Sit your hips back and down, knees tracking over your toes.",
+    "Go at least until your thighs are parallel, back stays flat.",
+    "Drive up powerfully through your midfoot."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Knie fallen nach innen.",
+    "Fersen heben ab.",
+    "Runder Rücken in der Tiefe.",
+    "Hüfte steigt schneller als die Brust."
+   ],
+   "en": [
+    "Knees caving in.",
+    "Heels lifting.",
+    "Rounded back at the bottom.",
+    "Hips rising faster than the chest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ellbogen oben halten, sonst rollt die Stange nach vorn."
+   ],
+   "en": [
+    "Keep your elbows up or the bar rolls forward."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-front-squat",
+  "variationOf": "barbell-back-squat"
+ },
+ {
+  "id": "goblet-squat",
+  "name": {
+   "de": "Goblet Squat",
+   "en": "Goblet Squat"
+  },
+  "aliases": [
+   "Goblet Kniebeuge",
+   "Kelch Kniebeuge"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "abs",
+   "adductors"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Kurzhantel oder Kettlebell senkrecht vor der Brust halten.",
+    "Füße etwa schulterbreit, Zehen leicht nach außen.",
+    "Tief einatmen, Rumpf anspannen.",
+    "Hüfte nach hinten unten senken, Knie folgen der Richtung der Zehen.",
+    "Mindestens bis die Oberschenkel waagerecht sind, Rücken bleibt gerade.",
+    "Aus der Mitte des Fußes kraftvoll nach oben drücken."
+   ],
+   "en": [
+    "Hold a dumbbell or kettlebell vertically in front of your chest.",
+    "Feet about shoulder-width, toes turned out slightly.",
+    "Take a deep breath and brace your core.",
+    "Sit your hips back and down, knees tracking over your toes.",
+    "Go at least until your thighs are parallel, back stays flat.",
+    "Drive up powerfully through your midfoot."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Knie fallen nach innen.",
+    "Fersen heben ab.",
+    "Runder Rücken in der Tiefe.",
+    "Hüfte steigt schneller als die Brust."
+   ],
+   "en": [
+    "Knees caving in.",
+    "Heels lifting.",
+    "Rounded back at the bottom.",
+    "Hips rising faster than the chest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ideal, um die Kniebeuge zu lernen."
+   ],
+   "en": [
+    "Ideal for learning the squat."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-goblet-squat",
+  "variationOf": "barbell-back-squat"
+ },
+ {
+  "id": "zercher-squat",
+  "name": {
+   "de": "Zercher Squat",
+   "en": "Zercher Squat"
+  },
+  "aliases": [
+   "Zercher Kniebeuge"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "upper_back",
+   "abs",
+   "biceps"
+  ],
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   5,
+   8
+  ],
+  "instructions": {
+   "de": [
+    "Langhantel in die Armbeugen legen, Hände vor der Brust verschränken.",
+    "Füße etwa schulterbreit, Zehen leicht nach außen.",
+    "Tief einatmen, Rumpf anspannen.",
+    "Hüfte nach hinten unten senken, Knie folgen der Richtung der Zehen.",
+    "Mindestens bis die Oberschenkel waagerecht sind, Rücken bleibt gerade.",
+    "Aus der Mitte des Fußes kraftvoll nach oben drücken."
+   ],
+   "en": [
+    "Cradle the bar in the crook of your elbows, hands together in front of your chest.",
+    "Feet about shoulder-width, toes turned out slightly.",
+    "Take a deep breath and brace your core.",
+    "Sit your hips back and down, knees tracking over your toes.",
+    "Go at least until your thighs are parallel, back stays flat.",
+    "Drive up powerfully through your midfoot."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Knie fallen nach innen.",
+    "Fersen heben ab.",
+    "Runder Rücken in der Tiefe.",
+    "Hüfte steigt schneller als die Brust."
+   ],
+   "en": [
+    "Knees caving in.",
+    "Heels lifting.",
+    "Rounded back at the bottom.",
+    "Hips rising faster than the chest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Ein Polster um die Stange schont die Armbeugen."
+   ],
+   "en": [
+    "A pad on the bar spares your elbow creases."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-zercher-squat",
+  "variationOf": "barbell-back-squat"
+ },
+ {
+  "id": "smith-machine-squat",
+  "name": {
+   "de": "Kniebeuge (Multipresse)",
+   "en": "Smith Machine Squat"
+  },
+  "aliases": [
+   "Smith Kniebeuge",
+   "Multipresse Kniebeuge"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "equipment": [
+   "smith_machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Stange der Multipresse auf den oberen Rücken legen, Füße etwas vor der Stange.",
+    "Füße schulterbreit auf der Plattform, Rücken fest an der Lehne.",
+    "Sicherung lösen und kontrolliert in die Tiefe gehen.",
+    "Bis die Oberschenkel mindestens waagerecht sind.",
+    "Über die ganze Fußsohle nach oben drücken, Knie nicht ganz durchstrecken."
+   ],
+   "en": [
+    "Place the Smith bar on your upper back with your feet slightly in front of it.",
+    "Feet shoulder-width on the platform, back firmly against the pad.",
+    "Release the safety and lower under control.",
+    "Go until your thighs are at least parallel.",
+    "Press up through your whole foot without locking your knees hard."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Gesäß löst sich unten von der Lehne.",
+    "Knie fallen nach innen."
+   ],
+   "en": [
+    "Hips lifting off the pad at the bottom.",
+    "Knees caving in."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Fußposition variieren, um den Schwerpunkt zu verändern."
+   ],
+   "en": [
+    "Change your foot position to shift the emphasis."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-smith-machine-squat",
+  "variationOf": "barbell-back-squat"
+ },
+ {
+  "id": "hack-squat",
+  "name": {
+   "de": "Hackenschmidt-Kniebeuge",
+   "en": "Hack Squat"
+  },
+  "aliases": [
+   "Hackenschmidt",
+   "Hack Squat",
+   "Hackenschmidt Kniebeuge"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "adductors"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Rücken an das Polster der Hackenschmidt-Maschine, Schultern unter die Polster.",
+    "Füße schulterbreit auf der Plattform, Rücken fest an der Lehne.",
+    "Sicherung lösen und kontrolliert in die Tiefe gehen.",
+    "Bis die Oberschenkel mindestens waagerecht sind.",
+    "Über die ganze Fußsohle nach oben drücken, Knie nicht ganz durchstrecken."
+   ],
+   "en": [
+    "Back against the hack squat pad, shoulders under the pads.",
+    "Feet shoulder-width on the platform, back firmly against the pad.",
+    "Release the safety and lower under control.",
+    "Go until your thighs are at least parallel.",
+    "Press up through your whole foot without locking your knees hard."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Gesäß löst sich unten von der Lehne.",
+    "Knie fallen nach innen."
+   ],
+   "en": [
+    "Hips lifting off the pad at the bottom.",
+    "Knees caving in."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Fußposition variieren, um den Schwerpunkt zu verändern."
+   ],
+   "en": [
+    "Change your foot position to shift the emphasis."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-hack-squat",
+  "variationOf": "barbell-back-squat"
+ },
+ {
+  "id": "leg-press-45",
+  "name": {
+   "de": "Beinpresse 45°",
+   "en": "45° Leg Press"
+  },
+  "aliases": [
+   "Beinpresse",
+   "Leg Press",
+   "Beinpresse schräg"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Auf die Beinpresse setzen, Rücken und Gesäß fest am Polster.",
+    "Füße schulterbreit in die Mitte der Plattform.",
+    "Sicherung lösen und die Plattform kontrolliert absenken, bis die Knie etwa 90° gebeugt sind.",
+    "Über die ganze Fußsohle zurückdrücken.",
+    "Oben die Knie nicht durchdrücken."
+   ],
+   "en": [
+    "Sit in the leg press with your back and hips firmly against the pad.",
+    "Place your feet shoulder-width in the middle of the platform.",
+    "Release the safety and lower the platform under control until your knees are about 90°.",
+    "Press back up through your whole foot.",
+    "Do not lock your knees at the top."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Gesäß rollt unten vom Polster.",
+    "Knie schnappen oben durch.",
+    "Knie fallen nach innen."
+   ],
+   "en": [
+    "Hips rolling off the pad at the bottom.",
+    "Snapping the knees straight at the top.",
+    "Knees caving in."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Füße weiter oben betonen Gesäß und Beinbeuger, weiter unten die Oberschenkelvorderseite."
+   ],
+   "en": [
+    "Feet higher target glutes and hamstrings, lower targets the quads."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-leg-press-45"
+ },
+ {
+  "id": "horizontal-leg-press",
+  "name": {
+   "de": "Beinpresse horizontal",
+   "en": "Horizontal Leg Press"
+  },
+  "aliases": [
+   "Sitzende Beinpresse",
+   "Seated Leg Press"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Auf die Beinpresse setzen, Rücken und Gesäß fest am Polster.",
+    "Füße schulterbreit in die Mitte der Plattform.",
+    "Sicherung lösen und die Plattform kontrolliert absenken, bis die Knie etwa 90° gebeugt sind.",
+    "Über die ganze Fußsohle zurückdrücken.",
+    "Oben die Knie nicht durchdrücken."
+   ],
+   "en": [
+    "Sit in the leg press with your back and hips firmly against the pad.",
+    "Place your feet shoulder-width in the middle of the platform.",
+    "Release the safety and lower the platform under control until your knees are about 90°.",
+    "Press back up through your whole foot.",
+    "Do not lock your knees at the top."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Gesäß rollt unten vom Polster.",
+    "Knie schnappen oben durch.",
+    "Knie fallen nach innen."
+   ],
+   "en": [
+    "Hips rolling off the pad at the bottom.",
+    "Snapping the knees straight at the top.",
+    "Knees caving in."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Füße weiter oben betonen Gesäß und Beinbeuger, weiter unten die Oberschenkelvorderseite."
+   ],
+   "en": [
+    "Feet higher target glutes and hamstrings, lower targets the quads."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-horizontal-leg-press",
+  "variationOf": "leg-press-45"
+ },
+ {
+  "id": "leg-extension",
+  "name": {
+   "de": "Beinstrecker",
+   "en": "Leg Extension"
+  },
+  "aliases": [
+   "Beinstrecker",
+   "Leg Extension",
+   "Beinstreckmaschine"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Lehne so einstellen, dass die Knie auf Höhe der Drehachse liegen.",
+    "Polster vorn knapp über den Knöcheln.",
+    "Beine strecken, bis sie gerade sind.",
+    "Oben kurz die Oberschenkelvorderseite anspannen.",
+    "Langsam zurück."
+   ],
+   "en": [
+    "Adjust the backrest so your knees line up with the pivot.",
+    "Front pad just above your ankles.",
+    "Extend your legs until straight.",
+    "Squeeze your quads briefly at the top.",
+    "Return slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit Schwung hochkicken.",
+    "Gesäß hebt vom Sitz ab."
+   ],
+   "en": [
+    "Kicking up with momentum.",
+    "Hips lifting off the seat."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsame Rückbewegung verstärkt den Trainingsreiz."
+   ],
+   "en": [
+    "A slow lowering phase increases the stimulus."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-leg-extension"
+ },
+ {
+  "id": "bulgarian-split-squat",
+  "name": {
+   "de": "Bulgarische Split-Kniebeuge",
+   "en": "Bulgarian Split Squat"
+  },
+  "aliases": [
+   "Bulgarian Split Squat",
+   "Bulgarische Kniebeuge",
+   "BSS"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "difficulty": 2,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Mit dem Rücken zu einer Bank stehen, Kurzhanteln in den Händen.",
+    "Einen Fuß hinter dir mit dem Spann auf die Bank legen, vorderer Fuß weit genug vorn.",
+    "Beide Knie beugen, bis das hintere Knie knapp über dem Boden ist.",
+    "Vorderes Knie bleibt über dem Fuß, Oberkörper aufrecht.",
+    "Über das vordere Bein nach oben drücken."
+   ],
+   "en": [
+    "Stand with your back to a bench, dumbbells in your hands.",
+    "Rest the top of one foot on the bench behind you, front foot far enough forward.",
+    "Bend both knees until the back knee is just above the floor.",
+    "Front knee stays over the foot, torso upright.",
+    "Drive up through the front leg."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Vorderes Knie fällt nach innen.",
+    "Zu kurzer Schritt, die Ferse hebt ab.",
+    "Oberkörper kippt nach vorn."
+   ],
+   "en": [
+    "Front knee caving in.",
+    "Step too short so the heel lifts.",
+    "Torso tipping forward."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Halte dich zu Beginn für das Gleichgewicht irgendwo fest."
+   ],
+   "en": [
+    "Hold onto something for balance at first."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-bulgarian-split-squat",
+  "variationOf": "split-squat"
+ },
+ {
+  "id": "split-squat",
+  "name": {
+   "de": "Split Squat",
+   "en": "Split Squat"
+  },
+  "aliases": [
+   "Split Squat",
+   "Statische Ausfallschritte"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Kurzhanteln in den Händen.",
+    "Einen großen Schritt nach vorn machen und die Füße dort lassen.",
+    "Beide Knie beugen, bis das hintere Knie knapp über dem Boden ist.",
+    "Vorderes Knie bleibt über dem Fuß, Oberkörper aufrecht.",
+    "Über das vordere Bein nach oben drücken, die Füße bleiben stehen."
+   ],
+   "en": [
+    "Stand tall with dumbbells in your hands.",
+    "Take a big step forward and keep your feet there.",
+    "Bend both knees until the back knee is just above the floor.",
+    "Front knee stays over the foot, torso upright.",
+    "Drive up through the front leg, feet stay in place."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Vorderes Knie fällt nach innen.",
+    "Zu kurzer Schritt, die Ferse hebt ab.",
+    "Oberkörper kippt nach vorn."
+   ],
+   "en": [
+    "Front knee caving in.",
+    "Step too short so the heel lifts.",
+    "Torso tipping forward."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Halte dich zu Beginn für das Gleichgewicht irgendwo fest."
+   ],
+   "en": [
+    "Hold onto something for balance at first."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-split-squat"
+ },
+ {
+  "id": "forward-lunge",
+  "name": {
+   "de": "Ausfallschritte vorwärts",
+   "en": "Forward Lunge"
+  },
+  "aliases": [
+   "Ausfallschritte",
+   "Lunges",
+   "Ausfallschritt"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Kurzhanteln in den Händen oder ohne Gewicht.",
+    "Einen großen Schritt nach vorn machen.",
+    "Beide Knie beugen, bis das hintere Knie knapp über dem Boden ist.",
+    "Vorderes Knie bleibt über dem Fuß, Oberkörper aufrecht.",
+    "Über das vordere Bein kraftvoll zurück in den Stand drücken."
+   ],
+   "en": [
+    "Stand tall with dumbbells in your hands or bodyweight only.",
+    "Take a big step forward.",
+    "Bend both knees until the back knee is just above the floor.",
+    "Front knee stays over the foot, torso upright.",
+    "Push back powerfully through the front leg to standing."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Vorderes Knie fällt nach innen.",
+    "Zu kurzer Schritt, die Ferse hebt ab.",
+    "Oberkörper kippt nach vorn."
+   ],
+   "en": [
+    "Front knee caving in.",
+    "Step too short so the heel lifts.",
+    "Torso tipping forward."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Halte dich zu Beginn für das Gleichgewicht irgendwo fest."
+   ],
+   "en": [
+    "Hold onto something for balance at first."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-forward-lunge",
+  "variationOf": "split-squat"
+ },
+ {
+  "id": "reverse-lunge",
+  "name": {
+   "de": "Ausfallschritte rückwärts",
+   "en": "Reverse Lunge"
+  },
+  "aliases": [
+   "Reverse Lunge",
+   "Rückwärts Ausfallschritt"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "glutes",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Kurzhanteln in den Händen.",
+    "Einen großen Schritt nach hinten machen.",
+    "Beide Knie beugen, bis das hintere Knie knapp über dem Boden ist.",
+    "Vorderes Knie bleibt über dem Fuß, Oberkörper aufrecht.",
+    "Über das vordere Bein zurück in den Stand ziehen."
+   ],
+   "en": [
+    "Stand tall with dumbbells in your hands.",
+    "Take a big step backward.",
+    "Bend both knees until the back knee is just above the floor.",
+    "Front knee stays over the foot, torso upright.",
+    "Pull yourself back to standing through the front leg."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Vorderes Knie fällt nach innen.",
+    "Zu kurzer Schritt, die Ferse hebt ab.",
+    "Oberkörper kippt nach vorn."
+   ],
+   "en": [
+    "Front knee caving in.",
+    "Step too short so the heel lifts.",
+    "Torso tipping forward."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Halte dich zu Beginn für das Gleichgewicht irgendwo fest."
+   ],
+   "en": [
+    "Hold onto something for balance at first."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-reverse-lunge",
+  "variationOf": "forward-lunge"
+ },
+ {
+  "id": "walking-lunge",
+  "name": {
+   "de": "Gehende Ausfallschritte",
+   "en": "Walking Lunge"
+  },
+  "aliases": [
+   "Walking Lunges",
+   "Gehende Lunges"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 2,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, Kurzhanteln in den Händen, genug Platz nach vorn.",
+    "Einen großen Schritt nach vorn machen.",
+    "Beide Knie beugen, bis das hintere Knie knapp über dem Boden ist.",
+    "Vorderes Knie bleibt über dem Fuß, Oberkörper aufrecht.",
+    "Mit dem hinteren Bein direkt in den nächsten Schritt nach vorn gehen."
+   ],
+   "en": [
+    "Stand tall with dumbbells, with enough space ahead.",
+    "Take a big step forward.",
+    "Bend both knees until the back knee is just above the floor.",
+    "Front knee stays over the foot, torso upright.",
+    "Bring the back leg straight through into the next step."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Vorderes Knie fällt nach innen.",
+    "Zu kurzer Schritt, die Ferse hebt ab.",
+    "Oberkörper kippt nach vorn."
+   ],
+   "en": [
+    "Front knee caving in.",
+    "Step too short so the heel lifts.",
+    "Torso tipping forward."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Halte dich zu Beginn für das Gleichgewicht irgendwo fest."
+   ],
+   "en": [
+    "Hold onto something for balance at first."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-walking-lunge",
+  "variationOf": "forward-lunge"
+ },
+ {
+  "id": "lateral-lunge",
+  "name": {
+   "de": "Seitliche Ausfallschritte (Lateral Lunge)",
+   "en": "Lateral Lunge"
+  },
+  "aliases": [
+   "Lateral Lunge",
+   "Seitlicher Ausfallschritt",
+   "Side Lunge"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "adductors",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Breit stehen, Zehen nach vorn oder leicht außen.",
+    "Gewicht auf ein Bein verlagern und dieses beugen, Hüfte nach hinten.",
+    "Das andere Bein bleibt gestreckt, beide Füße flach am Boden.",
+    "Über das gebeugte Bein zurück in die Mitte drücken.",
+    "Seiten abwechseln oder Satz pro Seite."
+   ],
+   "en": [
+    "Stand wide, toes forward or slightly out.",
+    "Shift your weight onto one leg and bend it, hips back.",
+    "The other leg stays straight, both feet flat.",
+    "Push back to the middle through the bent leg.",
+    "Alternate sides or do one side per set."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Knie zeigt nach innen.",
+    "Ferse des gebeugten Beins hebt ab."
+   ],
+   "en": [
+    "Knee pointing inward.",
+    "Heel of the bent leg lifting."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Dehnt gleichzeitig die Adduktoren des gestreckten Beins."
+   ],
+   "en": [
+    "Also stretches the adductors of the straight leg."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-lateral-lunge"
+ },
+ {
+  "id": "box-step-up",
+  "name": {
+   "de": "Step-ups (Box)",
+   "en": "Box Step-up"
+  },
+  "aliases": [
+   "Step-ups",
+   "Aufsteiger",
+   "Step Up"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "calves"
+  ],
+  "equipment": [
+   "box",
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Vor eine stabile Box oder Bank stellen, Kurzhanteln in den Händen.",
+    "Einen Fuß komplett auf die Box setzen.",
+    "Über das obere Bein hochdrücken, bis du aufrecht auf der Box stehst.",
+    "Das hintere Bein nur mitnehmen, nicht abdrücken.",
+    "Kontrolliert wieder absteigen."
+   ],
+   "en": [
+    "Stand in front of a sturdy box or bench, holding dumbbells.",
+    "Place one whole foot on the box.",
+    "Drive up through the top leg until you stand tall on the box.",
+    "Only bring the trailing leg along, do not push off with it.",
+    "Step back down under control."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Mit dem hinteren Bein abspringen.",
+    "Box zu hoch, die Hüfte kippt."
+   ],
+   "en": [
+    "Pushing off with the back leg.",
+    "Box too high so the hip tilts."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Kniehöhe der Box ist ein guter Start."
+   ],
+   "en": [
+    "A box at knee height is a good start."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-box-step-up"
+ },
+ {
+  "id": "pistol-squat",
+  "name": {
+   "de": "Pistol Squat",
+   "en": "Pistol Squat"
+  },
+  "aliases": [
+   "Pistol",
+   "Einbeinige Kniebeuge"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "abs",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "unilateral": true,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   3,
+   8
+  ],
+  "instructions": {
+   "de": [
+    "Auf einem Bein stehen, das andere Bein gestreckt nach vorn.",
+    "Arme nach vorn als Gegengewicht.",
+    "Langsam auf dem Standbein in die tiefe Hocke gehen.",
+    "Ferse bleibt am Boden, Knie über dem Fuß.",
+    "Kraftvoll zurück nach oben drücken."
+   ],
+   "en": [
+    "Stand on one leg with the other leg straight in front.",
+    "Arms forward as a counterweight.",
+    "Lower slowly into a deep squat on the standing leg.",
+    "Keep the heel down and the knee over the foot.",
+    "Drive back up powerfully."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ferse hebt ab.",
+    "Knie fällt nach innen.",
+    "Unten fallen lassen."
+   ],
+   "en": [
+    "Heel lifting.",
+    "Knee caving in.",
+    "Dropping into the bottom."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Zum Lernen auf eine Box setzen und wieder aufstehen."
+   ],
+   "en": [
+    "To learn it, squat down to a box and stand back up."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-pistol-squat"
+ },
+ {
+  "id": "sissy-squat",
+  "name": {
+   "de": "Sissy Squat",
+   "en": "Sissy Squat"
+  },
+  "aliases": [
+   "Sissy Kniebeuge"
+  ],
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, mit einer Hand an einer Stange oder Wand festhalten.",
+    "Auf die Fußballen gehen.",
+    "Knie nach vorn schieben und den Körper nach hinten lehnen, Hüfte bleibt gestreckt.",
+    "So weit absenken, wie es kontrolliert geht.",
+    "Über die Oberschenkelvorderseite zurück nach oben."
+   ],
+   "en": [
+    "Stand tall and hold a post or wall with one hand.",
+    "Rise onto the balls of your feet.",
+    "Push your knees forward and lean back, keeping your hips extended.",
+    "Lower as far as you can control.",
+    "Return to the top using your quads."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Hüfte knickt ein, dann wird es eine normale Kniebeuge.",
+    "Zu schnell zu tief bei empfindlichen Knien."
+   ],
+   "en": [
+    "Bending at the hips so it turns into a normal squat.",
+    "Going too deep too fast with sensitive knees."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Langsam herantasten, die Übung ist sehr knieintensiv."
+   ],
+   "en": [
+    "Ease into it, it is very demanding on the knees."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-sissy-squat"
+ },
+ {
+  "id": "wall-sit",
+  "name": {
+   "de": "Wall Sit",
+   "en": "Wall Sit"
+  },
+  "aliases": [
+   "Wandsitzen",
+   "Stuhl an der Wand"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "time",
+  "defaultSets": 3,
+  "defaultRepRange": null,
+  "instructions": {
+   "de": [
+    "Mit dem Rücken an eine Wand lehnen.",
+    "Füße etwa einen halben Meter vor die Wand setzen.",
+    "An der Wand hinunterrutschen, bis Knie und Hüfte etwa 90° gebeugt sind.",
+    "Rücken flach an der Wand, Gewicht auf den Fersen.",
+    "Position halten."
+   ],
+   "en": [
+    "Lean your back against a wall.",
+    "Place your feet about half a meter in front of the wall.",
+    "Slide down until your knees and hips are bent about 90°.",
+    "Back flat on the wall, weight on your heels.",
+    "Hold the position."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Knie vor den Zehen.",
+    "Hände auf den Oberschenkeln abstützen."
+   ],
+   "en": [
+    "Knees in front of the toes.",
+    "Resting your hands on your thighs."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Mit einer Scheibe auf den Oberschenkeln wird es schwerer."
+   ],
+   "en": [
+    "A plate on your thighs makes it harder."
+   ]
+  },
+  "breathing": {
+   "de": "Ruhig und gleichmäßig weiteratmen. Die Luft nicht anhalten.",
+   "en": "Keep breathing slowly and evenly. Do not hold your breath."
+  },
+  "animationId": "anim-wall-sit"
+ },
+ {
+  "id": "box-squat",
+  "name": {
+   "de": "Box Squat",
+   "en": "Box Squat"
+  },
+  "aliases": [
+   "Box Kniebeuge",
+   "Kniebeuge auf Box"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "glutes",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell",
+   "rack",
+   "box"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   3,
+   6
+  ],
+  "instructions": {
+   "de": [
+    "Langhantel auf den oberen Rücken legen, eine Box steht auf Kniehöhe hinter dir.",
+    "Füße etwa schulterbreit, Zehen leicht nach außen.",
+    "Tief einatmen, Rumpf anspannen.",
+    "Hüfte nach hinten unten senken, Knie folgen der Richtung der Zehen.",
+    "Mindestens bis die Oberschenkel waagerecht sind, Rücken bleibt gerade.",
+    "Aus der Mitte des Fußes kraftvoll nach oben drücken."
+   ],
+   "en": [
+    "Place the bar on your upper back with a knee-height box behind you.",
+    "Feet about shoulder-width, toes turned out slightly.",
+    "Take a deep breath and brace your core.",
+    "Sit your hips back and down, knees tracking over your toes.",
+    "Go at least until your thighs are parallel, back stays flat.",
+    "Drive up powerfully through your midfoot."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Knie fallen nach innen.",
+    "Fersen heben ab.",
+    "Runder Rücken in der Tiefe.",
+    "Hüfte steigt schneller als die Brust."
+   ],
+   "en": [
+    "Knees caving in.",
+    "Heels lifting.",
+    "Rounded back at the bottom.",
+    "Hips rising faster than the chest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Auf der Box kurz sitzen, ohne die Spannung zu verlieren."
+   ],
+   "en": [
+    "Sit briefly on the box without losing tension."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-box-squat",
+  "variationOf": "barbell-back-squat"
+ },
+ {
+  "id": "pause-squat",
+  "name": {
+   "de": "Pause Squat",
+   "en": "Pause Squat"
+  },
+  "aliases": [
+   "Pausen Kniebeuge",
+   "Paused Squat"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   3,
+   6
+  ],
+  "instructions": {
+   "de": [
+    "Wie bei der Kniebeuge starten, unten 2 Sekunden still halten.",
+    "Füße etwa schulterbreit, Zehen leicht nach außen.",
+    "Tief einatmen, Rumpf anspannen.",
+    "Hüfte nach hinten unten senken, Knie folgen der Richtung der Zehen.",
+    "Mindestens bis die Oberschenkel waagerecht sind, Rücken bleibt gerade.",
+    "Aus der Mitte des Fußes kraftvoll nach oben drücken."
+   ],
+   "en": [
+    "Start like a back squat and hold still for 2 seconds at the bottom.",
+    "Feet about shoulder-width, toes turned out slightly.",
+    "Take a deep breath and brace your core.",
+    "Sit your hips back and down, knees tracking over your toes.",
+    "Go at least until your thighs are parallel, back stays flat.",
+    "Drive up powerfully through your midfoot."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Knie fallen nach innen.",
+    "Fersen heben ab.",
+    "Runder Rücken in der Tiefe.",
+    "Hüfte steigt schneller als die Brust."
+   ],
+   "en": [
+    "Knees caving in.",
+    "Heels lifting.",
+    "Rounded back at the bottom.",
+    "Hips rising faster than the chest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Etwa 20 % weniger Gewicht als bei der normalen Kniebeuge."
+   ],
+   "en": [
+    "About 20% less weight than your normal squat."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-pause-squat",
+  "variationOf": "barbell-back-squat"
+ },
+ {
+  "id": "heels-elevated-squat",
+  "name": {
+   "de": "Cyclist Squat (Fersen erhöht)",
+   "en": "Heels-Elevated Squat"
+  },
+  "aliases": [
+   "Cyclist Squat",
+   "Fersen erhöhte Kniebeuge"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Fersen auf einen Keil oder eine Scheibe stellen, Füße eng, Gewicht vor der Brust.",
+    "Füße etwa schulterbreit, Zehen leicht nach außen.",
+    "Tief einatmen, Rumpf anspannen.",
+    "Hüfte nach hinten unten senken, Knie folgen der Richtung der Zehen.",
+    "Mindestens bis die Oberschenkel waagerecht sind, Rücken bleibt gerade.",
+    "Aus der Mitte des Fußes kraftvoll nach oben drücken."
+   ],
+   "en": [
+    "Put your heels on a wedge or plate, feet close, weight in front of your chest.",
+    "Feet about shoulder-width, toes turned out slightly.",
+    "Take a deep breath and brace your core.",
+    "Sit your hips back and down, knees tracking over your toes.",
+    "Go at least until your thighs are parallel, back stays flat.",
+    "Drive up powerfully through your midfoot."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Knie fallen nach innen.",
+    "Fersen heben ab.",
+    "Runder Rücken in der Tiefe.",
+    "Hüfte steigt schneller als die Brust."
+   ],
+   "en": [
+    "Knees caving in.",
+    "Heels lifting.",
+    "Rounded back at the bottom.",
+    "Hips rising faster than the chest."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die Knie dürfen weit über die Zehen wandern."
+   ],
+   "en": [
+    "Your knees may travel far past your toes."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-heels-elevated-squat",
+  "variationOf": "goblet-squat"
+ },
+ {
+  "id": "belt-squat",
+  "name": {
+   "de": "Belt Squat",
+   "en": "Belt Squat"
+  },
+  "aliases": [
+   "Gürtelkniebeuge",
+   "Hip Belt Squat"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors"
+  ],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Gürtel mit dem Gewicht um die Hüfte legen und auf die Plattform stellen.",
+    "Füße schulterbreit auf der Plattform, Rücken fest an der Lehne.",
+    "Sicherung lösen und kontrolliert in die Tiefe gehen.",
+    "Bis die Oberschenkel mindestens waagerecht sind.",
+    "Über die ganze Fußsohle nach oben drücken, Knie nicht ganz durchstrecken."
+   ],
+   "en": [
+    "Put on the hip belt with the weight attached and stand on the platform.",
+    "Feet shoulder-width on the platform, back firmly against the pad.",
+    "Release the safety and lower under control.",
+    "Go until your thighs are at least parallel.",
+    "Press up through your whole foot without locking your knees hard."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Gesäß löst sich unten von der Lehne.",
+    "Knie fallen nach innen."
+   ],
+   "en": [
+    "Hips lifting off the pad at the bottom.",
+    "Knees caving in."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Entlastet die Wirbelsäule komplett."
+   ],
+   "en": [
+    "Takes all load off your spine."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-belt-squat",
+  "variationOf": "barbell-back-squat"
+ }
+]

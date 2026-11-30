@@ -1,0 +1,13 @@
+{
+  "name": "aki-sport",
+  "private": true,
+  "version": "3.0.0",
+  "description": "Aki Sport – Trainings-App (PWA)",
+  "scripts": {
+    "build": "./scripts/build.sh",
+    "validate": "node scripts/validate-exercises.js",
+    "test": "node --test tests/unit.test.js",
+    "test:e2e": "node --test --test-concurrency=1 tests/e2e.test.js",
+    "gallery": "node scripts/dev/serve.js 8080"
+  }
+}

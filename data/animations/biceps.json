@@ -1,0 +1,268 @@
+[
+ {
+  "id": "anim-barbell-curl",
+  "view": "side",
+  "reference": true,
+  "basedOn": {
+   "template": "curl",
+   "params": {
+    "pos": "standing",
+    "prop": "barbell"
+   }
+  },
+  "props": [
+   {
+    "type": "barbell"
+   }
+  ],
+  "loopMs": 2600,
+  "keyframes": [
+   {
+    "t": 0,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 0,
+     "shoulder": 3,
+     "elbow": 8
+    }
+   },
+   {
+    "t": 0.45,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 0,
+     "shoulder": 12,
+     "elbow": 140
+    }
+   },
+   {
+    "t": 1,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 0,
+     "shoulder": 3,
+     "elbow": 8
+    }
+   }
+  ],
+  "constraints": {
+   "flatFeet": true,
+   "anchor": {
+    "joint": "toe_l",
+    "at": [
+     0.15,
+     0
+    ]
+   }
+  },
+  "highlight": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-ez-bar-curl",
+  "template": "curl",
+  "params": {
+   "pos": "standing",
+   "prop": "ez_bar"
+  },
+  "highlight": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-dumbbell-curl",
+  "template": "curl",
+  "params": {
+   "pos": "standing",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-hammer-curl",
+  "template": "curl",
+  "params": {
+   "pos": "standing",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "biceps",
+   "forearms"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-concentration-curl",
+  "template": "curl",
+  "params": {
+   "pos": "concentration"
+  },
+  "highlight": [
+   "biceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-incline-dumbbell-curl",
+  "template": "curl",
+  "params": {
+   "pos": "incline"
+  },
+  "highlight": [
+   "biceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-ez-bar-preacher-curl",
+  "template": "curl",
+  "params": {
+   "pos": "preacher",
+   "prop": "ez_bar"
+  },
+  "highlight": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-machine-preacher-curl",
+  "template": "curl",
+  "params": {
+   "pos": "preacher",
+   "prop": "none"
+  },
+  "highlight": [
+   "biceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-cable-bar-curl",
+  "template": "curl",
+  "params": {
+   "pos": "cable",
+   "prop": "none"
+  },
+  "highlight": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-single-arm-cable-curl",
+  "template": "curl",
+  "params": {
+   "pos": "cable",
+   "prop": "none"
+  },
+  "highlight": [
+   "biceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-bayesian-cable-curl",
+  "template": "curl",
+  "params": {
+   "pos": "bayesian",
+   "prop": "none"
+  },
+  "highlight": [
+   "biceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-spider-curl",
+  "template": "curl",
+  "params": {
+   "pos": "spider"
+  },
+  "highlight": [
+   "biceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-zottman-curl",
+  "template": "curl",
+  "params": {
+   "pos": "zottman"
+  },
+  "highlight": [
+   "biceps",
+   "forearms"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-reverse-ez-bar-curl",
+  "template": "curl",
+  "params": {
+   "pos": "standing",
+   "prop": "ez_bar"
+  },
+  "highlight": [
+   "forearms",
+   "biceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-drag-curl",
+  "template": "curl",
+  "params": {
+   "pos": "drag",
+   "prop": "barbell"
+  },
+  "highlight": [
+   "biceps"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-21s-curl",
+  "template": "curl",
+  "params": {
+   "pos": "21s",
+   "prop": "barbell"
+  },
+  "highlight": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-close-grip-chin-up",
+  "template": "vertical_pull",
+  "params": {
+   "pos": "pullup"
+  },
+  "highlight": [
+   "biceps",
+   "lats"
+  ],
+  "secondary": [
+   "upper_back"
+  ]
+ }
+]

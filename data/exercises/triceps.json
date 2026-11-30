@@ -1,0 +1,1038 @@
+[
+ {
+  "id": "cable-triceps-pushdown",
+  "name": {
+   "de": "Trizepsdrücken Kabel (Stange)",
+   "en": "Cable Triceps Pushdown"
+  },
+  "aliases": [
+   "Trizepsdrücken am Kabel",
+   "Trizepsdrücken",
+   "Pushdown",
+   "Triceps Pushdown"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Vor das obere Kabel stellen, Stange schulterbreit im Obergriff greifen.",
+    "Oberkörper leicht vorneigen, Oberarme seitlich am Körper fixieren.",
+    "Griff nach unten drücken, bis die Arme gestreckt sind.",
+    "Unten kurz den Trizeps anspannen.",
+    "Langsam zurück, bis die Unterarme etwa waagerecht sind."
+   ],
+   "en": [
+    "Stand facing the high cable, grip the bar shoulder-width overhand.",
+    "Lean forward slightly and pin your upper arms to your sides.",
+    "Push the handle down until your arms are straight.",
+    "Squeeze your triceps briefly at the bottom.",
+    "Return slowly until your forearms are about horizontal."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen wandern nach vorn und hinten.",
+    "Oberkörper drückt mit."
+   ],
+   "en": [
+    "Elbows moving forward and back.",
+    "Leaning the body into the press."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Nur die Unterarme bewegen sich, wie ein Scharnier."
+   ],
+   "en": [
+    "Only your forearms move, like a hinge."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-cable-triceps-pushdown"
+ },
+ {
+  "id": "rope-triceps-pushdown",
+  "name": {
+   "de": "Trizepsdrücken Kabel (Seil)",
+   "en": "Rope Triceps Pushdown"
+  },
+  "aliases": [
+   "Seil Trizepsdrücken",
+   "Rope Pushdown"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Vor das obere Kabel stellen, Seil im neutralen Griff fassen und unten die Enden auseinanderziehen.",
+    "Oberkörper leicht vorneigen, Oberarme seitlich am Körper fixieren.",
+    "Griff nach unten drücken, bis die Arme gestreckt sind.",
+    "Unten kurz den Trizeps anspannen.",
+    "Langsam zurück, bis die Unterarme etwa waagerecht sind."
+   ],
+   "en": [
+    "Stand facing the high cable, grab the rope with a neutral grip and pull the ends apart at the bottom.",
+    "Lean forward slightly and pin your upper arms to your sides.",
+    "Push the handle down until your arms are straight.",
+    "Squeeze your triceps briefly at the bottom.",
+    "Return slowly until your forearms are about horizontal."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen wandern nach vorn und hinten.",
+    "Oberkörper drückt mit."
+   ],
+   "en": [
+    "Elbows moving forward and back.",
+    "Leaning the body into the press."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Nur die Unterarme bewegen sich, wie ein Scharnier."
+   ],
+   "en": [
+    "Only your forearms move, like a hinge."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-rope-triceps-pushdown",
+  "variationOf": "cable-triceps-pushdown"
+ },
+ {
+  "id": "single-arm-reverse-pushdown",
+  "name": {
+   "de": "Trizepsdrücken einarmig Untergriff",
+   "en": "Single-Arm Reverse-Grip Pushdown"
+  },
+  "aliases": [
+   "Einarmiges Trizepsdrücken",
+   "Reverse Grip Pushdown"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Vor das obere Kabel stellen, Einzelgriff mit einer Hand im Untergriff fassen.",
+    "Oberkörper leicht vorneigen, Oberarme seitlich am Körper fixieren.",
+    "Griff nach unten drücken, bis die Arme gestreckt sind.",
+    "Unten kurz den Trizeps anspannen.",
+    "Langsam zurück, bis die Unterarme etwa waagerecht sind."
+   ],
+   "en": [
+    "Stand facing the high cable, grab the single handle with one hand, palm up.",
+    "Lean forward slightly and pin your upper arms to your sides.",
+    "Push the handle down until your arms are straight.",
+    "Squeeze your triceps briefly at the bottom.",
+    "Return slowly until your forearms are about horizontal."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen wandern nach vorn und hinten.",
+    "Oberkörper drückt mit."
+   ],
+   "en": [
+    "Elbows moving forward and back.",
+    "Leaning the body into the press."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Nur die Unterarme bewegen sich, wie ein Scharnier."
+   ],
+   "en": [
+    "Only your forearms move, like a hinge."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-single-arm-reverse-pushdown",
+  "variationOf": "cable-triceps-pushdown"
+ },
+ {
+  "id": "overhead-cable-triceps-extension",
+  "name": {
+   "de": "Überkopf-Trizepsdrücken Kabel (Seil)",
+   "en": "Overhead Cable Triceps Extension"
+  },
+  "aliases": [
+   "Überkopf Trizepsdrücken",
+   "Overhead Extension Kabel"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Seil am Kabel auf Hüfthöhe einstellen, mit dem Rücken zum Kabel in Schrittstellung gehen und leicht vorlehnen.",
+    "Gewicht über den Kopf bringen, Oberarme neben den Ohren.",
+    "Ellbogen beugen und das Gewicht hinter dem Kopf absenken.",
+    "Bis du eine deutliche Dehnung im Trizeps spürst.",
+    "Arme wieder strecken, die Oberarme bleiben ruhig."
+   ],
+   "en": [
+    "Set the rope at hip height, turn your back to the cable, take a split stance and lean forward slightly.",
+    "Bring the weight overhead, upper arms next to your ears.",
+    "Bend your elbows and lower the weight behind your head.",
+    "Go until you feel a clear stretch in your triceps.",
+    "Extend your arms again while your upper arms stay still."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen gehen weit auseinander.",
+    "Hohlkreuz."
+   ],
+   "en": [
+    "Elbows flaring wide.",
+    "Arching the lower back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die gestreckte Position trainiert den langen Trizepskopf besonders gut."
+   ],
+   "en": [
+    "The stretched position trains the long head of the triceps especially well."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-overhead-cable-triceps-extension"
+ },
+ {
+  "id": "overhead-dumbbell-triceps-extension",
+  "name": {
+   "de": "Überkopf-Trizepsdrücken Kurzhantel (beidarmig)",
+   "en": "Overhead Dumbbell Triceps Extension"
+  },
+  "aliases": [
+   "French Press Kurzhantel",
+   "Überkopf Trizeps KH"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen oder sitzen und eine Kurzhantel mit beiden Händen an einer Scheibe greifen.",
+    "Gewicht über den Kopf bringen, Oberarme neben den Ohren.",
+    "Ellbogen beugen und das Gewicht hinter dem Kopf absenken.",
+    "Bis du eine deutliche Dehnung im Trizeps spürst.",
+    "Arme wieder strecken, die Oberarme bleiben ruhig."
+   ],
+   "en": [
+    "Stand or sit tall and grip one dumbbell under the plate with both hands.",
+    "Bring the weight overhead, upper arms next to your ears.",
+    "Bend your elbows and lower the weight behind your head.",
+    "Go until you feel a clear stretch in your triceps.",
+    "Extend your arms again while your upper arms stay still."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen gehen weit auseinander.",
+    "Hohlkreuz."
+   ],
+   "en": [
+    "Elbows flaring wide.",
+    "Arching the lower back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die gestreckte Position trainiert den langen Trizepskopf besonders gut."
+   ],
+   "en": [
+    "The stretched position trains the long head of the triceps especially well."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-overhead-dumbbell-triceps-extension",
+  "variationOf": "overhead-cable-triceps-extension"
+ },
+ {
+  "id": "single-arm-overhead-dumbbell-extension",
+  "name": {
+   "de": "Überkopf-Trizepsdrücken Kurzhantel (einarmig)",
+   "en": "Single-Arm Overhead Dumbbell Extension"
+  },
+  "aliases": [
+   "Einarmiges Überkopf Trizepsdrücken"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Aufrecht stehen, eine Kurzhantel in einer Hand.",
+    "Gewicht über den Kopf bringen, Oberarme neben den Ohren.",
+    "Ellbogen beugen und das Gewicht hinter dem Kopf absenken.",
+    "Bis du eine deutliche Dehnung im Trizeps spürst.",
+    "Arme wieder strecken, die Oberarme bleiben ruhig."
+   ],
+   "en": [
+    "Stand tall holding one dumbbell in one hand.",
+    "Bring the weight overhead, upper arms next to your ears.",
+    "Bend your elbows and lower the weight behind your head.",
+    "Go until you feel a clear stretch in your triceps.",
+    "Extend your arms again while your upper arms stay still."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen gehen weit auseinander.",
+    "Hohlkreuz."
+   ],
+   "en": [
+    "Elbows flaring wide.",
+    "Arching the lower back."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Die gestreckte Position trainiert den langen Trizepskopf besonders gut."
+   ],
+   "en": [
+    "The stretched position trains the long head of the triceps especially well."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-single-arm-overhead-dumbbell-extension",
+  "variationOf": "overhead-dumbbell-triceps-extension"
+ },
+ {
+  "id": "ez-bar-skull-crusher",
+  "name": {
+   "de": "French Press / Skull Crusher (SZ)",
+   "en": "EZ-Bar Skull Crusher"
+  },
+  "aliases": [
+   "French Press",
+   "Skull Crusher",
+   "Stirndrücken",
+   "Skullcrusher"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "ez_bar",
+   "bench"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Auf eine Flachbank legen, SZ-Stange eng im Obergriff.",
+    "Arme senkrecht über der Brust, leicht Richtung Kopf geneigt.",
+    "Nur die Ellbogen beugen und das Gewicht Richtung Stirn oder knapp dahinter absenken.",
+    "Arme wieder strecken, Oberarme bleiben ruhig."
+   ],
+   "en": [
+    "Lie on a flat bench, EZ bar with a close overhand grip.",
+    "Arms straight over your chest, tilted slightly toward your head.",
+    "Bend only your elbows and lower the weight toward your forehead or just behind it.",
+    "Extend your arms again while your upper arms stay still."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen gehen nach außen.",
+    "Oberarme bewegen sich mit, dann wird es ein Drücken."
+   ],
+   "en": [
+    "Elbows flaring out.",
+    "Moving the upper arms so it becomes a press."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Kontrolliert absenken, besonders bei schwerem Gewicht."
+   ],
+   "en": [
+    "Lower under control, especially with heavy weight."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-ez-bar-skull-crusher"
+ },
+ {
+  "id": "dumbbell-skull-crusher",
+  "name": {
+   "de": "Skull Crusher (Kurzhantel)",
+   "en": "Dumbbell Skull Crusher"
+  },
+  "aliases": [
+   "KH Skull Crusher",
+   "Kurzhantel French Press"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "dumbbell",
+   "bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Auf eine Flachbank legen, je eine Kurzhantel im neutralen Griff.",
+    "Arme senkrecht über der Brust, leicht Richtung Kopf geneigt.",
+    "Nur die Ellbogen beugen und das Gewicht Richtung Stirn oder knapp dahinter absenken.",
+    "Arme wieder strecken, Oberarme bleiben ruhig."
+   ],
+   "en": [
+    "Lie on a flat bench, a dumbbell in each hand with a neutral grip.",
+    "Arms straight over your chest, tilted slightly toward your head.",
+    "Bend only your elbows and lower the weight toward your forehead or just behind it.",
+    "Extend your arms again while your upper arms stay still."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Ellbogen gehen nach außen.",
+    "Oberarme bewegen sich mit, dann wird es ein Drücken."
+   ],
+   "en": [
+    "Elbows flaring out.",
+    "Moving the upper arms so it becomes a press."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Kontrolliert absenken, besonders bei schwerem Gewicht."
+   ],
+   "en": [
+    "Lower under control, especially with heavy weight."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-dumbbell-skull-crusher",
+  "variationOf": "ez-bar-skull-crusher"
+ },
+ {
+  "id": "close-grip-bench-press",
+  "name": {
+   "de": "Enges Bankdrücken",
+   "en": "Close-Grip Bench Press"
+  },
+  "aliases": [
+   "Enges Bankdrücken",
+   "Close Grip Bench",
+   "CGBP"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front_delts"
+  ],
+  "equipment": [
+   "barbell",
+   "bench",
+   "rack"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 4,
+  "defaultRepRange": [
+   6,
+   10
+  ],
+  "instructions": {
+   "de": [
+    "Auf die Flachbank legen und die Stange etwa schulterbreit greifen.",
+    "Schulterblätter zurückziehen, Füße fest am Boden.",
+    "Stange zur unteren Brust absenken, Ellbogen nah am Körper.",
+    "Kraftvoll hochdrücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Lie on a flat bench and grip the bar about shoulder-width.",
+    "Pull your shoulder blades back, feet planted.",
+    "Lower the bar to your lower chest, elbows close to your body.",
+    "Press up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Griff zu eng, das belastet die Handgelenke.",
+    "Ellbogen gehen weit nach außen."
+   ],
+   "en": [
+    "Grip too narrow, which strains the wrists.",
+    "Elbows flaring wide."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Schulterbreit reicht, enger bringt keinen Vorteil."
+   ],
+   "en": [
+    "Shoulder width is enough, narrower brings no benefit."
+   ]
+  },
+  "breathing": {
+   "de": "Vor jeder Wiederholung tief in den Bauch einatmen und den Rumpf anspannen. Erst nach der schwersten Phase ausatmen.",
+   "en": "Take a deep belly breath and brace before each rep. Exhale only after the hardest part."
+  },
+  "animationId": "anim-close-grip-bench-press",
+  "variationOf": "barbell-bench-press"
+ },
+ {
+  "id": "jm-press",
+  "name": {
+   "de": "JM Press",
+   "en": "JM Press"
+  },
+  "aliases": [
+   "JM Drücken"
+  ],
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest"
+  ],
+  "equipment": [
+   "barbell",
+   "bench"
+  ],
+  "difficulty": 3,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   8,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Auf die Flachbank legen, Stange etwas enger als schulterbreit.",
+    "Stange über der Brust, Ellbogen zeigen Richtung Füße.",
+    "Stange Richtung Kinn absenken, dabei Ellbogen beugen und leicht nach vorn schieben.",
+    "Aus dieser Position die Stange zurück nach oben drücken."
+   ],
+   "en": [
+    "Lie on a flat bench with a grip slightly narrower than shoulder width.",
+    "Bar over your chest, elbows pointing toward your feet.",
+    "Lower the bar toward your chin while bending the elbows and letting them travel forward a little.",
+    "Press the bar back up from there."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu schwer einsteigen.",
+    "Stange fällt Richtung Gesicht."
+   ],
+   "en": [
+    "Starting too heavy.",
+    "Letting the bar drop toward your face."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Mischung aus Skull Crusher und engem Bankdrücken, leicht beginnen."
+   ],
+   "en": [
+    "A mix of skull crusher and close-grip bench, start light."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-jm-press"
+ },
+ {
+  "id": "triceps-dip",
+  "name": {
+   "de": "Dips (Trizepsfokus)",
+   "en": "Triceps Dip"
+  },
+  "aliases": [
+   "Trizeps Dips",
+   "Dips",
+   "Barrenstütz aufrecht"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front_delts"
+  ],
+  "equipment": [
+   "dip_bars"
+  ],
+  "difficulty": 2,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   6,
+   12
+  ],
+  "instructions": {
+   "de": [
+    "Auf den Barren stützen, Arme gestreckt, Schultern tief.",
+    "Oberkörper möglichst aufrecht halten, Ellbogen nah am Körper.",
+    "Ellbogen beugen und den Körper absenken, bis die Oberarme etwa parallel zum Boden sind.",
+    "Kraftvoll hochdrücken, bis die Arme gestreckt sind."
+   ],
+   "en": [
+    "Support yourself on the bars, arms straight, shoulders down.",
+    "Keep your torso as upright as possible, elbows close to your body.",
+    "Bend your elbows and lower until your upper arms are about parallel to the floor.",
+    "Press back up powerfully until your arms are straight."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schultern ziehen hoch zu den Ohren.",
+    "Zu tief absenken bei Schulterbeschwerden.",
+    "Schwung aus den Beinen."
+   ],
+   "en": [
+    "Shoulders shrugging up to the ears.",
+    "Going too deep with shoulder issues.",
+    "Swinging with the legs."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Wenn es zu schwer ist: mit Band oder Maschine unterstützen."
+   ],
+   "en": [
+    "If it is too hard, use a band or the assisted machine."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-triceps-dip",
+  "variationOf": "chest-dip"
+ },
+ {
+  "id": "bench-dip",
+  "name": {
+   "de": "Bankdips",
+   "en": "Bench Dip"
+  },
+  "aliases": [
+   "Bank Dips",
+   "Dips an der Bank"
+  ],
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "front_delts",
+   "chest"
+  ],
+  "equipment": [
+   "bench"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   20
+  ],
+  "instructions": {
+   "de": [
+    "Hände hinter dir schulterbreit auf eine Bank stützen, Finger nach vorn.",
+    "Beine nach vorn strecken oder anwinkeln.",
+    "Ellbogen nach hinten beugen und den Körper absenken, bis die Oberarme etwa waagerecht sind.",
+    "Kraftvoll hochdrücken."
+   ],
+   "en": [
+    "Place your hands shoulder-width on a bench behind you, fingers forward.",
+    "Stretch your legs out or keep them bent.",
+    "Bend your elbows backward and lower until your upper arms are about horizontal.",
+    "Push back up powerfully."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Zu tief absenken, das belastet die Schultern.",
+    "Ellbogen gehen nach außen."
+   ],
+   "en": [
+    "Lowering too far, which strains the shoulders.",
+    "Elbows flaring out."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Mit angewinkelten Beinen ist es leichter."
+   ],
+   "en": [
+    "Bent legs make it easier."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-bench-dip",
+  "variationOf": "triceps-dip"
+ },
+ {
+  "id": "dumbbell-kickback",
+  "name": {
+   "de": "Kickbacks (Kurzhantel)",
+   "en": "Dumbbell Kickback"
+  },
+  "aliases": [
+   "Kickbacks",
+   "Trizeps Kickback"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Oberkörper mit geradem Rücken weit vorneigen, Kurzhantel in der Hand.",
+    "Oberarm parallel zum Oberkörper nach hinten anheben und dort fixieren.",
+    "Unterarm nach hinten strecken, bis der Arm gerade ist.",
+    "Kurz halten.",
+    "Langsam zurück, bis der Unterarm senkrecht hängt."
+   ],
+   "en": [
+    "Hinge your torso far forward with a flat back, dumbbell in hand.",
+    "Raise your upper arm back parallel to your torso and fix it there.",
+    "Extend your forearm back until your arm is straight.",
+    "Hold briefly.",
+    "Return slowly until your forearm hangs vertically."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oberarm sinkt ab.",
+    "Mit Schwung arbeiten."
+   ],
+   "en": [
+    "Upper arm dropping.",
+    "Using momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Leichte Gewichte reichen, die Endposition ist sehr anstrengend."
+   ],
+   "en": [
+    "Light weights are enough, the end position is very demanding."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-dumbbell-kickback"
+ },
+ {
+  "id": "cable-kickback",
+  "name": {
+   "de": "Kickbacks (Kabel)",
+   "en": "Cable Kickback"
+  },
+  "aliases": [
+   "Kabel Kickback"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "unilateral": true,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   12,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Zum unteren Kabel stehen, Einzelgriff ohne Aufsatz greifen und vorneigen.",
+    "Oberarm parallel zum Oberkörper nach hinten anheben und dort fixieren.",
+    "Unterarm nach hinten strecken, bis der Arm gerade ist.",
+    "Kurz halten.",
+    "Langsam zurück, bis der Unterarm senkrecht hängt."
+   ],
+   "en": [
+    "Face the low cable, grab the cable without an attachment and hinge forward.",
+    "Raise your upper arm back parallel to your torso and fix it there.",
+    "Extend your forearm back until your arm is straight.",
+    "Hold briefly.",
+    "Return slowly until your forearm hangs vertically."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Oberarm sinkt ab.",
+    "Mit Schwung arbeiten."
+   ],
+   "en": [
+    "Upper arm dropping.",
+    "Using momentum."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Leichte Gewichte reichen, die Endposition ist sehr anstrengend."
+   ],
+   "en": [
+    "Light weights are enough, the end position is very demanding."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-cable-kickback",
+  "variationOf": "dumbbell-kickback"
+ },
+ {
+  "id": "triceps-machine",
+  "name": {
+   "de": "Trizeps-Maschine",
+   "en": "Triceps Machine"
+  },
+  "aliases": [
+   "Trizepsmaschine",
+   "Triceps Extension Machine"
+  ],
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "equipment": [
+   "machine"
+  ],
+  "difficulty": 1,
+  "unilateral": false,
+  "trackingType": "weight_reps",
+  "defaultSets": 3,
+  "defaultRepRange": [
+   10,
+   15
+  ],
+  "instructions": {
+   "de": [
+    "Sitz so einstellen, dass die Ellbogen auf Höhe der Drehachse liegen.",
+    "Rücken an die Lehne, Griffe fassen.",
+    "Arme strecken, bis sie gerade sind.",
+    "Langsam zurück."
+   ],
+   "en": [
+    "Adjust the seat so your elbows line up with the pivot.",
+    "Back against the pad, grab the handles.",
+    "Extend your arms until straight.",
+    "Return slowly."
+   ]
+  },
+  "commonMistakes": {
+   "de": [
+    "Schultern ziehen hoch.",
+    "Gewicht schlägt an."
+   ],
+   "en": [
+    "Shoulders shrugging up.",
+    "Letting the stack slam."
+   ]
+  },
+  "tips": {
+   "de": [
+    "Gut als letzte Übung, wenn der Trizeps schon müde ist."
+   ],
+   "en": [
+    "Good as a finisher when your triceps are already tired."
+   ]
+  },
+  "breathing": {
+   "de": "Beim Absenken einatmen, in der anstrengenden Phase ausatmen.",
+   "en": "Inhale on the way down, exhale during the hardest part."
+  },
+  "animationId": "anim-triceps-machine"
+ }
+]

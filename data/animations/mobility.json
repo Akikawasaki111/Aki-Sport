@@ -1,0 +1,281 @@
+[
+ {
+  "id": "anim-couch-stretch",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "couch"
+  },
+  "highlight": [
+   "hip_flexors",
+   "quads"
+  ],
+  "secondary": [
+   "abs"
+  ]
+ },
+ {
+  "id": "anim-90-90-hip-switch",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "90_90"
+  },
+  "highlight": [
+   "glutes",
+   "hip_flexors"
+  ],
+  "secondary": [
+   "adductors",
+   "abductors"
+  ]
+ },
+ {
+  "id": "anim-worlds-greatest-stretch",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "worlds_greatest"
+  },
+  "highlight": [
+   "hip_flexors",
+   "upper_back"
+  ],
+  "secondary": [
+   "hamstrings",
+   "glutes",
+   "adductors"
+  ]
+ },
+ {
+  "id": "anim-cat-cow",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "cat_cow"
+  },
+  "highlight": [
+   "lower_back",
+   "upper_back"
+  ],
+  "secondary": [
+   "abs",
+   "neck"
+  ]
+ },
+ {
+  "id": "anim-open-book",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "open_book"
+  },
+  "highlight": [
+   "upper_back"
+  ],
+  "secondary": [
+   "chest",
+   "obliques"
+  ]
+ },
+ {
+  "id": "anim-doorway-chest-stretch",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "doorway_chest"
+  },
+  "highlight": [
+   "chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ]
+ },
+ {
+  "id": "anim-lat-stretch",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "lat"
+  },
+  "highlight": [
+   "lats"
+  ],
+  "secondary": [
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-hamstring-stretch",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "hamstring"
+  },
+  "highlight": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves",
+   "lower_back"
+  ]
+ },
+ {
+  "id": "anim-standing-quad-stretch",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "quad"
+  },
+  "highlight": [
+   "quads"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ]
+ },
+ {
+  "id": "anim-wall-calf-stretch",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "calf_wall"
+  },
+  "highlight": [
+   "calves"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-pigeon-pose",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "pigeon"
+  },
+  "highlight": [
+   "glutes"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "abductors"
+  ]
+ },
+ {
+  "id": "anim-childs-pose",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "childs"
+  },
+  "highlight": [
+   "lower_back",
+   "lats"
+  ],
+  "secondary": [
+   "glutes"
+  ]
+ },
+ {
+  "id": "anim-deep-squat-hold",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "deep_squat"
+  },
+  "highlight": [
+   "adductors",
+   "glutes"
+  ],
+  "secondary": [
+   "calves",
+   "lower_back"
+  ]
+ },
+ {
+  "id": "anim-band-pull-apart",
+  "template": "fly",
+  "params": {
+   "pos": "pull_apart"
+  },
+  "highlight": [
+   "rear_delts",
+   "upper_back"
+  ],
+  "secondary": [
+   "traps"
+  ]
+ },
+ {
+  "id": "anim-shoulder-dislocates",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "dislocates"
+  },
+  "highlight": [
+   "front_delts",
+   "chest"
+  ],
+  "secondary": [
+   "rear_delts",
+   "upper_back"
+  ]
+ },
+ {
+  "id": "anim-foam-roll-thighs",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "foam_thigh"
+  },
+  "highlight": [
+   "quads"
+  ],
+  "secondary": [
+   "adductors",
+   "abductors"
+  ]
+ },
+ {
+  "id": "anim-foam-roll-upper-back",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "foam_back"
+  },
+  "highlight": [
+   "upper_back"
+  ],
+  "secondary": [
+   "lats",
+   "traps"
+  ]
+ },
+ {
+  "id": "anim-knee-to-wall-ankle-mobility",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "knee_to_wall"
+  },
+  "highlight": [
+   "calves"
+  ],
+  "secondary": []
+ },
+ {
+  "id": "anim-scorpion-stretch",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "scorpion"
+  },
+  "highlight": [
+   "hip_flexors",
+   "lower_back"
+  ],
+  "secondary": [
+   "obliques",
+   "chest"
+  ]
+ },
+ {
+  "id": "anim-downward-dog",
+  "template": "stretch_hold",
+  "params": {
+   "pos": "down_dog"
+  },
+  "highlight": [
+   "hamstrings",
+   "calves"
+  ],
+  "secondary": [
+   "lats",
+   "front_delts"
+  ]
+ }
+]

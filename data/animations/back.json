@@ -1,0 +1,704 @@
+[
+ {
+  "id": "anim-pull-up",
+  "view": "side",
+  "reference": true,
+  "basedOn": {
+   "template": "vertical_pull",
+   "params": {
+    "pos": "pullup"
+   }
+  },
+  "props": [
+   {
+    "type": "bar",
+    "at": [
+     0,
+     2.15
+    ]
+   }
+  ],
+  "loopMs": 3000,
+  "keyframes": [
+   {
+    "t": 0,
+    "easing": "easeInOut",
+    "angles": {
+     "body": -4,
+     "hip": 10,
+     "knee": 45,
+     "ankle": 20,
+     "shoulder": 172,
+     "elbow": 4
+    }
+   },
+   {
+    "t": 0.45,
+    "easing": "easeInOut",
+    "angles": {
+     "body": -14,
+     "hip": 20,
+     "knee": 45,
+     "ankle": 20,
+     "shoulder": 52,
+     "elbow": 132
+    }
+   },
+   {
+    "t": 1,
+    "easing": "easeInOut",
+    "angles": {
+     "body": -4,
+     "hip": 10,
+     "knee": 45,
+     "ankle": 20,
+     "shoulder": 172,
+     "elbow": 4
+    }
+   }
+  ],
+  "constraints": {
+   "flatFeet": false,
+   "anchor": {
+    "joint": "wrist_l",
+    "at": [
+     0,
+     2.15
+    ]
+   }
+  },
+  "highlight": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "upper_back",
+   "rear_delts"
+  ]
+ },
+ {
+  "id": "anim-chin-up",
+  "template": "vertical_pull",
+  "params": {
+   "pos": "pullup"
+  },
+  "highlight": [
+   "lats",
+   "biceps"
+  ],
+  "secondary": [
+   "upper_back"
+  ]
+ },
+ {
+  "id": "anim-neutral-grip-pull-up",
+  "template": "vertical_pull",
+  "params": {
+   "pos": "pullup"
+  },
+  "highlight": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "upper_back",
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-assisted-pull-up",
+  "template": "vertical_pull",
+  "params": {
+   "pos": "assisted"
+  },
+  "highlight": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "upper_back"
+  ]
+ },
+ {
+  "id": "anim-lat-pulldown",
+  "template": "vertical_pull",
+  "params": {
+   "pos": "lat_pulldown"
+  },
+  "highlight": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "upper_back",
+   "rear_delts"
+  ]
+ },
+ {
+  "id": "anim-close-grip-lat-pulldown",
+  "template": "vertical_pull",
+  "params": {
+   "pos": "lat_pulldown",
+   "grip": "close"
+  },
+  "highlight": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "upper_back"
+  ]
+ },
+ {
+  "id": "anim-underhand-lat-pulldown",
+  "template": "vertical_pull",
+  "params": {
+   "pos": "lat_pulldown",
+   "grip": "close"
+  },
+  "highlight": [
+   "lats",
+   "biceps"
+  ],
+  "secondary": [
+   "upper_back"
+  ]
+ },
+ {
+  "id": "anim-single-arm-lat-pulldown",
+  "template": "vertical_pull",
+  "params": {
+   "pos": "single_arm"
+  },
+  "highlight": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps"
+  ]
+ },
+ {
+  "id": "anim-barbell-bent-over-row",
+  "view": "side",
+  "reference": true,
+  "basedOn": {
+   "template": "horizontal_pull",
+   "params": {
+    "pos": "bent"
+   }
+  },
+  "props": [
+   {
+    "type": "barbell"
+   }
+  ],
+  "loopMs": 2800,
+  "keyframes": [
+   {
+    "t": 0,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 50,
+     "hip": 65,
+     "knee": 22
+    },
+    "targets": {
+     "arm": [
+      0.02,
+      -0.6
+     ]
+    }
+   },
+   {
+    "t": 0.4,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 50,
+     "hip": 65,
+     "knee": 22
+    },
+    "targets": {
+     "arm": [
+      -0.16,
+      -0.3
+     ]
+    }
+   },
+   {
+    "t": 0.55,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 50,
+     "hip": 65,
+     "knee": 22
+    },
+    "targets": {
+     "arm": [
+      -0.16,
+      -0.3
+     ]
+    }
+   },
+   {
+    "t": 1,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 50,
+     "hip": 65,
+     "knee": 22
+    },
+    "targets": {
+     "arm": [
+      0.02,
+      -0.6
+     ]
+    }
+   }
+  ],
+  "constraints": {
+   "flatFeet": true,
+   "anchor": {
+    "joint": "toe_l",
+    "at": [
+     0.15,
+     0
+    ]
+   },
+   "ik": {
+    "arm": {
+     "frame": "shoulder",
+     "bend": "-x"
+    }
+   }
+  },
+  "highlight": [
+   "lats",
+   "upper_back"
+  ],
+  "secondary": [
+   "rear_delts",
+   "biceps",
+   "lower_back"
+  ]
+ },
+ {
+  "id": "anim-pendlay-row",
+  "template": "horizontal_pull",
+  "params": {
+   "pos": "pendlay"
+  },
+  "highlight": [
+   "upper_back",
+   "lats"
+  ],
+  "secondary": [
+   "rear_delts",
+   "biceps",
+   "lower_back"
+  ]
+ },
+ {
+  "id": "anim-one-arm-dumbbell-row",
+  "template": "horizontal_pull",
+  "params": {
+   "pos": "one_arm"
+  },
+  "highlight": [
+   "lats"
+  ],
+  "secondary": [
+   "upper_back",
+   "rear_delts",
+   "biceps"
+  ]
+ },
+ {
+  "id": "anim-chest-supported-dumbbell-row",
+  "template": "horizontal_pull",
+  "params": {
+   "pos": "chest_supported"
+  },
+  "highlight": [
+   "upper_back",
+   "lats"
+  ],
+  "secondary": [
+   "rear_delts",
+   "biceps"
+  ]
+ },
+ {
+  "id": "anim-t-bar-row",
+  "template": "horizontal_pull",
+  "params": {
+   "pos": "t_bar"
+  },
+  "highlight": [
+   "upper_back",
+   "lats"
+  ],
+  "secondary": [
+   "rear_delts",
+   "biceps",
+   "lower_back"
+  ]
+ },
+ {
+  "id": "anim-seated-cable-row",
+  "template": "horizontal_pull",
+  "params": {
+   "pos": "cable_seated"
+  },
+  "highlight": [
+   "lats",
+   "upper_back"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts"
+  ]
+ },
+ {
+  "id": "anim-wide-grip-seated-cable-row",
+  "template": "horizontal_pull",
+  "params": {
+   "pos": "cable_seated"
+  },
+  "highlight": [
+   "upper_back",
+   "rear_delts"
+  ],
+  "secondary": [
+   "lats",
+   "biceps"
+  ]
+ },
+ {
+  "id": "anim-chest-supported-machine-row",
+  "template": "horizontal_pull",
+  "params": {
+   "pos": "machine"
+  },
+  "highlight": [
+   "upper_back",
+   "lats"
+  ],
+  "secondary": [
+   "rear_delts",
+   "biceps"
+  ]
+ },
+ {
+  "id": "anim-meadows-row",
+  "template": "horizontal_pull",
+  "params": {
+   "pos": "meadows"
+  },
+  "highlight": [
+   "lats",
+   "upper_back"
+  ],
+  "secondary": [
+   "rear_delts",
+   "biceps"
+  ]
+ },
+ {
+  "id": "anim-inverted-row",
+  "template": "horizontal_pull",
+  "params": {
+   "pos": "inverted"
+  },
+  "highlight": [
+   "upper_back",
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts"
+  ]
+ },
+ {
+  "id": "anim-straight-arm-pulldown",
+  "template": "vertical_pull",
+  "params": {
+   "pos": "straight_arm"
+  },
+  "highlight": [
+   "lats"
+  ],
+  "secondary": [
+   "triceps"
+  ]
+ },
+ {
+  "id": "anim-conventional-deadlift",
+  "view": "side",
+  "reference": true,
+  "basedOn": {
+   "template": "hinge",
+   "params": {
+    "style": "deadlift"
+   }
+  },
+  "props": [
+   {
+    "type": "barbell"
+   }
+  ],
+  "loopMs": 3200,
+  "keyframes": [
+   {
+    "t": 0,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 0,
+     "hip": 0,
+     "knee": 2,
+     "shoulder": 0,
+     "elbow": 0,
+     "spine": 0
+    }
+   },
+   {
+    "t": 0.45,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 62,
+     "hip": 142,
+     "knee": 92,
+     "shoulder": 62,
+     "elbow": 0,
+     "spine": 0
+    }
+   },
+   {
+    "t": 1,
+    "easing": "easeInOut",
+    "angles": {
+     "body": 0,
+     "hip": 0,
+     "knee": 2,
+     "shoulder": 0,
+     "elbow": 0,
+     "spine": 0
+    }
+   }
+  ],
+  "constraints": {
+   "flatFeet": true,
+   "anchor": {
+    "joint": "toe_l",
+    "at": [
+     0.15,
+     0
+    ]
+   }
+  },
+  "highlight": [
+   "hamstrings",
+   "glutes",
+   "lower_back"
+  ],
+  "secondary": [
+   "quads",
+   "traps",
+   "forearms",
+   "lats"
+  ]
+ },
+ {
+  "id": "anim-sumo-deadlift",
+  "template": "hinge",
+  "params": {
+   "style": "sumo"
+  },
+  "highlight": [
+   "glutes",
+   "quads",
+   "adductors"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back",
+   "traps"
+  ]
+ },
+ {
+  "id": "anim-barbell-romanian-deadlift",
+  "template": "hinge",
+  "params": {
+   "style": "rdl"
+  },
+  "highlight": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondary": [
+   "lower_back",
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-dumbbell-romanian-deadlift",
+  "template": "hinge",
+  "params": {
+   "style": "rdl",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondary": [
+   "lower_back",
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-trap-bar-deadlift",
+  "template": "hinge",
+  "params": {
+   "style": "trap"
+  },
+  "highlight": [
+   "quads",
+   "glutes",
+   "hamstrings"
+  ],
+  "secondary": [
+   "lower_back",
+   "traps",
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-rack-pull",
+  "template": "hinge",
+  "params": {
+   "style": "rack_pull"
+  },
+  "highlight": [
+   "upper_back",
+   "glutes",
+   "traps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back",
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-good-morning",
+  "template": "hinge",
+  "params": {
+   "style": "good_morning"
+  },
+  "highlight": [
+   "hamstrings",
+   "lower_back"
+  ],
+  "secondary": [
+   "glutes"
+  ]
+ },
+ {
+  "id": "anim-back-extension",
+  "template": "hyperextension",
+  "params": {
+   "style": "hyper"
+  },
+  "highlight": [
+   "lower_back",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-reverse-hyperextension",
+  "template": "hyperextension",
+  "params": {
+   "style": "reverse"
+  },
+  "highlight": [
+   "glutes",
+   "lower_back"
+  ],
+  "secondary": [
+   "hamstrings"
+  ]
+ },
+ {
+  "id": "anim-barbell-shrug",
+  "template": "raise",
+  "params": {
+   "pos": "shrug",
+   "prop": "barbell"
+  },
+  "highlight": [
+   "traps"
+  ],
+  "secondary": [
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-dumbbell-shrug",
+  "template": "raise",
+  "params": {
+   "pos": "shrug",
+   "prop": "dumbbell"
+  },
+  "highlight": [
+   "traps"
+  ],
+  "secondary": [
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-cable-shrug",
+  "template": "raise",
+  "params": {
+   "pos": "shrug",
+   "prop": "cable"
+  },
+  "highlight": [
+   "traps"
+  ],
+  "secondary": [
+   "forearms"
+  ]
+ },
+ {
+  "id": "anim-face-pull",
+  "template": "horizontal_pull",
+  "params": {
+   "pos": "face_pull"
+  },
+  "highlight": [
+   "rear_delts",
+   "upper_back"
+  ],
+  "secondary": [
+   "traps"
+  ]
+ },
+ {
+  "id": "anim-superman",
+  "template": "plank_hold",
+  "params": {
+   "pos": "superman"
+  },
+  "highlight": [
+   "lower_back"
+  ],
+  "secondary": [
+   "glutes",
+   "upper_back"
+  ]
+ }
+]
